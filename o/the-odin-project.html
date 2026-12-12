@@ -85,5 +85,27 @@ dd{margin:2px 0 0;font-size:15px}
   <p class="foot">للاستفسارات: <a href="tel:+201002483000" dir="ltr">0100 248 3000</a> · <a href="../about.html">عن الموقع</a><br><span class="sadaqa">صدقة جارية</span></p>
 </main>
 
+<script>
+(function(){
+ var id="the-odin-project", dl="", art=document.querySelector('article.card');
+ if(!art)return;
+ function showClosed(){
+  document.title='الفرصة دي اتقفلت — فرص';
+  art.innerHTML='<div style="text-align:center;padding:8px 4px 4px">'
+   +'<div style="font-size:44px;line-height:1">🔒</div>'
+   +'<h1 style="margin:10px 0 6px;font-size:22px">الفرصة دي اتقفلت</h1>'
+   +'<p style="margin:0 0 16px;color:#475569;font-size:15px">التسجيل فيها خلص واتشالت من الموقع. بص على باقي الفرص المفتوحة، فيه جديد كل يوم.</p>'
+   +'<a class="btn primary" href="../index.html" style="display:inline-flex">شوف الفرص المفتوحة</a>'
+   +'<div style="margin-top:14px"><a class="btn" href="https://chat.whatsapp.com/FCfBA0wVaMe3xJeH8yDue4?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">انضم لجروب الواتساب</a></div>'
+   +'</div>';
+ }
+ if(dl){var d=new Date(dl+'T23:59:59');if(!isNaN(d)&&(new Date()).getTime()>d.getTime()+30*86400000){showClosed();return;}}
+ if(!window.fetch)return;
+ fetch('../opportunities.txt',{cache:'no-store'}).then(function(r){return r.ok?r.text():'';}).then(function(t){
+  if(!t)return;
+  if(t.indexOf(id)<0)showClosed();
+ }).catch(function(){});
+})();
+</script>
 </body>
 </html>
