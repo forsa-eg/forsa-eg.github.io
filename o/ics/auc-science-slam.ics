@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:auc-science-slam@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:آخر موعد: Science Slam، الجامعة الأمريكية بالقاهرة
+DESCRIPTION:Science Slam، الجامعة الأمريكية بالقاهرة\nالجهة: الجامعة الأمريكية بالقاهرة (AUC)\nالتقديم: https://www.aucegypt.edu/research/convention/science-slam\nhttps://forsa-eg.github.io/o/auc-science-slam.html
+URL:https://forsa-eg.github.io/o/auc-science-slam.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Science Slam، الجامعة الأمريكية بالقاهرة
+END:VALARM
+END:VEVENT
+END:VCALENDAR
