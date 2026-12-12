@@ -177,9 +177,31 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
 .sheet .opts a,.sheet .opts button{display:flex;align-items:center;gap:8px;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13.5px;color:var(--ink);text-decoration:none;cursor:pointer}
 .sheet .close{width:100%;margin-top:10px;padding:11px;border-radius:12px;border:0;background:#F1F4F9;font:inherit;font-size:13.5px;cursor:pointer}
 @media(max-width:430px){.sheet .opts{grid-template-columns:1fr 1fr 1fr}.sheet .opts a,.sheet .opts button{font-size:12px;padding:11px 4px;justify-content:center}.sheet h4{font-size:13.5px}}
+
+.secbtn{display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 14px;border-radius:999px;border:0;background:#fff;color:#1D4ED8;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px rgba(8,20,60,.22),0 0 0 2px rgba(255,255,255,.55);flex:none}
+.secbtn svg{width:17px;height:17px}
+.secbtn:active{transform:translateY(1px)}
+.hint{position:fixed;top:66px;inset-inline-end:12px;z-index:45;display:none;align-items:center;gap:8px;max-width:72vw;background:#fff;border:1px solid rgba(29,78,216,.28);border-radius:12px;padding:9px 12px;font-size:12.5px;font-weight:700;color:#1D4ED8;box-shadow:0 10px 26px rgba(16,24,40,.16);cursor:pointer}
+.hint.on{display:flex}
+.hint::after{content:"";position:absolute;top:-6px;inset-inline-end:20px;width:11px;height:11px;background:#fff;border-inline-start:1px solid rgba(29,78,216,.28);border-block-start:1px solid rgba(29,78,216,.28);transform:rotate(45deg)}
+.hint b{font-weight:800}
+.hero{transition:margin-top .28s ease}
+.hint-on .hero{margin-top:48px}
+@media(max-width:380px){#waBtnLbl{display:none!important}.secbtn{font-size:12px;padding:0 10px}}
+@media(max-width:470px){
+ .hdr .wrap{height:58px;gap:8px}
+ .brand .btxt{display:none}
+ .brand .mark svg{width:32px;height:32px}
+ .hdr-actions{gap:6px}
+ .hdr-actions .iconbtn{font-size:11.5px;padding:8px 9px!important}
+ .secbtn{height:40px;font-size:12.5px;padding:0 11px}
+ .aboutlnk{display:none}
+ .iconbtn span.langbtnTxt{display:none!important}
+}
 </style>
 </head>
 <body>
+<div class="hint" id="hint" role="status"></div>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-hidden="true">
   <header><h3 id="drawerH"></h3><button class="x" id="drawerX" type="button" aria-label="close">✕</button></header>
@@ -192,7 +214,7 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
 <header class="hdr"><div class="wrap">
   <div class="brand"><span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#fff"/><path d="M24 40 L40 24" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round"/><path d="M27 24 h13 v13" fill="none" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="btxt"><b id="brandName"></b><i id="brandSub"></i></span></div>
   <div class="hdr-actions">
-    <button class="menubtn" id="menuBtn" type="button" aria-label="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button class="secbtn" id="menuBtn" type="button" aria-label="الأقسام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span id="menuBtnLbl"></span></button>
     <a class="iconbtn aboutlnk" id="aboutLink" href="about.html"></a>
     <button class="iconbtn" id="langBtn" type="button"></button>
     <a class="iconbtn brand" id="waBtn" href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg><span id="waBtnLbl"></span></a>
@@ -1066,8 +1088,8 @@ var WA = "https://wa.me/201002483000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%
 var EMAIL = "el.shafei.992006@gmail.com";
 var MONTHS={ar:['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']};
 var T={
- ar:{langBtn:'English',menu:'القائمة',sections:'الأقسام',fieldsL:'المجالات',closeLbl:'إغلاق',copyLbl:'نسخ اللينك',copiedLbl:'اتنسخ',shareVia:'شارك الفرصة',shareNames:{wa:'واتساب',tg:'تليجرام',fb:'فيسبوك',x:'إكس',li:'لينكدإن'},about:'عن الموقع',sadaqaBadge:'صدقة جارية',sadaqaToast:'صدقة جارية، استخدمها وانشرها.',brandName:'فرص',brandSub:'Forsa · Free Opportunities',brandSubShort:'Forsa',docTitle:'فرص · Forsa | فرص مجانية لطلاب مصر',name:'محمد الشافعي',role:'طالب في الفرقة الثالثة، كلية الطب البيطري، جامعة بدر بالقاهرة. بجمع هنا الفرص المجانية اللي تفيد طلاب الجامعات في مصر.',sadaqa:'صدقة جارية، استخدمها وانشرها.',cta:'واتساب',ctaLong:'كلّمنا على واتساب',orEmail:'أو ابعت إيميل: ',title:'فرص مجانية لطلاب مصر',intro:'مؤتمرات وكورسات ومسابقات وفعاليات وتطوعات مجانية، مرتّبة بالأقرب. الأوفلاين كله جوه مصر، والأونلاين من أي مكان.',openLabel:'فرصة مفتوحة',updatedLabel:'آخر تحديث',featH:'أقرب الفرص وأهمها',featL:'مختارة من القائمة، الأقرب أولًا',criteria:'أقرب 6 فرص بالتاريخ، ومتنوعين في المجال والشكل. التنوع بيتم جوّه نفس الفترة القريبة، فمش بيبعد فرصة أقرب.',typeL:'النوع',fieldL:'المجال',all:'الكل',types:{conf:'مؤتمرات',course:'كورسات',event:'فعاليات',comp:'مسابقات',volunteer:'تطوع',online:'أونلاين'},fields:{med:'طبي',eng:'هندسي',ai:'ذكاء اصطناعي',biz:'ريادة أعمال',other:'أخرى'},listH:'كل الفرص',empty:'مفيش فرص في القسم ده دلوقتي. اختار «الكل».',closedH:'اتقفل',when:'الموعد',deadline:'آخر موعد',where:'المكان',elig:'الشروط',contact:'للتواصل',noDeadline:'مفتوح، من غير موعد نهائي',apply:'رابط التقديم',official:'الموقع الرسمي',share:'مشاركة',open:'التسجيل مفتوح',closed:'اتقفل',lastDay:'آخر يوم',one:'باقي يوم',two:'باقي يومين',closing:'آخر تحقق من المواعيد والروابط: 13 ديسمبر 2026. كل الفرص فوق مجانية بالكامل. لو لقيت فرصة جديدة أو رابط مش شغال، كلّمنا على واتساب.',cap:'صورة توضيحية.',days:function(d){return d<=10?'باقي '+d+' أيام':'باقي '+d+' يوم';},count:function(n){return n===1?'فرصة واحدة':(n===2?'فرصتين':(n<=10?n+' فرص':n+' فرصة'));}},
- en:{langBtn:'عربي',menu:'Menu',sections:'Sections',fieldsL:'Fields',closeLbl:'Close',copyLbl:'Copy link',copiedLbl:'Copied',shareVia:'Share this opportunity',shareNames:{wa:'WhatsApp',tg:'Telegram',fb:'Facebook',x:'X',li:'LinkedIn'},about:'About',sadaqaBadge:'Ongoing charity',sadaqaToast:'Sadaqah jariyah. Use it and share it.',brandName:'Forsa',brandSub:'Free opportunities for students in Egypt',brandSubShort:'Free opportunities',docTitle:'Forsa | Free opportunities for students in Egypt',name:'Mohamed Elshafei',role:'Third-year veterinary medicine student at Badr University in Cairo. I collect free opportunities that are useful to university students in Egypt.',sadaqa:'Sadaqah jariyah. Use it and share it.',cta:'WhatsApp',ctaLong:'Message us on WhatsApp',orEmail:'Or email: ',title:'Free opportunities for students in Egypt',intro:'Free conferences, courses, competitions, events and volunteering, sorted nearest first. Everything in person is inside Egypt, online ones come from anywhere.',openLabel:'open opportunities',updatedLabel:'Last updated',featH:'Nearest and most useful',featL:'Picked from the list, nearest first',criteria:'The six nearest by date, varied in field and format. Variety is tried inside the same near window, so it never pushes out a nearer opportunity.',typeL:'Type',fieldL:'Field',all:'All',types:{conf:'Conferences',course:'Courses',event:'Events',comp:'Competitions',volunteer:'Volunteering',online:'Online'},fields:{med:'Medical',eng:'Engineering',ai:'AI',biz:'Business',other:'Other'},listH:'All opportunities',empty:'Nothing in this section right now. Choose All.',closedH:'Closed',when:'Date',deadline:'Deadline',where:'Where',elig:'Eligibility',contact:'Contact',noDeadline:'Open, no announced deadline',apply:'Apply now',official:'Official site',share:'Share',open:'Registration open',closed:'Closed',lastDay:'Last day',one:'1 day left',two:'2 days left',closing:'Dates and links last checked on 13 December 2026. Everything above is completely free. If you find a new opportunity or a broken link, message us on WhatsApp.',cap:'Illustrative image.',days:function(d){return d+' days left';},count:function(n){return n+' '+(n===1?'opportunity':'opportunities');}}
+ ar:{langBtn:'English',menu:'القائمة',sectionsBtn:'الأقسام',hint:'افتح الأقسام من هنا 👆',sections:'الأقسام',fieldsL:'المجالات',closeLbl:'إغلاق',copyLbl:'نسخ اللينك',copiedLbl:'اتنسخ',shareVia:'شارك الفرصة',shareNames:{wa:'واتساب',tg:'تليجرام',fb:'فيسبوك',x:'إكس',li:'لينكدإن'},about:'عن الموقع',sadaqaBadge:'صدقة جارية',sadaqaToast:'صدقة جارية، استخدمها وانشرها.',brandName:'فرص',brandSub:'Forsa · Free Opportunities',brandSubShort:'Forsa',docTitle:'فرص · Forsa | فرص مجانية لطلاب مصر',name:'محمد الشافعي',role:'طالب في الفرقة الثالثة، كلية الطب البيطري، جامعة بدر بالقاهرة. بجمع هنا الفرص المجانية اللي تفيد طلاب الجامعات في مصر.',sadaqa:'صدقة جارية، استخدمها وانشرها.',cta:'واتساب',ctaLong:'كلّمنا على واتساب',orEmail:'أو ابعت إيميل: ',title:'فرص مجانية لطلاب مصر',intro:'مؤتمرات وكورسات ومسابقات وفعاليات وتطوعات مجانية، مرتّبة بالأقرب. الأوفلاين كله جوه مصر، والأونلاين من أي مكان.',openLabel:'فرصة مفتوحة',updatedLabel:'آخر تحديث',featH:'أقرب الفرص وأهمها',featL:'مختارة من القائمة، الأقرب أولًا',criteria:'أقرب 6 فرص بالتاريخ، ومتنوعين في المجال والشكل. التنوع بيتم جوّه نفس الفترة القريبة، فمش بيبعد فرصة أقرب.',typeL:'النوع',fieldL:'المجال',all:'الكل',types:{conf:'مؤتمرات',course:'كورسات',event:'فعاليات',comp:'مسابقات',volunteer:'تطوع',online:'أونلاين'},fields:{med:'طبي',eng:'هندسي',ai:'ذكاء اصطناعي',biz:'ريادة أعمال',other:'أخرى'},listH:'كل الفرص',empty:'مفيش فرص في القسم ده دلوقتي. اختار «الكل».',closedH:'اتقفل',when:'الموعد',deadline:'آخر موعد',where:'المكان',elig:'الشروط',contact:'للتواصل',noDeadline:'مفتوح، من غير موعد نهائي',apply:'رابط التقديم',official:'الموقع الرسمي',share:'مشاركة',open:'التسجيل مفتوح',closed:'اتقفل',lastDay:'آخر يوم',one:'باقي يوم',two:'باقي يومين',closing:'آخر تحقق من المواعيد والروابط: 13 ديسمبر 2026. كل الفرص فوق مجانية بالكامل. لو لقيت فرصة جديدة أو رابط مش شغال، كلّمنا على واتساب.',cap:'صورة توضيحية.',days:function(d){return d<=10?'باقي '+d+' أيام':'باقي '+d+' يوم';},count:function(n){return n===1?'فرصة واحدة':(n===2?'فرصتين':(n<=10?n+' فرص':n+' فرصة'));}},
+ en:{langBtn:'عربي',menu:'Menu',sectionsBtn:'Sections',hint:'Open the sections from here 👆',sections:'Sections',fieldsL:'Fields',closeLbl:'Close',copyLbl:'Copy link',copiedLbl:'Copied',shareVia:'Share this opportunity',shareNames:{wa:'WhatsApp',tg:'Telegram',fb:'Facebook',x:'X',li:'LinkedIn'},about:'About',sadaqaBadge:'Ongoing charity',sadaqaToast:'Sadaqah jariyah. Use it and share it.',brandName:'Forsa',brandSub:'Free opportunities for students in Egypt',brandSubShort:'Free opportunities',docTitle:'Forsa | Free opportunities for students in Egypt',name:'Mohamed Elshafei',role:'Third-year veterinary medicine student at Badr University in Cairo. I collect free opportunities that are useful to university students in Egypt.',sadaqa:'Sadaqah jariyah. Use it and share it.',cta:'WhatsApp',ctaLong:'Message us on WhatsApp',orEmail:'Or email: ',title:'Free opportunities for students in Egypt',intro:'Free conferences, courses, competitions, events and volunteering, sorted nearest first. Everything in person is inside Egypt, online ones come from anywhere.',openLabel:'open opportunities',updatedLabel:'Last updated',featH:'Nearest and most useful',featL:'Picked from the list, nearest first',criteria:'The six nearest by date, varied in field and format. Variety is tried inside the same near window, so it never pushes out a nearer opportunity.',typeL:'Type',fieldL:'Field',all:'All',types:{conf:'Conferences',course:'Courses',event:'Events',comp:'Competitions',volunteer:'Volunteering',online:'Online'},fields:{med:'Medical',eng:'Engineering',ai:'AI',biz:'Business',other:'Other'},listH:'All opportunities',empty:'Nothing in this section right now. Choose All.',closedH:'Closed',when:'Date',deadline:'Deadline',where:'Where',elig:'Eligibility',contact:'Contact',noDeadline:'Open, no announced deadline',apply:'Apply now',official:'Official site',share:'Share',open:'Registration open',closed:'Closed',lastDay:'Last day',one:'1 day left',two:'2 days left',closing:'Dates and links last checked on 13 December 2026. Everything above is completely free. If you find a new opportunity or a broken link, message us on WhatsApp.',cap:'Illustrative image.',days:function(d){return d+' days left';},count:function(n){return n+' '+(n===1?'opportunity':'opportunities');}}
 };
 var lang='ar',tf='all',ff='all';
 var now=Date.now();
@@ -1113,9 +1135,9 @@ function render(){
  var t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
  document.title=t.docTitle;
  var openN=DATA.filter(function(o){return !isClosed(o);}).length;
- document.getElementById('langBtn').innerHTML=I.globe+'<span>'+esc(t.langBtn)+'</span>';
+ document.getElementById('langBtn').innerHTML=I.globe+'<span class="langbtnTxt">'+esc(t.langBtn)+'</span>';
  document.getElementById('aboutLink').textContent=t.about;document.getElementById('aboutF').textContent=t.about;
- document.getElementById('sadaqaBadge').textContent=t.sadaqaBadge;document.getElementById('sadaqaToast').textContent=t.sadaqaToast;
+ document.getElementById('menuBtnLbl').textContent=t.sectionsBtn;document.getElementById('hint').textContent=t.hint;document.getElementById('sadaqaBadge').textContent=t.sadaqaBadge;document.getElementById('sadaqaToast').textContent=t.sadaqaToast;
  document.getElementById('brandName').textContent=t.brandName;document.getElementById('brandSub').textContent=(window.innerWidth<560?t.brandSubShort:t.brandSub);document.getElementById('name2').textContent=t.name;
  
  document.getElementById('sadaqa').textContent=t.sadaqa;
@@ -1184,6 +1206,17 @@ function doShare(id){var o=DATA.filter(function(x){return x.id===id;})[0];if(!o)
 }
 
 document.getElementById('langBtn').onclick=function(){lang=lang==='ar'?'en':'ar';render();};
+
+(function(){
+  var el=document.getElementById('hint');
+  try{ if(localStorage.getItem('forsa-menu-hint')) return; }catch(e){}
+  function hide(){el.classList.remove('on');document.body.classList.remove('hint-on');try{localStorage.setItem('forsa-menu-hint','1');}catch(e){}}
+  setTimeout(function(){el.classList.add('on');document.body.classList.add('hint-on');try{localStorage.setItem('forsa-menu-hint','1');}catch(e){}},900);
+  setTimeout(hide,7200);
+  el.addEventListener('click',hide);
+  el.addEventListener('touchstart',hide,{passive:true});
+})();
+
 setTimeout(function(){var el=document.getElementById('sadaqaToast');el.classList.add('show');setTimeout(function(){el.classList.remove('show');},3200);},700);
 render();
 if(location.hash==='#menu')openDrawer();
