@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alexandria-devfest-2026@forsa-eg.github.io
+DTSTAMP:20261212T234634Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:آخر موعد: Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية
+DESCRIPTION:Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية\nالجهة: GDG Alexandria (مجموعة مطوري جوجل بالإسكندرية)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/\nhttps://forsa-eg.github.io/o/alexandria-devfest-2026.html
+URL:https://forsa-eg.github.io/o/alexandria-devfest-2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية
+END:VALARM
+END:VEVENT
+END:VCALENDAR
