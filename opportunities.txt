@@ -1,0 +1,1036 @@
+# فرص — ملف الفرص
+# كل فرصة عبارة عن مجموعة سطور، وبين كل فرصة والتالية سطر فيه ---
+# انسخ البلوك ده وغيّر القيم، وسيب أي سطر مش عارفه فاضي أو امسحه:
+#
+# العنوان: اسم الفرصة
+# الجهة: الجهة المنظمة
+# النوع: مسابقة
+# المجال: طبي
+# المكان: القاهرة
+# الموعد: 15 يناير 2027
+# آخر ميعاد: 2027-01-15
+# لينك التقديم: https://example.com/apply
+# الموقع الرسمي: https://example.com
+#
+# النوع بيكون واحد من: مؤتمر / كورس / فعالية / مسابقة / تطوع / أونلاين
+# المجال بيكون واحد من: طبي / هندسي / ذكاء اصطناعي / ريادة أعمال / أخرى
+# الشكل (اختياري) بيكون: أوفلاين / أونلاين / الاتنين
+# آخر ميعاد بيتكتب سنة-شهر-يوم زي 2027-01-15، ولو مفيش ميعاد امسح السطر
+# سطور اختيارية كمان: الشروط، ملاحظة، العنوان بالإنجليزي، الكود
+
+العنوان: هاكاثون ابتكارات جراحة الأطفال 2027
+العنوان بالإنجليزي: Pediatric Surgery Innovation Hackathon 2027
+الجهة: صندوق رعاية المبتكرين والنوابغ (ISF) مع المؤسسة العلاجية بوزارة الصحة
+الجهة بالإنجليزي: Innovators Support Fund (ISF) with the Therapeutic Institution at the Ministry of Health
+النوع: مسابقة
+المجال: طبي
+الشكل: أوفلاين
+المكان: أكاديمية الأميرة فاطمة، القاهرة
+المكان بالإنجليزي: Princess Fatima Academy, Cairo
+الموعد: النهائيات يومي 14 و15 يناير 2027
+الموعد بالإنجليزي: Finals on 14 and 15 January 2027
+آخر ميعاد: 2026-12-15
+لينك التقديم: https://innovators.isf.gov.eg/c0p8r/program/pediatric-surgery-innovation-hackathon-2027
+الموقع الرسمي: https://innovators.isf.gov.eg/
+الشروط: طالب أو باحث أو متخصص في الطب أو العلوم أو التكنولوجيا أو ريادة الأعمال. فردي أو فريق.
+الشروط بالإنجليزي: A student, researcher or specialist in medicine, science, technology or entrepreneurship. Individually or as a team.
+ملاحظة: التقديم من صفحة البرنامج بعد إنشاء حساب على منصة الصندوق.
+ملاحظة بالإنجليزي: Apply from the programme page after creating an account on the fund platform.
+الكود: isf-peds-hack
+---
+العنوان: برنامج سفراء الذكاء الاصطناعي، المستوى الأساسي
+العنوان بالإنجليزي: AI Ambassadors Programme, basic level
+الجهة: المعهد القومي للاتصالات (NTI) مع مهندسون من أجل مصر المستدامة
+الجهة بالإنجليزي: National Telecommunication Institute (NTI) with Engineers for a Sustainable Egypt
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين بالكامل
+المكان بالإنجليزي: Fully online
+الموعد: 36 ساعة تدريب + 4 ساعات مشروع عملي
+الموعد بالإنجليزي: 36 training hours plus 4 hours of project work
+آخر ميعاد: 2026-12-15
+لينك التقديم: https://www.nti.sci.eg/ai-ambassadors/
+الموقع الرسمي: https://www.nti.sci.eg/ai-ambassadors/
+الشروط: لغير المتخصصين: طلاب جامعات، عاملين في القطاعين الحكومي والخاص، وأي حد مهتم.
+الشروط بالإنجليزي: For non-specialists: university students, public and private sector staff, and anyone interested.
+ملاحظة: التسجيل في الدفعة الجديدة قافل 15 ديسمبر. البرنامج مجاني وشهادته من المعهد.
+ملاحظة بالإنجليزي: Registration for the new cohort closes 15 December. The programme is free and the certificate comes from the institute.
+الكود: nti-ai-ambassadors
+---
+العنوان: هاكاثون الذكاء الاصطناعي في المالية العامة
+العنوان بالإنجليزي: AI in Public Finance Hackathon
+الجهة: وزارة المالية مع وزارة الاتصالات وإيتيدا
+الجهة بالإنجليزي: Ministry of Finance with the Ministry of Communications and ITIDA
+النوع: مسابقة
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: مصر، التفاصيل على موقع المسابقة
+المكان بالإنجليزي: Egypt. Details on the competition site
+الموعد: المواعيد التفصيلية على موقع المسابقة
+الموعد بالإنجليزي: Detailed dates on the competition site
+آخر ميعاد: 2026-12-17
+لينك التقديم: https://impacthackathon.itida.gov.eg/
+الموقع الرسمي: https://impacthackathon.itida.gov.eg/
+الشروط: شركات ناشئة مسجلة قانونيًا في مصر تأسست بعد 2019، أو فرق محترفين من 3 إلى 5 أفراد.
+الشروط بالإنجليزي: Startups legally registered in Egypt and founded after 2019, or professional teams of 3 to 5 people.
+ملاحظة: التسجيل قافل 17 ديسمبر. في جوائز مالية وفرصة تنفيذ الحل مع الوزارة.
+ملاحظة بالإنجليزي: Registration closes 17 December. There are cash prizes and a chance to implement the solution with the ministry.
+الكود: mof-ai-hack
+---
+العنوان: Cairo | Claude for Everyone
+العنوان بالإنجليزي: Cairo | Claude for Everyone
+الجهة: مجتمع Claude مصر
+الجهة بالإنجليزي: Claude Community Egypt
+النوع: فعالية
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: القاهرة، العنوان بيتبعت للمقبولين بس
+المكان بالإنجليزي: Cairo. The address goes to approved guests only
+الموعد: الجمعة 25 ديسمبر 2026، من 2 لـ6 العصر
+الموعد بالإنجليزي: Friday 25 December 2026, 2 to 6 pm
+لينك التقديم: https://luma.com/claude-cairo-1
+الموقع الرسمي: https://claudeegypt.com
+الشروط: مجاني ومفتوح لأي حد بيستخدم Claude أو عايز يبدأ. مفيش كود مطلوب.
+الشروط بالإنجليزي: Free and open to anyone who uses Claude or wants to start. No coding needed.
+ملاحظة: التسجيل بالموافقة، والأماكن محدودة. لازم تكتب كل بياناتك عشان الموافقة.
+ملاحظة بالإنجليزي: Registration needs approval and places are limited. Fill in every field to be approved.
+الكود: claude-cairo
+---
+العنوان: هاكاثون السياحة الذكية والتراث الثقافي 2027
+العنوان بالإنجليزي: Smart Tourism and Cultural Heritage Hackathon 2027
+الجهة: جامعة بنها مع وزارة التعليم العالي والبحث العلمي
+الجهة بالإنجليزي: Benha University with the Ministry of Higher Education and Scientific Research
+النوع: مسابقة
+المجال: هندسي
+الشكل: أوفلاين
+المكان: جامعة بنها
+المكان بالإنجليزي: Benha University
+الموعد: فبراير 2027
+الموعد بالإنجليزي: February 2027
+آخر ميعاد: 2026-12-31
+لينك التقديم: https://mail.hackathon.bu.edu.eg/en/register
+الموقع الرسمي: https://bu.edu.eg/BUNews/31119
+الشروط: فرق من فردين لخمسة أفراد.
+الشروط بالإنجليزي: Teams of 2 to 5 people.
+ملاحظة: الإصدار السادس. المسارات: سياحة الواقع الافتراضي، التذاكر الذكية، رقمنة التراث، وتحليلات بيانات السياحة.
+ملاحظة بالإنجليزي: Sixth edition. Tracks include virtual and augmented reality tourism, smart ticketing, digitising heritage, and tourism data analytics.
+الكود: bu-tourism-hack
+---
+العنوان: AAIC Neuroscience Next 2027
+العنوان بالإنجليزي: AAIC Neuroscience Next 2027
+الجهة: جمعية الزهايمر (Alzheimer's Association)
+الجهة بالإنجليزي: Alzheimer's Association
+النوع: مؤتمر
+المجال: طبي
+الشكل: الاتنين
+المكان: أونلاين، أو حضور في فرع القاهرة بالجامعة الأمريكية
+المكان بالإنجليزي: Online, or in person at the Cairo hub at AUC
+الموعد: من 15 إلى 18 فبراير 2027
+الموعد بالإنجليزي: 15 to 18 February 2027
+لينك التقديم: https://www.alz.org/neurosciencenext
+الموقع الرسمي: https://www.alz.org/neurosciencenext
+الشروط: مفتوح لطلاب وباحثين في أول الطريق. الحضور مجاني بالكامل.
+الشروط بالإنجليزي: Open to students and early-career researchers. Free to attend.
+ملاحظة: لو عايز تحضر في القاهرة: سجّل في المؤتمر الأول، وبعدها بيوصلك إيميل لتسجيل فرع القاهرة.
+ملاحظة بالإنجليزي: To attend in Cairo, register for the conference first. You then get an email to register for the Cairo hub.
+الكود: aaic-2027
+---
+العنوان: منتدى الابتكار والاستثمار العربي 2027، النسخة الخامسة
+العنوان بالإنجليزي: Arab Innovation and Investment Forum 2027, fifth edition
+الجهة: إنوفست القابضة
+الجهة بالإنجليزي: Innovest Holding
+النوع: مؤتمر
+المجال: ريادة أعمال
+الشكل: أوفلاين
+المكان: القاهرة: جامعة الدول العربية ومركز القاهرة الدولي للمؤتمرات
+المكان بالإنجليزي: Cairo: Arab League headquarters and Cairo International Convention Centre
+الموعد: من 11 إلى 13 يناير 2027
+الموعد بالإنجليزي: 11 to 13 January 2027
+لينك التقديم: https://www.innovest-holding.com/forum/registration
+الموقع الرسمي: https://www.innovest-arab.com
+ملاحظة: التسجيل على الموقع بيوصلك بتفاصيل الحضور. المنتدى تحت رعاية وزارة الشباب والرياضة.
+ملاحظة بالإنجليزي: Registering on the site gets you the attendance details. The forum is held under the patronage of the Ministry of Youth and Sports.
+الكود: innovest-forum-2027
+---
+العنوان: ITIDA Gigs، الدفعة الثانية
+العنوان بالإنجليزي: ITIDA Gigs, second cohort
+الجهة: إيتيدا (ITIDA) مع Sprints
+الجهة بالإنجليزي: ITIDA with Sprints
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: الاتنين
+المكان: أونلاين + ورش حضورية في مراكز كريتيفا
+المكان بالإنجليزي: Online plus in-person workshops at Creativa hubs
+الموعد: 3 شهور: 12 ويبينار و6 ورش و10 ساعات أسبوعيًا
+الموعد بالإنجليزي: 3 months: 12 webinars, 6 workshops, 10 hours a week
+لينك التقديم: https://sprints.ai/en-us/itida-gigs/apply
+الموقع الرسمي: https://itida.gov.eg/Arabic/Programs/itida-gigs-freelancing-program/Pages/default.aspx
+الشروط: إنجليزي B1 على الأقل، ودخل من العمل الحر أقل من 1200 دولار في آخر 12 شهر. البرنامج ممول بالكامل.
+الشروط بالإنجليزي: English at B1 or above, and freelance income under 1,200 USD in the last 12 months. Fully funded.
+الكود: itida-gigs
+---
+العنوان: أكاديمية التعلم الإلكتروني لمنظمة الأغذية والزراعة
+العنوان بالإنجليزي: FAO elearning Academy
+الجهة: منظمة الأغذية والزراعة للأمم المتحدة (FAO)
+الجهة بالإنجليزي: Food and Agriculture Organization of the United Nations (FAO)
+النوع: كورس
+المجال: طبي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: كورسات قصيرة، من ساعة لعدة ساعات
+الموعد بالإنجليزي: Short courses, from one hour to several
+لينك التقديم: https://elearning.fao.org/
+الموقع الرسمي: https://elearning.fao.org/
+ملاحظة: كورسات مجانية متعددة اللغات، ومنها صحة الحيوان والأمن الحيوي. راجع شروط الشهادة في صفحة كل كورس.
+ملاحظة بالإنجليزي: Free multilingual courses, including animal health and biosecurity. Check the certificate terms on each course page.
+الكود: fao-elearning
+---
+العنوان: OpenWHO، مواد منظمة الصحة العالمية
+العنوان بالإنجليزي: OpenWHO, World Health Organization materials
+الجهة: منظمة الصحة العالمية (WHO)
+الجهة بالإنجليزي: World Health Organization (WHO)
+النوع: كورس
+المجال: طبي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح في أي وقت
+الموعد بالإنجليزي: Open any time
+لينك التقديم: https://openwho.org/
+الموقع الرسمي: https://openwho.org/
+ملاحظة: مفتوح من غير تسجيل، ومواده عن الطوارئ الصحية والأوبئة. مفيش شهادة.
+ملاحظة بالإنجليزي: Open without registration. The material covers health emergencies and outbreaks. No certificate.
+الكود: openwho
+---
+العنوان: مستقبلنا رقمي FWD 2.0
+العنوان بالإنجليزي: Egypt FWD 2.0
+الجهة: إيتيدا (ITIDA)، وزارة الاتصالات وتكنولوجيا المعلومات
+الجهة بالإنجليزي: ITIDA, Ministry of Communications and Information Technology
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين
+المكان بالإنجليزي: Online
+الموعد: مبادرة مدتها 18 شهر بمنح متعددة
+الموعد بالإنجليزي: An 18-month initiative with several scholarships
+لينك التقديم: https://itida.gov.eg/Arabic/Programs/future-work-is-digital/Pages/default.aspx
+الموقع الرسمي: https://itida.gov.eg/Arabic/Programs/future-work-is-digital/Pages/default.aspx
+ملاحظة: منح دراسية على مسارات Udacity مع مشاريع ومراجعة من خبراء وندوات دعم.
+ملاحظة بالإنجليزي: Scholarships on Udacity tracks, with projects, expert review and support webinars.
+الكود: egypt-fwd
+---
+العنوان: OpenLearn، كورسات الجامعة المفتوحة
+العنوان بالإنجليزي: OpenLearn, free courses from The Open University
+الجهة: الجامعة المفتوحة (The Open University)، بريطانيا
+الجهة بالإنجليزي: The Open University, UK
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح في أي وقت
+الموعد بالإنجليزي: Open any time
+لينك التقديم: https://www.open.edu/openlearn/free-courses
+الموقع الرسمي: https://www.open.edu/openlearn/free-courses
+ملاحظة: مئات الكورسات المجانية، أكبرها في العلوم والرياضيات والتكنولوجيا، وبعضها بشارة رقمية. الكورسات بالإنجليزية.
+ملاحظة بالإنجليزي: Hundreds of free courses, the largest group in science, maths and technology, and some carry a digital badge. The courses are in English.
+الكود: openlearn
+---
+العنوان: Hult Prize 2027
+العنوان بالإنجليزي: Hult Prize 2027
+الجهة: Hult Prize Foundation
+الجهة بالإنجليزي: Hult Prize Foundation
+النوع: مسابقة
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين، ومراحل محلية في جامعات
+المكان بالإنجليزي: Online, with local rounds at universities
+الموعد: مرحلة التصفيات حتى 28 فبراير 2027
+الموعد بالإنجليزي: Qualifiers stage runs to 28 February 2027
+آخر ميعاد: 2027-02-28
+لينك التقديم: https://www.hultprize.org/en/register
+الموقع الرسمي: https://www.hultprize.org/
+الشروط: فرق من 2 إلى 4 أعضاء مسجلين في جامعة، وكل الأعضاء 18 سنة على الأقل بحلول 28 فبراير 2027.
+الشروط بالإنجليزي: Teams of 2 to 4 members enrolled at a university. Every member must be 18 or older by 28 February 2027.
+ملاحظة: أكبر مسابقة شركات ناشئة للطلاب في العالم. التسجيل مجاني.
+ملاحظة بالإنجليزي: The largest student startup competition in the world. Registration is free.
+الكود: hult-prize-2027
+---
+العنوان: PgDay Egypt 2027
+العنوان بالإنجليزي: PgDay Egypt 2027
+الجهة: PostgreSQL Egypt
+الجهة بالإنجليزي: PostgreSQL Egypt
+النوع: فعالية
+المجال: هندسي
+الشكل: أوفلاين
+المكان: مكتب Incorta في القاهرة الجديدة
+المكان بالإنجليزي: Incorta office, New Cairo
+الموعد: السبت 30 يناير 2027
+الموعد بالإنجليزي: Saturday 30 January 2027
+لينك التقديم: https://2027.pgegypt.org/register
+الموقع الرسمي: https://2027.pgegypt.org/
+ملاحظة: الحضور مجاني، والمقاعد محدودة بالمكان. التأكيد بيوصلك بإيميل فيه QR.
+ملاحظة بالإنجليزي: Free to attend and seats are limited by the venue. Confirmation arrives by email with a QR code.
+الكود: pgday-egypt-2027
+---
+العنوان: التطوع في منتدى الابتكار والاستثمار العربي 2027
+العنوان بالإنجليزي: Volunteering at the Arab Innovation and Investment Forum 2027
+الجهة: إنوفست القابضة
+الجهة بالإنجليزي: Innovest Holding
+النوع: تطوع
+المجال: ريادة أعمال
+الشكل: أوفلاين
+المكان: القاهرة: جامعة الدول العربية ومركز القاهرة الدولي للمؤتمرات
+المكان بالإنجليزي: Cairo: Arab League headquarters and Cairo International Convention Centre
+الموعد: من 11 إلى 13 يناير 2027
+الموعد بالإنجليزي: 11 to 13 January 2027
+لينك التقديم: https://www.innovest-holding.com/forum/registration
+الموقع الرسمي: https://www.innovest-arab.com
+الشروط: من 18 سنة وأكثر.
+الشروط بالإنجليزي: 18 and older.
+ملاحظة: شهادة تطوع معتمدة، وتدريب تأهيلي قبل الفعالية، ومجالات: الاستقبال، تنظيم الجلسات، المعرض، الإعلام، والدعم اللوجستي.
+ملاحظة بالإنجليزي: An accredited volunteering certificate, a preparation training before the event, and roles in reception, session management, the exhibition, media and logistics.
+الكود: innovest-volunteer
+---
+العنوان: التطوع في الهلال الأحمر المصري
+العنوان بالإنجليزي: Volunteering with the Egyptian Red Crescent
+الجهة: الهلال الأحمر المصري
+الجهة بالإنجليزي: Egyptian Red Crescent
+النوع: تطوع
+المجال: طبي
+الشكل: أوفلاين
+المكان: فرع في كل محافظة، أو عبر الإنترنت
+المكان بالإنجليزي: A branch in every governorate, or online
+الموعد: مستمر
+الموعد بالإنجليزي: Ongoing
+لينك التقديم: https://ercvolunteers.org/
+الموقع الرسمي: https://egyptianrc.org/ar/volunteer
+الشروط: 16 سنة أو أكثر. مفيش شرط تخصص دراسي.
+الشروط بالإنجليزي: 16 or older. No specific field of study required.
+ملاحظة: شهادة تطوع معترف بها في معظم الدول، ومنصة تدريب للمتطوعين. التسجيل من النظام الإلكتروني للتطوع.
+ملاحظة بالإنجليزي: A volunteering certificate recognised in most countries, plus a training platform for volunteers. Register through the online volunteering system.
+الكود: red-crescent
+---
+العنوان: Inspire 2027، مؤتمر أونلاين مجاني
+العنوان بالإنجليزي: Inspire 2027, free online conference
+الجهة: TranslaStars
+الجهة بالإنجليزي: TranslaStars
+النوع: أونلاين
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين
+المكان بالإنجليزي: Online
+الموعد: يومي 23 و24 فبراير 2027
+الموعد بالإنجليزي: 23 and 24 February 2027
+لينك التقديم: https://inspire.translastars.com/
+الموقع الرسمي: https://inspire.translastars.com/
+ملاحظة: مجاني بالكامل من غير تذكرة، وكل الجلسات بتتسجل. اليوم الأول مفتوح لأي حد عايز يقدم.
+ملاحظة بالإنجليزي: Completely free with no ticket, and every session is recorded. Day one is open to anyone who wants to present.
+الكود: inspire-2027
+---
+العنوان: AI Hackathon 2026، جامعة الشرق الأوسط للعلوم
+العنوان بالإنجليزي: AI Hackathon 2026, Arab Open University
+الجهة: Arab Open University (AOU)، فرع مصر
+الجهة بالإنجليزي: Arab Open University (AOU), Egypt
+النوع: مسابقة
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: مدينة الشروق، القاهرة
+المكان بالإنجليزي: El-Shorouk City, Cairo
+الموعد: ضمن AI Summit 2026
+الموعد بالإنجليزي: Part of AI Summit 2026
+آخر ميعاد: 2026-12-03
+لينك التقديم: https://www.aou.edu.eg/media/pages/news-item.aspx?iid=72
+الموقع الرسمي: https://www.aou.edu.eg/media/pages/news-item.aspx?iid=72
+الشروط: طلاب جامعات، فرق من 3 لـ5 أعضاء. الدخول مجاني.
+الشروط بالإنجليزي: University students, teams of 3 to 5. Free to enter.
+ملاحظة: جوائز بقيمة 10 آلاف دولار. التسجيل اتقفل 3 ديسمبر 2026.
+ملاحظة بالإنجليزي: Prizes worth 10,000 USD. Registration closed on 3 December 2026.
+الكود: aou-ai-hackathon
+---
+العنوان: الجامعي المثقف، المشروع الوطني للقراءة
+العنوان بالإنجليزي: National Reading Programme, University Reader track
+الجهة: المشروع الوطني للقراءة مع وزارة التعليم العالي والبحث العلمي
+الجهة بالإنجليزي: National Reading Programme with the Ministry of Higher Education and Scientific Research
+النوع: مسابقة
+المجال: أخرى
+الشكل: أوفلاين
+المكان: على مستوى الجمهورية
+المكان بالإنجليزي: Nationwide in Egypt
+الموعد: الموسم السادس 2026/2027
+الموعد بالإنجليزي: Sixth season, 2026/2027
+لينك التقديم: https://readingapp.nationalreadingprogramme.com/university-student-register
+الموقع الرسمي: https://nationalreadingprogramme.com/
+الشروط: طلبة الجامعات والمعاهد المصرية. المستوى الفضي: 30 كتاب في 5 مجالات على الأقل.
+الشروط بالإنجليزي: Students at Egyptian universities and institutes. Silver level: 30 books across at least 5 fields.
+ملاحظة: جوائز المستوى الفضي من 25 ألف جنيه لحد 250 ألف جنيه للفائز الأول على الجمهورية.
+ملاحظة بالإنجليزي: Silver level prizes run from 25,000 EGP up to 250,000 EGP for the national first place.
+الكود: nrp-university
+---
+العنوان: شباب مستدام، فتح باب التطوع
+العنوان بالإنجليزي: Shabab Mostadam volunteering
+الجهة: شباب مستدام، تحت رعاية وزارة الشباب والرياضة
+الجهة بالإنجليزي: Shabab Mostadam, under the patronage of the Ministry of Youth and Sports
+النوع: تطوع
+المجال: أخرى
+الشكل: أوفلاين
+المكان: فروع في المحافظات، أو الديوان العام
+المكان بالإنجليزي: Branches in the governorates, or the head office
+الموعد: مستمر
+الموعد بالإنجليزي: Ongoing
+لينك التقديم: https://shababmostadam.org/join
+الموقع الرسمي: https://shababmostadam.org/
+الشروط: تختار القسم: موارد بشرية، علاقات عامة وشراكات، وغيره.
+الشروط بالإنجليزي: You pick a department: HR, public relations and partnerships, and others.
+ملاحظة: الفورم بيطلب صورة شخصية، والسيرة الذاتية اختيارية.
+ملاحظة بالإنجليزي: The form asks for a photo. A CV is optional.
+الكود: shabab-mostadam
+---
+العنوان: التطوع أونلاين مع الأمم المتحدة
+العنوان بالإنجليزي: Online volunteering with the United Nations
+الجهة: برنامج الأمم المتحدة للمتطوعين (UNV)
+الجهة بالإنجليزي: United Nations Volunteers (UNV)
+النوع: تطوع
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مهام مفتوحة طول السنة
+الموعد بالإنجليزي: Assignments open all year
+لينك التقديم: https://app.unv.org/opportunities?type=online
+الموقع الرسمي: https://www.unv.org/become-online-volunteer
+ملاحظة: تسجل بروفايل على منصة UVP، وبعدها تقدم على المهام المتاحة. مفتوح لأي حد في أي دولة.
+ملاحظة بالإنجليزي: Register a profile on the UVP platform, then apply to open assignments. Open to anyone in any country.
+الكود: unv-online
+---
+العنوان: TeachingEnglish Online Conference 2027
+العنوان بالإنجليزي: TeachingEnglish Online Conference 2027
+الجهة: British Council، TeachingEnglish
+الجهة بالإنجليزي: British Council, TeachingEnglish
+النوع: أونلاين
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين
+المكان بالإنجليزي: Online
+الموعد: من 28 إلى 30 يناير 2027
+الموعد بالإنجليزي: 28 to 30 January 2027
+لينك التقديم: https://www.teachingenglish.org.uk/teachers/webinars/teachingenglish-online-conference-2027
+الموقع الرسمي: https://www.teachingenglish.org.uk/teachers/webinars/teachingenglish-online-conference-2027
+ملاحظة: كل يوم له رابط تسجيل لوحده. وفيه بث مباشر من غير تسجيل على فيسبوك ويوتيوب.
+ملاحظة بالإنجليزي: Each day has its own registration link. There is also a live stream with no registration on Facebook and YouTube.
+الكود: teachingenglish-2027
+---
+العنوان: Science Slam، الجامعة الأمريكية بالقاهرة
+العنوان بالإنجليزي: Science Slam at the American University in Cairo
+الجهة: الجامعة الأمريكية بالقاهرة (AUC)
+الجهة بالإنجليزي: The American University in Cairo (AUC)
+النوع: مسابقة
+المجال: أخرى
+الشكل: أوفلاين
+المكان: القاهرة، حرم الجامعة الأمريكية بالقاهرة الجديدة
+المكان بالإنجليزي: Cairo, AUC New Cairo campus
+الموعد: 21 مارس 2027، من 12 لـ2 الضهر
+الموعد بالإنجليزي: 21 March 2027, 12 to 2 pm
+آخر ميعاد: 2026-12-12
+لينك التقديم: https://www.aucegypt.edu/research/convention/science-slam
+الموقع الرسمي: https://www.aucegypt.edu/research/convention/science-slam
+الشروط: طلاب بكالوريوس ودراسات عليا من أي تخصص، فردي أو فريق.
+الشروط بالإنجليزي: Undergraduate and postgraduate students from any discipline, alone or in a team.
+ملاحظة: جوائز 15 و13 و10 آلاف جنيه. التقديم المبكر للمقترحات اتقفل 12 ديسمبر 2026، راجع الصفحة لو فيه موعد تاني.
+ملاحظة بالإنجليزي: Prizes of 15,000, 13,000 and 10,000 EGP. Early proposal submission closed on 12 December 2026. Check the page for a later round.
+الكود: auc-science-slam
+---
+العنوان: مبادرة دعم مشروعات التخرج الابتكارية 2026/2027
+العنوان بالإنجليزي: Innovative Graduation Projects Support 2026/2027
+الجهة: صندوق رعاية المبتكرين والنوابغ (ISF)
+الجهة بالإنجليزي: Innovators Support Fund (ISF)
+النوع: مسابقة
+المجال: هندسي
+الشكل: أوفلاين
+المكان: على مستوى الجامعات المصرية
+المكان بالإنجليزي: Across Egyptian universities
+الموعد: التقديم من 1 إلى 20 ديسمبر 2026
+الموعد بالإنجليزي: Applications from 1 to 20 December 2026
+آخر ميعاد: 2026-12-20
+لينك التقديم: https://innovators.isf.gov.eg/ag52n/program/graduationprojects
+الموقع الرسمي: https://innovators.isf.gov.eg/ag52n/program/graduationprojects
+الشروط: مشروع تخرج معتمد، طلاب في السنة النهائية، ومشرف أكاديمي معتمد. فرق متعددة التخصصات.
+الشروط بالإنجليزي: An approved graduation project, final-year students, and an approved academic supervisor. Multidisciplinary teams.
+ملاحظة: دعم فني ومعملي وربط بالصناعة، وحماية للمشروعات القابلة للتسجيل كملكية فكرية. التقديم على منصة الصندوق بعد إنشاء حساب.
+ملاحظة بالإنجليزي: Technical and lab support, links with industry, and protection for projects that can be registered as intellectual property. Apply on the fund platform after creating an account.
+الكود: isf-graduation-projects
+---
+العنوان: Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب العرب
+العنوان بالإنجليزي: Rally Egypt 2027, entrepreneurship competition for Arab students
+الجهة: الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري (AAST)، مركز ريادة الأعمال
+الجهة بالإنجليزي: AAST Entrepreneurship Center
+النوع: مسابقة
+المجال: ريادة أعمال
+الشكل: الاتنين
+المكان: تصفيات أونلاين ونهائيات في مصر
+المكان بالإنجليزي: Online rounds, finals in Egypt
+الموعد: التقديم مفتوح لآخر يناير 2027
+الموعد بالإنجليزي: Applications open until 31 January 2027
+آخر ميعاد: 2027-01-31
+لينك التقديم: https://entrepreneurshiprally.com/apply-now/
+الموقع الرسمي: https://entrepreneurshiprally.com/
+الشروط: فرق من فرد لخمسة أفراد، السن من 18 لـ30 سنة، طلاب أو خريجين، و50% على الأقل من الفريق مسجلين في جامعة عربية بإثبات قيد. مطلوب خطة عمل.
+الشروط بالإنجليزي: Teams of one to five, ages 18 to 30, undergraduates or postgraduates, with at least 50% of the team enrolled at an Arab university and proof of enrolment. A business plan is required.
+ملاحظة: التقديم من صفحة Apply now على الموقع الرسمي.
+ملاحظة بالإنجليزي: Apply through the Apply now page on the official site.
+الكود: rally-egypt-2027
+---
+العنوان: هاكاثون السياحة الذكية والتراث الثقافي 2027
+العنوان بالإنجليزي: Smart Tourism and Cultural Heritage Hackathon 2027
+الجهة: جامعة بنها مع وزارة التعليم العالي والبحث العلمي
+الجهة بالإنجليزي: Benha University with the Ministry of Higher Education and Scientific Research
+النوع: مسابقة
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: جامعة بنها، القليوبية
+المكان بالإنجليزي: Benha University, Qalyubia
+الموعد: الهاكاثون في فبراير 2027، والتسجيل من 1 إلى 31 ديسمبر 2026
+الموعد بالإنجليزي: Hackathon in February 2027; registration 1 to 31 December 2026
+آخر ميعاد: 2026-12-31
+لينك التقديم: https://hackathon.bu.edu.eg
+الموقع الرسمي: https://www.fsed.bu.edu.eg/item/2960-2027
+الشروط: طلاب الجامعات والمعاهد المصرية، فرق من فردين إلى 5 أفراد
+الشروط بالإنجليزي: Students of Egyptian universities and institutes, teams of 2 to 5
+ملاحظة: الإصدار السادس، ومسارات الهاكاثون: السياحة بالواقع الافتراضي والمعزز، تطبيقات السفر الذكية، تخصيص تجربة السائح، أنظمة التذاكر الذكية، رقمنة التراث بالذكاء الاصطناعي، وتحليلات بيانات السياحة.
+ملاحظة بالإنجليزي: Sixth edition. Tracks: VR and AR tourism, smart travel apps, personalised visitor experience, smart ticketing, AI heritage digitisation, and tourism data analytics.
+الكود: bu-smart-tourism-2027
+---
+العنوان: CS50x 2026: مقدمة علوم الحاسب من هارفارد
+العنوان بالإنجليزي: CS50x 2026: Harvard's Introduction to Computer Science
+الجهة: جامعة هارفارد (Harvard University)
+الجهة بالإنجليزي: Harvard University
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://cs50.harvard.edu/x/
+الموقع الرسمي: https://cs50.harvard.edu/
+الشروط: مفتوح للكل ومجاني بالكامل، والشهادة الرسمية من edX اختيارية ومدفوعة
+الشروط بالإنجليزي: Open to everyone and completely free; the official edX certificate is optional and paid
+ملاحظة: أشهر كورس مقدمة لعلوم الحاسب في العالم، بمحاضرات وتمارين وتصحيح تلقائي، ومناسب لو مبتدئ تمامًا.
+ملاحظة بالإنجليزي: The best-known introduction to computer science, with lectures, problem sets and automatic checks. Beginner friendly.
+الكود: cs50x-2026
+---
+العنوان: MIT OpenCourseWare: كورسات معهد ماساتشوستس للتكنولوجيا مفتوحة
+العنوان بالإنجليزي: MIT OpenCourseWare: MIT courses, open to all
+الجهة: معهد ماساتشوستس للتكنولوجيا (MIT)
+الجهة بالإنجليزي: Massachusetts Institute of Technology (MIT)
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://ocw.mit.edu/search/
+الموقع الرسمي: https://ocw.mit.edu/
+الشروط: مجاني للكل بدون تسجيل، وبدون شهادة
+الشروط بالإنجليزي: Free for everyone with no registration; no certificate
+ملاحظة: أكثر من 2500 كورس بمواد المحاضرات والامتحانات والحلول في الهندسة والعلوم والاقتصاد وإدارة الأعمال.
+ملاحظة بالإنجليزي: Over 2,500 courses with lecture notes, exams and solutions across engineering, science, economics and management.
+الكود: mit-ocw
+---
+العنوان: Cisco Networking Academy: كورسات مجانية في الشبكات والأمن السيبراني وبايثون
+العنوان بالإنجليزي: Cisco Networking Academy: free networking, cybersecurity and Python courses
+الجهة: سيسكو (Cisco)
+الجهة بالإنجليزي: Cisco
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://skillsforall.com/catalog
+الموقع الرسمي: https://skillsforall.com/
+الشروط: مجاني بالكامل مع شهادات إتمام مجانية
+الشروط بالإنجليزي: Completely free with free completion badges
+ملاحظة: مسارات كاملة في أساسيات الشبكات والأمن السيبراني وعلوم البيانات وبايثون، مناسبة كبداية قوية لسوق العمل.
+ملاحظة بالإنجليزي: Full learning paths in networking basics, cybersecurity, data science and Python. A strong start for the job market.
+الكود: cisco-skillsforall
+---
+العنوان: IBM SkillsBuild: كورسات مجانية في الذكاء الاصطناعي والأمن السيبراني
+العنوان بالإنجليزي: IBM SkillsBuild: free AI and cybersecurity courses
+الجهة: IBM
+الجهة بالإنجليزي: IBM
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://skillsbuild.org/students
+الموقع الرسمي: https://skillsbuild.org/
+الشروط: مجاني للطلاب، وبتاخد شهادات إتمام رقمية
+الشروط بالإنجليزي: Free for students, with digital completion credentials
+ملاحظة: مسارات في الذكاء الاصطناعي والأمن السيبراني وتحليل البيانات وأساسيات البرمجة، وموجهة للطلاب والباحثين عن أول شغل.
+ملاحظة بالإنجليزي: Paths in AI, cybersecurity, data analysis and programming basics, built for students and first-job seekers.
+الكود: ibm-skillsbuild
+---
+العنوان: Grow with Google: كورسات مجانية في المهارات الرقمية والتسويق
+العنوان بالإنجليزي: Grow with Google: free digital skills and marketing courses
+الجهة: جوجل (Google)
+الجهة بالإنجليزي: Google
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://learndigital.withgoogle.com/digitalgarage
+الموقع الرسمي: https://grow.google/
+الشروط: مجاني بالكامل، وبعض المسارات ليها شهادة معتمدة من جوجل
+الشروط بالإنجليزي: Completely free; some tracks include a Google certificate
+ملاحظة: كورسات في التسويق الرقمي وإدارة المشاريع والذكاء الاصطناعي في العمل، مع اختبارات نهائية وشهادات.
+ملاحظة بالإنجليزي: Courses in digital marketing, project management and AI at work, with final assessments and certificates.
+الكود: google-digital-garage
+---
+العنوان: Kaggle Learn: كورسات مجانية في البيانات والذكاء الاصطناعي
+العنوان بالإنجليزي: Kaggle Learn: free data and AI courses
+الجهة: Kaggle (تابعة لجوجل)
+الجهة بالإنجليزي: Kaggle (a Google company)
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://www.kaggle.com/learn
+الموقع الرسمي: https://www.kaggle.com/
+الشروط: مجاني بالكامل بحساب Kaggle مجاني
+الشروط بالإنجليزي: Completely free with a free Kaggle account
+ملاحظة: كورسات قصيرة عمليّة في بايثون وتحليل البيانات وتعلّم الآلة، وكل كورس بيخلص بمشروع صغير على منصة Kaggle نفسها.
+ملاحظة بالإنجليزي: Short hands-on courses in Python, data analysis and machine learning, each ending with a small project on Kaggle itself.
+الكود: kaggle-learn
+---
+العنوان: أكاديمية يونيسف (Agora): كورسات مجانية في حقوق الطفل والعمل الإنساني
+العنوان بالإنجليزي: UNICEF Agora: free courses on child rights and humanitarian work
+الجهة: يونيسف (UNICEF)
+الجهة بالإنجليزي: UNICEF
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://agora.unicef.org/
+الموقع الرسمي: https://www.unicef.org/
+الشروط: مجاني بحساب مجاني على المنصة
+الشروط بالإنجليزي: Free with a free account on the platform
+ملاحظة: كورسات في حقوق الطفل والحماية والمتابعة والتقييم والعمل الإنساني، وبتفيد أي حد مهتم بالعمل التنموي أو التطوعي.
+ملاحظة بالإنجليزي: Courses on child rights, protection, monitoring and evaluation, and humanitarian work. Useful for anyone interested in development or volunteering.
+الكود: unicef-agora
+---
+العنوان: Microsoft Learn: مسارات تدريب مجانية في Azure والذكاء الاصطناعي والبرمجة
+العنوان بالإنجليزي: Microsoft Learn: free training paths in Azure, AI and programming
+الجهة: مايكروسوفت (Microsoft)
+الجهة بالإنجليزي: Microsoft
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://learn.microsoft.com/en-us/training/
+الموقع الرسمي: https://learn.microsoft.com/
+الشروط: مجاني بالكامل، وامتحانات الشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Completely free; the paid certification exams are optional
+ملاحظة: مسارات كاملة في Azure وعلوم البيانات والذكاء الاصطناعي وأساسيات الأمن، بتمارين عملية على المنصة نفسها.
+ملاحظة بالإنجليزي: Full paths in Azure, data science, AI and security basics, with hands-on exercises on the platform itself.
+الكود: microsoft-learn
+---
+العنوان: Stanford Online: كورسات مجانية من جامعة ستانفورد
+العنوان بالإنجليزي: Stanford Online: free courses from Stanford University
+الجهة: جامعة ستانفورد (Stanford University)
+الجهة بالإنجليزي: Stanford University
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://online.stanford.edu/free-courses
+الموقع الرسمي: https://online.stanford.edu/
+الشروط: مجاني بالكامل، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Completely free; paid certificates are optional
+ملاحظة: مجموعة مختارة من كورسات ستانفورد المجانية في البرمجة والذكاء الاصطناعي والصحة والطاقة.
+ملاحظة بالإنجليزي: A selected set of free Stanford courses in programming, AI, health and energy.
+الكود: stanford-free
+---
+العنوان: Saylor University: كورسات جامعية مجانية في الإدارة والبرمجة
+العنوان بالإنجليزي: Saylor University: free university-level courses in business and computing
+الجهة: Saylor University
+الجهة بالإنجليزي: Saylor University
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://learn.saylor.org/
+الموقع الرسمي: https://www.saylor.org/
+الشروط: التعلم مجاني بالكامل، والامتحانات المعتمدة اختيارية ومدفوعة
+الشروط بالإنجليزي: Learning is completely free; proctored exams are optional and paid
+ملاحظة: أكثر من 100 كورس بمستوى جامعي في إدارة الأعمال والبرمجة والرياضيات، بمواد كاملة وامتحانات تدريبية.
+ملاحظة بالإنجليزي: Over 100 university-level courses in business, computing and maths, with full materials and practice exams.
+الكود: saylor-university
+---
+العنوان: edX: آلاف الكورسات الجامعية مجانًا بنظام الاستماع
+العنوان بالإنجليزي: edX: thousands of university courses free to audit
+الجهة: edX
+الجهة بالإنجليزي: edX
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.edx.org/learn
+الموقع الرسمي: https://www.edx.org/
+الشروط: الاستماع مجاني، والشهادة المدفوعة اختيارية
+الشروط بالإنجليزي: Auditing is free; the certificate is optional and paid
+ملاحظة: أكثر من 4700 كورس من جامعات زي هارفارد وMIT وبيركلي، وتقدر تحضر أي كورس مجانًا وتدفع بس لو عايز الشهادة.
+ملاحظة بالإنجليزي: Over 4,700 courses from universities such as Harvard, MIT and Berkeley. Audit any course free and pay only if you want the certificate.
+الكود: edx-learn
+---
+العنوان: FutureLearn: كورسات مجانية من جامعات بريطانية
+العنوان بالإنجليزي: FutureLearn: free courses from UK universities
+الجهة: FutureLearn
+الجهة بالإنجليزي: FutureLearn
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، وكل كورس مجاني لمدة محددة
+الموعد بالإنجليزي: Open; each course is free for a limited window
+لينك التقديم: https://www.futurelearn.com/subjects
+الموقع الرسمي: https://www.futurelearn.com/
+الشروط: الوصول للكورس مجاني لمدة الكورس، والشهادة اختيارية ومدفوعة
+الشروط بالإنجليزي: Free access for the course duration; the certificate is optional and paid
+ملاحظة: كورسات قصيرة من جامعات ومؤسسات بريطانية في الصحة والبيزنس والتقنية والاستدامة.
+ملاحظة بالإنجليزي: Short courses from UK universities and institutions in health, business, technology and sustainability.
+الكود: futurelearn
+---
+العنوان: Khan Academy: شرح مجاني لكل المواد الأساسية
+العنوان بالإنجليزي: Khan Academy: free lessons across core subjects
+الجهة: Khan Academy
+الجهة بالإنجليزي: Khan Academy
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://www.khanacademy.org/
+الموقع الرسمي: https://www.khanacademy.org/
+الشروط: مجاني بالكامل وبدون إعلانات
+الشروط بالإنجليزي: Completely free and ad-free
+ملاحظة: شرح كامل للرياضيات والفيزياء والكيمياء والأحياء والبرمجة، بتمارين واختبارات، ومفيد جدًا لطلاب الثانوي والجامعة.
+ملاحظة بالإنجليزي: Full lessons in maths, physics, chemistry, biology and programming, with practice and tests. Very useful for school and university students.
+الكود: khan-academy
+---
+العنوان: Open Yale Courses: كورسات جامعة ييل مجانًا
+العنوان بالإنجليزي: Open Yale Courses: Yale University courses, free
+الجهة: جامعة ييل (Yale University)
+الجهة بالإنجليزي: Yale University
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://oyc.yale.edu/
+الموقع الرسمي: https://www.yale.edu/
+الشروط: مجاني بدون تسجيل، وبدون شهادة
+الشروط بالإنجليزي: Free with no registration; no certificate
+ملاحظة: محاضرات كاملة بالفيديو والملفات من كورسات ييل في العلوم والسياسة والفلسفة والأدب.
+ملاحظة بالإنجليزي: Complete video lectures and materials from Yale courses in science, politics, philosophy and literature.
+الكود: open-yale-courses
+---
+العنوان: HubSpot Academy: شهادات مجانية في التسويق والمبيعات
+العنوان بالإنجليزي: HubSpot Academy: free marketing and sales certifications
+الجهة: HubSpot
+الجهة بالإنجليزي: HubSpot
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://academy.hubspot.com/courses
+الموقع الرسمي: https://academy.hubspot.com/
+الشروط: مجاني بالكامل وشهادات معتمدة مجانية
+الشروط بالإنجليزي: Completely free with free certifications
+ملاحظة: كورسات في التسويق الرقمي والمحتوى والسوشيال ميديا وخدمة العملاء، وكل كورس بيخلص بشهادة تتحط على لينكدإن.
+ملاحظة بالإنجليزي: Courses in digital marketing, content, social media and customer service, each ending with a certificate you can add to LinkedIn.
+الكود: hubspot-academy
+---
+العنوان: AWS Skill Builder: كورسات مجانية في الحوسبة السحابية
+العنوان بالإنجليزي: AWS Skill Builder: free cloud computing courses
+الجهة: أمازون ويب سيرفيسز (AWS)
+الجهة بالإنجليزي: Amazon Web Services (AWS)
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://skillbuilder.aws/
+الموقع الرسمي: https://aws.amazon.com/training/
+الشروط: فيه مسارات مجانية بالكامل، والاشتراك المدفوع اختياري للمعامل المتقدمة
+الشروط بالإنجليزي: Fully free courses are available; the paid subscription is optional for advanced labs
+ملاحظة: أساسيات السحابة والأمن وقواعد البيانات والذكاء الاصطناعي على AWS، مناسبة لأول خطوة في مجال الكلاود.
+ملاحظة بالإنجليزي: Cloud fundamentals, security, databases and AI on AWS. A good first step into cloud work.
+الكود: aws-skill-builder
+---
+العنوان: Alison: كورسات مجانية بالشهادة في مهارات العمل
+العنوان بالإنجليزي: Alison: free workplace-skills courses
+الجهة: Alison
+الجهة بالإنجليزي: Alison
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://alison.com/courses
+الموقع الرسمي: https://alison.com/
+الشروط: الكورسات مجانية، والشهادة المطبوعة اختيارية ومدفوعة
+الشروط بالإنجليزي: Courses are free; the printed certificate is optional and paid
+ملاحظة: كورسات قصيرة في اللغة الإنجليزية والمحاسبة وإدارة المشاريع والتقنية، باختبار في آخر كل كورس.
+ملاحظة بالإنجليزي: Short courses in English, accounting, project management and technology, each with an end-of-course test.
+الكود: alison
+---
+العنوان: Google Skills: مسارات مجانية في الذكاء الاصطناعي والسحابة
+العنوان بالإنجليزي: Google Skills: free AI and cloud learning paths
+الجهة: جوجل (Google Cloud)
+الجهة بالإنجليزي: Google Cloud
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.cloudskillsboost.google/
+الموقع الرسمي: https://cloud.google.com/training
+الشروط: فيه كورسات مجانية، وبعض المعامل محتاجة كريدت
+الشروط بالإنجليزي: Free courses are available; some labs need credits
+ملاحظة: كورسات ومسارات في الذكاء الاصطناعي التوليدي وGemini وتحليل البيانات على جوجل كلاود.
+ملاحظة بالإنجليزي: Courses and paths in generative AI, Gemini and data analytics on Google Cloud.
+الكود: google-skills
+---
+العنوان: إدراك: دورات مجانية بالعربي بشهادات
+العنوان بالإنجليزي: Edraak: free Arabic courses with certificates
+الجهة: منصة إدراك (مبادرة من مؤسسة الملكة رانيا)
+الجهة بالإنجليزي: Edraak (an initiative of the Queen Rania Foundation)
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.edraak.org/courses/
+الموقع الرسمي: https://www.edraak.org/
+الشروط: مجاني بالكامل والشهادات مجانية
+الشروط بالإنجليزي: Completely free, with free certificates
+ملاحظة: دورات بالعربي في المهارات المهنية والبرمجة والريادة وإدارة المشاريع، وكلها مجانية بشهادات.
+ملاحظة بالإنجليزي: Arabic courses in professional skills, programming, entrepreneurship and project management, all free with certificates.
+الكود: edraak
+---
+العنوان: رواق: المنصة العربية للتعليم المفتوح
+العنوان بالإنجليزي: Rwaq: the Arabic open-education platform
+الجهة: منصة رواق
+الجهة بالإنجليزي: Rwaq
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، وكل كورس ليه موعد بداية
+الموعد بالإنجليزي: Open; each course has a start date
+لينك التقديم: https://www.rwaq.org/
+الموقع الرسمي: https://www.rwaq.org/
+الشروط: مجاني بالكامل، والشهادة اختيارية ومدفوعة
+الشروط بالإنجليزي: Completely free; the certificate is optional and paid
+ملاحظة: كورسات جامعية بالعربي في البرمجة والتصميم والعلوم والإدارة، بمواد فيديو وملفات واختبارات.
+ملاحظة بالإنجليزي: Arabic university-level courses in programming, design, science and management, with videos, files and quizzes.
+الكود: rwaq
+---
+العنوان: freeCodeCamp: شهادات برمجة مجانية بالكامل
+العنوان بالإنجليزي: freeCodeCamp: completely free coding certifications
+الجهة: freeCodeCamp
+الجهة بالإنجليزي: freeCodeCamp
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.freecodecamp.org/learn/
+الموقع الرسمي: https://www.freecodecamp.org/
+الشروط: مجاني بالكامل بدون أي رسوم، والشهادات مجانية
+الشروط بالإنجليزي: Completely free with no fees; certifications are free
+ملاحظة: مسارات كاملة في تطوير الويب والبايثون وتحليل البيانات، بمشاريع عملية لازم تخلصها قبل الشهادة.
+ملاحظة بالإنجليزي: Full paths in web development, Python and data analysis, with hands-on projects required before each certification.
+الكود: freecodecamp
+---
+العنوان: The Odin Project: منهج مجاني كامل لتطوير الويب
+العنوان بالإنجليزي: The Odin Project: a free full web development curriculum
+الجهة: The Odin Project
+الجهة بالإنجليزي: The Odin Project
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://www.theodinproject.com/paths
+الموقع الرسمي: https://www.theodinproject.com/
+الشروط: مجاني بالكامل ومفتوح المصدر
+الشروط بالإنجليزي: Completely free and open source
+ملاحظة: منهج مرتب من الصفر لحد شغل full-stack، بمشاريع حقيقية ومجتمع مساعدة، وبدون رسوم.
+ملاحظة بالإنجليزي: A structured path from zero to full-stack work, with real projects and a help community, at no cost.
+الكود: the-odin-project
+---
+العنوان: Codecademy: كورسات برمجة مجانية للمبتدئين
+العنوان بالإنجليزي: Codecademy: free coding courses for beginners
+الجهة: Codecademy
+الجهة بالإنجليزي: Codecademy
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.codecademy.com/catalog
+الموقع الرسمي: https://www.codecademy.com/
+الشروط: فيه كورسات مجانية كاملة، والخطة المدفوعة اختيارية
+الشروط بالإنجليزي: Full free courses are available; the paid plan is optional
+ملاحظة: كورسات تفاعلية في بايثون وجافاسكريبت وSQL، بتكتب كود في المتصفح على طول.
+ملاحظة بالإنجليزي: Interactive courses in Python, JavaScript and SQL where you write code right in the browser.
+الكود: codecademy-free
+---
+العنوان: MATLAB Onramp: كورس مجاني في MATLAB وSimulink
+العنوان بالإنجليزي: MATLAB Onramp: free MATLAB and Simulink courses
+الجهة: MathWorks
+الجهة بالإنجليزي: MathWorks
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، حوالي ساعتين لكل كورس
+الموعد بالإنجليزي: Open; about two hours per course
+لينك التقديم: https://matlabacademy.mathworks.com/
+الموقع الرسمي: https://www.mathworks.com/
+الشروط: مجاني بحساب MathWorks مجاني، وشهادة إتمام مجانية
+الشروط بالإنجليزي: Free with a free MathWorks account, including a free completion certificate
+ملاحظة: كورسات قصيرة في MATLAB للهندسة والتحليل العددي، مفيدة لطلاب الهندسة والعلوم.
+ملاحظة بالإنجليزي: Short MATLAB courses for engineering and numerical analysis. Useful for engineering and science students.
+الكود: matlab-onramp
+---
+العنوان: Coursera: آلاف الكورسات بالاستماع المجاني
+العنوان بالإنجليزي: Coursera: thousands of courses free to audit
+الجهة: Coursera
+الجهة بالإنجليزي: Coursera
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.coursera.org/courses
+الموقع الرسمي: https://www.coursera.org/
+الشروط: الاستماع للمحاضرات مجاني، والشهادة أو التصحيح المدفوع اختياري
+الشروط بالإنجليزي: Auditing lectures is free; the certificate or graded work is optional and paid
+ملاحظة: كورسات من جامعات وشركات زي جوجل وIBM وستانفورد، وتقدر تحضر أي كورس مجانًا بنظام الاستماع.
+ملاحظة بالإنجليزي: Courses from universities and companies such as Google, IBM and Stanford. You can audit most courses free.
+الكود: coursera-audit
+---
+العنوان: UN CC:Learn: كورسات مجانية في تغيّر المناخ بشهادات
+العنوان بالإنجليزي: UN CC:Learn: free climate change courses with certificates
+الجهة: برنامج الأمم المتحدة للتدريب والبحث (UNITAR) مع شركاء الأمم المتحدة
+الجهة بالإنجليزي: UNITAR with UN partners
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.uncclearn.org/courses/
+الموقع الرسمي: https://www.uncclearn.org/
+الشروط: مجاني بالكامل، وبيصدر شهادات رقمية
+الشروط بالإنجليزي: Completely free, with digital certificates
+ملاحظة: كورسات في تغيّر المناخ والاستدامة والاقتصاد الأخضر، بالعربي والإنجليزي، مناسبة لأي طالب مهتم بالبيئة.
+ملاحظة بالإنجليزي: Courses on climate change, sustainability and the green economy, in Arabic and English, for any student interested in the environment.
+الكود: un-cc-learn
+---
+العنوان: Harvard Online: كورسات مجانية من هارفارد
+العنوان بالإنجليزي: Harvard Online: free Harvard courses
+الجهة: جامعة هارفارد (Harvard University)
+الجهة بالإنجليزي: Harvard University
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://pll.harvard.edu/catalog?max_price=0
+الموقع الرسمي: https://pll.harvard.edu/
+الشروط: فيه كورسات مجانية بالكامل، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Some courses are fully free; paid certificates are optional
+ملاحظة: قائمة كورسات هارفارد المجانية في الصحة والبيانات والعلوم الإنسانية والتاريخ، مع فلتر بالسعر صفر.
+ملاحظة بالإنجليزي: Harvard's free course list across health, data, humanities and history, with the price filter set to zero.
+الكود: harvard-free-courses
+---
+العنوان: التطوع في معرض القاهرة الدولي للكتاب 2027، برنامج «أنا متطوع» (الدورة 58)
+العنوان بالإنجليزي: Volunteering at the Cairo International Book Fair 2027, the "I Am a Volunteer" programme (58th edition)
+الجهة: الهيئة المصرية العامة للكتاب، برنامج «أنا متطوع»
+الجهة بالإنجليزي: General Egyptian Book Organization, "I Am a Volunteer" programme
+النوع: تطوع
+المجال: أخرى
+الشكل: أوفلاين
+المكان: مركز مصر للمعارض الدولية، القاهرة الجديدة، وباصات من التحرير ومدينة نصر
+المكان بالإنجليزي: Egypt International Exhibition Center, New Cairo, with buses from Tahrir and Nasr City
+الموعد: المعرض من 20 يناير إلى 2 فبراير 2027، والتطوع 7 أيام متناوبة
+الموعد بالإنجليزي: Fair runs 20 January to 2 February 2027; 7 rotating volunteering days
+آخر ميعاد: 2026-12-18
+لينك التقديم: https://docs.google.com/forms/d/e/1FAIpQLSe8uL0BZZzjFP_LK-AhiQKZjPIFEKVBm-AJSEb1DJhwgrdZsA/viewform?usp=header
+الموقع الرسمي: https://www.cairobookfair.org.eg/
+الشروط: السن من 16 لـ24 سنة، والتزام 7 أيام متناوبة خلال المعرض. الاختيار على مراحل: استمارة إلكترونية، كورس واختبار أونلاين على منصة المنتور، ثم مقابلة شخصية. التطوع بدون مقابل مادي.
+الشروط بالإنجليزي: Ages 16 to 24, able to commit to 7 rotating days during the fair. Selection stages: online form, an online course and test on Almentor, then an in-person interview. Unpaid volunteering.
+ملاحظة: اللجان: التنظيم والمعلومات، التوثيق الإعلامي (تصوير وفيديو ومونتاج)، تطوير الخدمات الرقمية. المزايا: شهادة معتمدة، تدريبات أونلاين وأوفلاين، زي موحد ووجبة يومية وباص من نقاط التجمع. مفيش إقامة، والتقديم بيقفل يوم الجمعة 18 ديسمبر 2026.
+ملاحظة بالإنجليزي: Committees: organisation and information, media documentation (photo, video, editing), digital services development. Benefits: certificate, online and offline training, uniform, daily meal and transport from gathering points. No accommodation; applications close Friday 18 December 2026.
+الكود: cairo-book-fair-volunteer-2027
