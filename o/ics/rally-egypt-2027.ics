@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rally-egypt-2027@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر موعد: Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب العرب
+DESCRIPTION:Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب العرب\nالجهة: الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري (AAST)، مركز ريادة الأعمال\nالتقديم: https://entrepreneurshiprally.com/apply-now/\nhttps://forsa-eg.github.io/o/rally-egypt-2027.html
+URL:https://forsa-eg.github.io/o/rally-egypt-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب العرب
+END:VALARM
+END:VEVENT
+END:VCALENDAR
