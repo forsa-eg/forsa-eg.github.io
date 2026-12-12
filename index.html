@@ -1239,8 +1239,19 @@ document.getElementById('drawerX').onclick=closeDrawer;
 scrim.onclick=closeDrawer;
 document.getElementById('sheetClose').onclick=function(){sheet.classList.remove('on');};
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDrawer();sheet.classList.remove('on');}});
-function shareText(o){var t=T[lang];var d=o.deadline?(t.deadline+': '+fdate(o.deadline)):t.noDeadline;
- return t.title+'\n'+(lang==='ar'?o.title.ar:o.title.en)+'\n'+d+'\n'+(lang==='ar'?o.org.ar:o.org.en)+'\n'+o.apply+'\n'+itemUrl(o);}
+function blurb(o){var t=T[lang];
+ var sg={conf:'مؤتمر',course:'كورس مجاني',event:'فعالية',comp:'مسابقة',volunteer:'فرصة تطوع',online:'فرصة أونلاين'};
+ if(lang==='ar')return (sg[o.kind]||sg.online)+' في مجال '+(t.fields[o.field]||t.fields.other)+'، بتنظيم '+o.org.ar+'.\nالموعد: '+o.when.ar+'. المكان: '+o.place.ar+'.';
+ return (t.types[o.kind]||t.types.online)+' in '+(t.fields[o.field]||t.fields.other)+', organised by '+o.org.en+'.\nWhen: '+o.when.en+'. Where: '+o.place.en+'.';}
+function shareText(o){var t=T[lang];
+ var d=o.deadline?(t.deadline+': '+fdate(o.deadline)):t.noDeadline;
+ var L=[];
+ L.push(o.title[lang]+' — '+d);
+ L.push(blurb(o));
+ L.push(itemUrl(o));
+ L.push(lang==='ar'?'«فرص» — https://forsa-eg.github.io/':'«Forsa» — https://forsa-eg.github.io/');
+ L.push(lang==='ar'?'انضم لجروب الواتساب: '+WG:'Join the WhatsApp group: '+WG);
+ return L.join('\n');}
 function doShare(id){var o=DATA.filter(function(x){return x.id===id;})[0];if(!o)return;var t=T[lang];var text=shareText(o);
  if(navigator.share){navigator.share({title:(lang==='ar'?o.title.ar:o.title.en),text:text,url:itemUrl(o)}).catch(function(){});return;}
  var enc=encodeURIComponent(text),url=encodeURIComponent(itemUrl(o));
