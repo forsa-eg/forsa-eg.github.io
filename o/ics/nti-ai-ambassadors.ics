@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nti-ai-ambassadors@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:آخر موعد: برنامج سفراء الذكاء الاصطناعي، المستوى الأساسي
+DESCRIPTION:برنامج سفراء الذكاء الاصطناعي، المستوى الأساسي\nالجهة: المعهد القومي للاتصالات (NTI) مع مهندسون من أجل مصر المستدامة\nالتقديم: https://www.nti.sci.eg/ai-ambassadors/\nhttps://forsa-eg.github.io/o/nti-ai-ambassadors.html
+URL:https://forsa-eg.github.io/o/nti-ai-ambassadors.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: برنامج سفراء الذكاء الاصطناعي، المستوى الأساسي
+END:VALARM
+END:VEVENT
+END:VCALENDAR
