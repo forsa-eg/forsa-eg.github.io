@@ -149,6 +149,10 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
 .about-card a.ln{color:#1D4ED8;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.35);direction:ltr;display:inline-block}
 .about-card .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .about-note{margin-top:14px;font-size:12px;color:var(--ink2)}
+.grpprimary{background:#1D4ED8;border-color:#1D4ED8;color:#fff;font-weight:800;padding:11px 16px!important}
+.ghostwa{background:#fff;color:#1D4ED8;border:1px solid rgba(29,78,216,.35);font-weight:700;padding:11px 16px!important}
+.foot-tel{margin:14px 0 0;font-size:12.5px;color:var(--ink2)}
+.foot-tel a{color:#1D4ED8;font-weight:800;text-decoration:none;direction:ltr;display:inline-block}
 </style>
 </head>
 <body>
@@ -166,7 +170,8 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
     <p id="line" style="font-weight:600;margin-top:14px"></p>
     <p id="sadaqa"></p>
     <p style="margin-top:12px"><a class="ln" href="https://www.linkedin.com/in/mohamed-elshafei1/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-    <div class="row"><a class="iconbtn brand" id="waLong" href="https://wa.me/201002483000?text=" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg><span id="waLongLbl"></span></a></div>
+    <div class="row"><a class="iconbtn grpprimary" id="grpLong" href="https://chat.whatsapp.com/FCfBA0wVaMe3xJeH8yDue4?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm7 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3.3 3.1-6 7-6s7 2.7 7 6v1H2v-1zm15.4 1v-1c0-1.9-.8-3.6-2-4.8.9-.4 1.9-.6 2.9-.6 3.2 0 5.7 2.2 5.7 5v1.4h-6.6z"/></svg><span id="grpLongLbl"></span></a><a class="iconbtn ghostwa" id="waLong" href="https://wa.me/201002483000?text=" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg><span id="waLongLbl"></span></a></div>
+    <p class="foot-tel"><span id="inqLbl"></span> <a href="tel:+201002483000" dir="ltr">0100 248 3000</a></p>
     <p class="about-note" id="note"></p>
   </div>
 </main>
@@ -174,10 +179,10 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
 <script>
 var T={
  ar:{brandName:'فرص',brandSub:'Forsa · Free Opportunities',brandSubShort:'Forsa',langBtn:'English',cta:'واتساب',ctaLong:'كلّمنا على واتساب',docTitle:'عن الموقع | فرص · Forsa',
-  h1:'عن الموقع',line:'طالب طب بيطري مهتم بالذكاء الاصطناعي وريادة الأعمال',sadaqa:'الموقع صدقة جارية، مجاني للكل، بيجمع الفرص المجانية لطلاب الجامعات في مكان واحد. استخدمه وانشره.',
+  h1:'عن الموقع',joinGroup:'انضم لجروب واتساب',inqLbl:'استفسارات:',line:'طالب طب بيطري مهتم بالذكاء الاصطناعي وريادة الأعمال',sadaqa:'الموقع صدقة جارية، مجاني للكل، بيجمع الفرص المجانية لطلاب الجامعات في مكان واحد. استخدمه وانشره.',
   note:'لو لقيت فرصة جديدة أو رابط مش شغال، كلّمنا على واتساب.',back:'رجوع للفرص'},
  en:{brandName:'Forsa',brandSub:'Free opportunities for students in Egypt',brandSubShort:'Free opportunities',langBtn:'عربي',cta:'WhatsApp',ctaLong:'Message us on WhatsApp',docTitle:'About | Forsa',
-  h1:'About this site',line:'Veterinary medicine student interested in AI and entrepreneurship',sadaqa:'This site is sadaqah jariyah: free for everyone, gathering free opportunities for university students in one place. Use it and share it.',
+  h1:'About this site',joinGroup:'Join the WhatsApp group',inqLbl:'Inquiries:',line:'Veterinary medicine student interested in AI and entrepreneurship',sadaqa:'This site is sadaqah jariyah: free for everyone, gathering free opportunities for university students in one place. Use it and share it.',
   note:'If you find a new opportunity or a broken link, message us on WhatsApp.',back:'Back to opportunities'}
 };
 var lang=localStorage.getItem('forsa-lang')||'ar';
@@ -186,7 +191,8 @@ function render(){var t=T[lang];document.documentElement.lang=lang;document.docu
  document.getElementById('brandName').textContent=t.brandName;
  document.getElementById('brandSub').textContent=(window.innerWidth<560?t.brandSubShort:t.brandSub);
  document.getElementById('langBtn').innerHTML=I.globe+'<span>'+t.langBtn+'</span>';
- document.getElementById('waBtnLbl').textContent=t.cta;document.getElementById('waLongLbl').textContent=t.ctaLong;
+ document.getElementById('waBtnLbl').textContent=t.cta;
+document.getElementById('grpLongLbl').textContent=t.joinGroup;document.getElementById('inqLbl').textContent=t.inqLbl;document.getElementById('waLongLbl').textContent=t.ctaLong;
  ['h1','line','sadaqa','note','back'].forEach(function(k){document.getElementById(k).textContent=t[k];});
 }
 document.getElementById('langBtn').onclick=function(){lang=lang==='ar'?'en':'ar';localStorage.setItem('forsa-lang',lang);render();};
