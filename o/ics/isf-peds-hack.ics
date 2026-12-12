@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:isf-peds-hack@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:آخر موعد: هاكاثون ابتكارات جراحة الأطفال 2027
+DESCRIPTION:هاكاثون ابتكارات جراحة الأطفال 2027\nالجهة: صندوق رعاية المبتكرين والنوابغ (ISF) مع المؤسسة العلاجية بوزارة الصحة\nالتقديم: https://innovators.isf.gov.eg/c0p8r/program/pediatric-surgery-innovation-hackathon-2027\nhttps://forsa-eg.github.io/o/isf-peds-hack.html
+URL:https://forsa-eg.github.io/o/isf-peds-hack.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: هاكاثون ابتكارات جراحة الأطفال 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
