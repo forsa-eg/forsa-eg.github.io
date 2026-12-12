@@ -1034,3 +1034,45 @@
 ملاحظة: اللجان: التنظيم والمعلومات، التوثيق الإعلامي (تصوير وفيديو ومونتاج)، تطوير الخدمات الرقمية. المزايا: شهادة معتمدة، تدريبات أونلاين وأوفلاين، زي موحد ووجبة يومية وباص من نقاط التجمع. مفيش إقامة، والتقديم بيقفل يوم الجمعة 18 ديسمبر 2026.
 ملاحظة بالإنجليزي: Committees: organisation and information, media documentation (photo, video, editing), digital services development. Benefits: certificate, online and offline training, uniform, daily meal and transport from gathering points. No accommodation; applications close Friday 18 December 2026.
 الكود: cairo-book-fair-volunteer-2027
+
+---
+العنوان: DevFest Cairo 2026، أكبر مؤتمر مطورين في مصر
+العنوان بالإنجليزي: DevFest Cairo 2026
+الجهة: GDG Cairo (مجموعة مطوري جوجل بالقاهرة)
+الجهة بالإنجليزي: GDG Cairo
+النوع: مؤتمر
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: The GrEEK Campus Downtown، 171 التحرير، عابدين، القاهرة
+المكان بالإنجليزي: The GrEEK Campus Downtown, 171 El Tahrir, Abdeen, Cairo
+الموعد: 19 ديسمبر 2026، من 9 صباحًا لـ8:30 مساءً
+الموعد بالإنجليزي: 19 December 2026, 9:00 AM to 8:30 PM
+آخر ميعاد: 2026-12-19
+لينك التقديم: https://gdg.community.dev/events/details/google-gdg-cairo-presents-devfest-cairo-2026/
+الموقع الرسمي: https://gdg.community.dev/gdg-cairo/
+الشروط: التسجيل مجاني ومفتوح للطلاب والمطورين، والمقاعد بتخلص بالتسجيل المسبق
+الشروط بالإنجليزي: Free registration, open to students and developers; seats go with pre-registration
+ملاحظة: يوم كامل ورش ومحاضرات عن الذكاء الاصطناعي وتطوير الويب والموبايل، وفرصة تشبيك مع مجتمع المطورين. التسجيل من زرار RSVP في صفحة الحدث.
+ملاحظة بالإنجليزي: A full day of AI, web and mobile workshops and talks, plus networking with the developer community. Register with the RSVP button on the event page.
+الكود: devfest-cairo-2026
+
+---
+العنوان: Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية
+العنوان بالإنجليزي: Alexandria DevFest 2026
+الجهة: GDG Alexandria (مجموعة مطوري جوجل بالإسكندرية)
+الجهة بالإنجليزي: GDG Alexandria
+النوع: مؤتمر
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: قصر ثقافة الأنفوشي، 59 قصر الطين، الجمرك، الإسكندرية
+المكان بالإنجليزي: Kasr Sakafet Elanfoshy, 59 Kasr Al Tin, Al Gomrok, Alexandria
+الموعد: 26 ديسمبر 2026، من 9 صباحًا لـ5 مساءً
+الموعد بالإنجليزي: 26 December 2026, 9:00 AM to 5:00 PM
+آخر ميعاد: 2026-12-26
+لينك التقديم: https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/
+الموقع الرسمي: https://gdg.community.dev/gdg-alexandria/
+الشروط: التسجيل مجاني للطلاب والمطورين، والمقاعد بالتسجيل المسبق
+الشروط بالإنجليزي: Free registration for students and developers; seats by pre-registration
+ملاحظة: محاضرات وورش عن الذكاء الاصطناعي والحوسبة السحابية وتطوير البرمجيات، وفرصة تشبيك مع مجتمع المطورين في الإسكندرية. التسجيل من زرار RSVP في صفحة الحدث.
+ملاحظة بالإنجليزي: Talks and workshops on AI, cloud computing and software development, plus networking with Alexandria's developer community. Register with the RSVP button on the event page.
+الكود: alexandria-devfest-2026
