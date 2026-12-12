@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:devfest-cairo-2026@forsa-eg.github.io
+DTSTAMP:20261212T234634Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:آخر موعد: DevFest Cairo 2026، أكبر مؤتمر مطورين في مصر
+DESCRIPTION:DevFest Cairo 2026، أكبر مؤتمر مطورين في مصر\nالجهة: GDG Cairo (مجموعة مطوري جوجل بالقاهرة)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-cairo-presents-devfest-cairo-2026/\nhttps://forsa-eg.github.io/o/devfest-cairo-2026.html
+URL:https://forsa-eg.github.io/o/devfest-cairo-2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: DevFest Cairo 2026، أكبر مؤتمر مطورين في مصر
+END:VALARM
+END:VEVENT
+END:VCALENDAR
