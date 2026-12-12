@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bu-tourism-hack@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:آخر موعد: هاكاثون السياحة الذكية والتراث الثقافي 2027
+DESCRIPTION:هاكاثون السياحة الذكية والتراث الثقافي 2027\nالجهة: جامعة بنها مع وزارة التعليم العالي والبحث العلمي\nالتقديم: https://mail.hackathon.bu.edu.eg/en/register\nhttps://forsa-eg.github.io/o/bu-tourism-hack.html
+URL:https://forsa-eg.github.io/o/bu-tourism-hack.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: هاكاثون السياحة الذكية والتراث الثقافي 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
