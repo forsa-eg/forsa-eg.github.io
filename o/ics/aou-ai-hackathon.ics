@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aou-ai-hackathon@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:آخر موعد: AI Hackathon 2026، جامعة الشرق الأوسط للعلوم
+DESCRIPTION:AI Hackathon 2026، جامعة الشرق الأوسط للعلوم\nالجهة: Arab Open University (AOU)، فرع مصر\nالتقديم: https://www.aou.edu.eg/media/pages/news-item.aspx?iid=72\nhttps://forsa-eg.github.io/o/aou-ai-hackathon.html
+URL:https://forsa-eg.github.io/o/aou-ai-hackathon.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: AI Hackathon 2026، جامعة الشرق الأوسط للعلوم
+END:VALARM
+END:VEVENT
+END:VCALENDAR
