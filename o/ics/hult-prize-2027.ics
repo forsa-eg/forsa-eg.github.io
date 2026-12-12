@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hult-prize-2027@forsa-eg.github.io
+DTSTAMP:20261212T225134Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:آخر موعد: Hult Prize 2027
+DESCRIPTION:Hult Prize 2027\nالجهة: Hult Prize Foundation\nالتقديم: https://www.hultprize.org/en/register\nhttps://forsa-eg.github.io/o/hult-prize-2027.html
+URL:https://forsa-eg.github.io/o/hult-prize-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Hult Prize 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
