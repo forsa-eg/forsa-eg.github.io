@@ -1211,3 +1211,44 @@
 ملاحظة: فيديوهات وتمارين تفاعلية في أساسيات تعلّم الآلة والشبكات العصبية، من أفضل نقط البداية لو عايز تدخل المجال بسرعة.
 ملاحظة بالإنجليزي: Videos and interactive exercises on machine learning and neural network basics. One of the fastest solid starts in the field.
 الكود: google-ml-crash-course
+
+---
+العنوان: تدريب وتطوع في مكتبة الإسكندرية، إدارة خدمات المعلومات
+العنوان بالإنجليزي: Training and volunteering at the Bibliotheca Alexandrina, Information Services
+الجهة: مكتبة الإسكندرية، قطاع المكتبات
+الجهة بالإنجليزي: Bibliotheca Alexandrina, Library Sector
+النوع: تطوع
+المجال: أخرى
+الشكل: أوفلاين
+المكان: مكتبة الإسكندرية، الشاطبي، الإسكندرية
+المكان بالإنجليزي: Bibliotheca Alexandrina, El Shatby, Alexandria
+الموعد: البرنامج من 3 إلى 31 ديسمبر 2026، تدريب مكثف لمدة شهر
+الموعد بالإنجليزي: 3 to 31 December 2026, a one-month intensive programme
+آخر ميعاد: 2026-12-31
+لينك التقديم: https://www.bibalex.org/ar/Page/volunteeringAtTheVisitsDepartment
+الموقع الرسمي: https://www.bibalex.org/
+الشروط: لحديثي التخرج، والتفرغ خلال فترة البرنامج
+الشروط بالإنجليزي: For recent graduates, available during the programme period
+ملاحظة: تدريب وتطوع في مكاتب الخدمات المرجعية، بتركز على مهارات السوق: التواصل والقيادة وإدارة الوقت والعمل الجماعي وحل المشكلات، مع شهادة مشاركة.
+ملاحظة بالإنجليزي: Training and volunteering in the reference services desks, focused on workplace skills: communication, leadership, time management, teamwork and problem solving, with a certificate.
+الكود: bibalex-volunteering-2026
+---
+العنوان: صندوق رعاية المبتكرين والنوابغ، دعوة للتدريب (Internship)
+العنوان بالإنجليزي: Innovators Support Fund, Call for Internship Opportunities
+الجهة: صندوق رعاية المبتكرين والنوابغ (ISF)، وزارة التعليم العالي
+الجهة بالإنجليزي: Innovators Support Fund (ISF), Ministry of Higher Education
+النوع: فعالية
+المجال: أخرى
+الشكل: أوفلاين
+المكان: مقر الصندوق، القاهرة
+المكان بالإنجليزي: ISF headquarters, Cairo
+الموعد: التسجيل من 26 نوفمبر لـ20 ديسمبر 2026
+الموعد بالإنجليزي: Registration 26 November to 20 December 2026
+آخر ميعاد: 2026-12-20
+لينك التقديم: https://innovators.isf.gov.eg/zrmhc/program/join-our-team
+الموقع الرسمي: https://innovators.isf.gov.eg/
+الشروط: استيفاء نموذج التقديم الإلكتروني وتحديد المسار التدريبي، مع السيرة الذاتية وصورة البطاقة وجه وخلف وأي أعمال سابقة
+الشروط بالإنجليزي: Fill the online form, choose a training track, and attach a CV, both sides of your ID, and any portfolio work
+ملاحظة: الصفحة مكتوب عليها Registration Open، والاختيار بيتم بمراجعة الطلبات. مناسبة لطلاب وخريجي التخصصات التقنية اللي عايزين تدريب عملي جوه جهة حكومية.
+ملاحظة بالإنجليزي: The page shows Registration Open and selection is by application review. Suits students and graduates in technical fields who want hands-on training inside a government body.
+الكود: isf-internship-2026
