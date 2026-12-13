@@ -475,10 +475,8 @@ body.has-tabbar main{padding-bottom:calc(var(--tabbar-h) + 14px)}
 .footlinks{margin:18px 16px 0;text-align:center;font-size:12.5px;color:var(--muted);line-height:2.1}
 .footlinks a{color:var(--blue);font-weight:700}
 .sadaqa{display:inline-block;margin-top:8px;background:var(--blue-50);color:var(--blue);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:800}
-.subembed{margin:18px 16px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:12px}
-.subembed{overflow:hidden;height:760px;position:relative}
-.subembed iframe{position:absolute;top:0;right:0;width:640px;height:1400px;border:0;border-radius:14px;display:block;transform:scale(.53);transform-origin:top right}
-@media (min-width:520px){.subembed{height:900px}.subembed iframe{transform:scale(.72)}}
+.subembed{margin:18px 0 0;background:transparent;border:0;padding:0}
+.subembed iframe{width:100%;height:1180px;border:0;display:block}
 .sortrow{display:flex;gap:8px;margin:0 16px 10px}
 .sortbtn{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:700;color:var(--ink-2)}
 .sortbtn[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -488,4 +486,3 @@ body.has-tabbar main{padding-bottom:calc(var(--tabbar-h) + 14px)}
 .opp .sharebox img{max-width:300px}
 .stackbtns{display:grid;gap:10px;margin-top:12px}
 .btn-ghost{height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--blue);font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
-.subembed{height:700px}
