@@ -777,9 +777,18 @@
     });
     READY = true;
     render();
-    var vkey = "forsa.visits", visits = 0;
-    try { visits = parseInt(localStorage.getItem(vkey) || "0", 10) + 1; localStorage.setItem(vkey, String(visits)); } catch (e) {}
-    if (visits >= 2 && !promptSeen() && !state.subbed && parseHash().name !== "subscribe") {
+    var vkey = "forsa.visits", visits = 0, lastPrompt = 0;
+    try {
+      visits = parseInt(localStorage.getItem(vkey) || "0", 10) + 1;
+      localStorage.setItem(vkey, String(visits));
+      lastPrompt = parseInt(localStorage.getItem("forsa.promptAt") || "0", 10);
+    } catch (e) {}
+    /* the email prompt never blocks a first landing, and comes back at most
+       once a week, so a returning reader gets straight to the list */
+    var week = 7 * 24 * 60 * 60 * 1000;
+    var duePrompt = visits >= 2 && !promptSeen() && !state.subbed && (!lastPrompt || (Date.now() - lastPrompt) > week);
+    if (duePrompt && parseHash().name !== "subscribe") {
+      try { localStorage.setItem("forsa.promptAt", String(Date.now())); } catch (e) {}
       setTimeout(openPrompt, 1200);
     }
   });
