@@ -26,6 +26,40 @@
   var KIND_LABEL = { comp: "مسابقة", course: "كورس", volunteer: "تطوع", event: "فعالية", conf: "مؤتمر", online: "أونلاين" };
 
   var state = { q: "", sort: "new", fields: {}, mode: "all", subbed: false };
+  var SKEY = "forsa.state.v1";
+  var sortTouched = false;
+
+  /* Arabic-aware normalisation: drops tashkeel and tatweel, folds alef/yeh/teh-marbuta
+     variants, strips punctuation, collapses spaces. So "احمد" finds "أحمد",
+     "هندسه" finds "هندسة", and "AI" finds "ai". */
+  function nrm(s) {
+    return String(s == null ? "" : s)
+      .replace(/[\u064B-\u0652\u0670\u0640\u06D6-\u06ED]/g, "")
+      .replace(/[\u0623\u0625\u0622\u0671]/g, "\u0627")
+      .replace(/\u0649/g, "\u064A").replace(/\u0626/g, "\u064A")
+      .replace(/\u0624/g, "\u0648").replace(/\u0629/g, "\u0647")
+      .replace(/[^\w\u0621-\u064A0-9]+/g, " ")
+      .replace(/\s+/g, " ").trim().toLowerCase();
+  }
+  function persist() {
+    try {
+      localStorage.setItem(SKEY, JSON.stringify({
+        q: state.q, sort: state.sort, fields: state.fields,
+        mode: state.mode, sortTouched: sortTouched
+      }));
+    } catch (e) {}
+  }
+  function restore() {
+    try {
+      var s = JSON.parse(localStorage.getItem(SKEY) || "null");
+      if (!s) return;
+      if (typeof s.q === "string") state.q = s.q;
+      if (s.sort === "new" || s.sort === "soon") state.sort = s.sort;
+      if (s.fields && typeof s.fields === "object") state.fields = s.fields;
+      if (s.mode === "all" || s.mode === "online" || s.mode === "offline") state.mode = s.mode;
+      sortTouched = !!s.sortTouched;
+    } catch (e) {}
+  }
   var DATA = [];
   var READY = false;
 
@@ -98,9 +132,9 @@
     return first.length > 22 ? first.slice(0, 22) + "…" : first;
   }
   function openOpps() { return DATA.filter(function (o) { var d = daysLeft(o); return d === null || d >= 0; }); }
-  function sortList(arr) {
+  function sortList(arr, mode) {
     var a = arr.slice();
-    if (state.sort === "new") a.sort(function (x, y) { return x._n - y._n; });
+    if ((mode || state.sort) === "new") a.sort(function (x, y) { return x._n - y._n; });
     else a.sort(function (x, y) {
       var dx = daysLeft(x), dy = daysLeft(y);
       if (dx === null && dy === null) return x._n - y._n;
@@ -120,10 +154,17 @@
       if (fs.length) arr = arr.filter(function (o) { return fs.indexOf(o.field) >= 0; });
       if (state.mode !== "all") arr = arr.filter(function (o) { return o.modeKey === state.mode; });
     }
-    var q = state.q.trim().toLowerCase();
-    if (q) arr = arr.filter(function (o) {
-      return [o.title, o.org, o.field, o.subfield, o.place, o.kindLabel, o.note].join(" ").toLowerCase().indexOf(q) >= 0;
-    });
+    var q = nrm(state.q);
+    if (q) {
+      var toks = q.split(" ").filter(Boolean);
+      arr = arr.filter(function (o) {
+        var hay = o._s || "";
+        for (var i = 0; i < toks.length; i++) if (hay.indexOf(toks[i]) < 0) return false;
+        return true;
+      });
+      /* searching: nearest deadline first unless the reader picked a sort */
+      return sortList(arr, sortTouched ? state.sort : "soon");
+    }
     return sortList(arr);
   }
 
@@ -491,6 +532,7 @@
     document.body.classList.add("has-tabbar");
     window.scrollTo(0, 0);
     wire(r);
+    persist();
   }
 
   /* ---------- interactions ---------- */
@@ -529,6 +571,7 @@
     all("[data-sort]").forEach(function (b) {
       b.addEventListener("click", function () {
         state.sort = this.getAttribute("data-sort");
+        sortTouched = true;
         var r = parseHash();
         render();
         if (r.name === "cat") refreshList(r.key);
@@ -722,11 +765,16 @@
     if (e.target.closest("[data-prompt-go]")) { closePrompt(); location.hash = "#/subscribe"; }
   });
   window.addEventListener("hashchange", render);
+  restore();
   render();
   load(function (items) {
     items.forEach(function (o, i) { o._n = i; });
     DATA = items.reverse();          /* newest added first */
-    DATA.forEach(function (o, i) { o._n = i; });
+    DATA.forEach(function (o, i) {
+      o._n = i;
+      o._s = nrm([o.title, o.org, o.field, o.subfield, o.place, o.kindLabel,
+                  o.note, o.conditions, o.date_text, o.mode, o.code].join(" "));
+    });
     READY = true;
     render();
     if (!promptSeen() && !state.subbed && parseHash().name !== "subscribe") {

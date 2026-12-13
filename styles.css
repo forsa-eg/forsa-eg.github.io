@@ -567,3 +567,12 @@ body.has-tabbar main{padding-bottom:calc(var(--tabbar-h) + 14px)}
   margin-inline-start:6px;font-size:10.5px;font-weight:700;color:#166534;background:#DCFCE7;
   border-radius:999px;padding:2px 8px;white-space:nowrap;
 }
+
+/* ---------- offline bar ---------- */
+.offbar{position:sticky;top:0;z-index:60;background:#92400E;color:#fff;font-size:12.5px;font-weight:700;text-align:center;padding:7px 12px}
+
+/* ---------- share block (story + square) ---------- */
+.sharegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px;align-items:start}
+.sharegrid figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.sharegrid img{display:block;width:100%;height:auto}
+.sharegrid figcaption{padding:6px 8px;font-size:11px;color:var(--muted);text-align:center;border-top:1px solid var(--line-2)}

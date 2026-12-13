@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:suez-science-research-conference-2027@forsa-eg.github.io
-DTSTAMP:20261213T101252Z
+DTSTAMP:20261213T145408Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:آخر موعد: المؤتمر السنوي العاشر للبحوث الطلابية، كلية العلوم جامعة قناة السويس 2027

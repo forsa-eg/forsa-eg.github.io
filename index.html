@@ -17,11 +17,16 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://forsa-eg.github.io/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D4ED8'/%3E%3Cpath d='M24 40 L40 24' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M27 24 h13 v13' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="فرص">
 <link rel="stylesheet" href="styles.css">
 <script data-goatcounter="https://forsa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="phone">
+  <div class="offbar" id="offbar" hidden>انت أوفلاين، بتشوف نسخة محفوظة من الموقع</div>
   <div class="subbar" id="subbar" hidden>
     <span class="subbar-txt">الجديد يوصلك أول بأول</span>
     <span class="subbar-act">
@@ -52,5 +57,13 @@
 <noscript><p style="padding:18px;text-align:center;font-family:sans-serif">الموقع محتاج جافاسكريبت عشان يعرض الفرص. كل الفرص موجودة كمان في <a href="opportunities.txt">opportunities.txt</a>.</p></noscript>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script>
+(function(){
+  if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}
+  var ob=document.getElementById('offbar');
+  function sync(){if(ob)ob.hidden=navigator.onLine;}
+  addEventListener('online',sync);addEventListener('offline',sync);sync();
+})();
+</script>
 </body>
 </html>
