@@ -2026,3 +2026,23 @@
 ملاحظة: ورشة عملية بالعربي مع Amira Yassin عن بناء نظام RAG متعدد الوسائط: استخراج النص والصور من المستندات، وتحويلها لمتجهات، والبحث بالكلام والصور. مناسبة لأي حد عنده أساسيات بايثون.
 ملاحظة بالإنجليزي: A hands-on Arabic session with Amira Yassin on building a multimodal RAG system: extracting text and images from documents, embedding them, and searching with text and image queries. Good for anyone with Python basics.
 الكود: devfest-online-rag-2026
+---
+العنوان: TechVentures 2026 في أسوان، يوم عن التكنولوجيا وريادة الأعمال
+العنوان بالإنجليزي: DevFest Aswan: TechVentures 2026
+الجهة: GDG Aswan (مجموعة مطوري جوجل أسوان)
+الجهة بالإنجليزي: GDG Aswan
+النوع: مؤتمر
+المجال: ريادة أعمال
+الشكل: أوفلاين
+المكان: قاعة مؤتمرات أسوان، أسوان
+المكان بالإنجليزي: Aswan Conference Hall, Aswan
+الموعد: 26 ديسمبر 2026، من 9:30 صباحًا لـ7:55 مساءً
+الموعد بالإنجليزي: 26 December 2026, 9:30 AM to 7:55 PM
+آخر ميعاد: 2026-12-26
+لينك التقديم: https://gdg.community.dev/events/details/google-gdg-aswan-presents-techventures/
+الموقع الرسمي: https://gdg.community.dev/gdg-aswan/
+الشروط: الحضور مجاني والتسجيل مفتوح للطلاب والمطورين وأصحاب الأفكار، والمقاعد بتتأكد بحجز RSVP.
+الشروط بالإنجليزي: Free attendance, open to students, developers and founders; seats are confirmed by RSVP.
+ملاحظة: يوم كامل فيه مشاريع تقنية وستارتبات بتعرض شغلها وتجاربها، وجلسات وعروض حية عن تحويل الكود لمشروع بيكسب. التسجيل من زرار RSVP في صفحة الحدث.
+ملاحظة بالإنجليزي: A full day of tech projects and startups demoing their work, with sessions on turning code into a business. Register with the RSVP button on the event page.
+الكود: devfest-aswan-techventures
