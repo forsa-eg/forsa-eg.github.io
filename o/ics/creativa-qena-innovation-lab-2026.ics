@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:creativa-qena-innovation-lab-2026@forsa-eg.github.io
-DTSTAMP:20261213T145408Z
+DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:آخر موعد: Innovation Lab Bootcamp من كريتيفا قنا، معسكر تأسيس الشركات الناشئة

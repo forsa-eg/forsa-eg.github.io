@@ -576,3 +576,8 @@ body.has-tabbar main{padding-bottom:calc(var(--tabbar-h) + 14px)}
 .sharegrid figure{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
 .sharegrid img{display:block;width:100%;height:auto}
 .sharegrid figcaption{padding:6px 8px;font-size:11px;color:var(--muted);text-align:center;border-top:1px solid var(--line-2)}
+.srcmini{display:flex;align-items:center;gap:8px;margin-top:10px;padding:10px 13px;border:1.5px solid var(--blue);
+ border-radius:12px;background:var(--blue-50);font-size:12.5px;font-weight:700;color:var(--blue-700);text-decoration:none}
+.srcmini span{flex:none;background:var(--blue);color:#fff;border-radius:7px;padding:3px 8px;font-size:11px}
+.srcmini b{flex:1;direction:ltr;text-align:left;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.srcmini i{flex:none;font-style:normal;opacity:.8}

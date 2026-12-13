@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:farouk-hosny-architecture-2027@forsa-eg.github.io
-DTSTAMP:20261213T145408Z
+DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:آخر موعد: جائزة العمارة 2027، مؤسسة فاروق حسني للثقافة والفنون (الدورة الثامنة)

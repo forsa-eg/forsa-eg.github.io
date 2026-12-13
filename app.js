@@ -777,8 +777,10 @@
     });
     READY = true;
     render();
-    if (!promptSeen() && !state.subbed && parseHash().name !== "subscribe") {
-      setTimeout(openPrompt, 1600);
+    var vkey = "forsa.visits", visits = 0;
+    try { visits = parseInt(localStorage.getItem(vkey) || "0", 10) + 1; localStorage.setItem(vkey, String(visits)); } catch (e) {}
+    if (visits >= 2 && !promptSeen() && !state.subbed && parseHash().name !== "subscribe") {
+      setTimeout(openPrompt, 1200);
     }
   });
 })();

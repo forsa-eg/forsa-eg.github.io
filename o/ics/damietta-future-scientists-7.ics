@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:damietta-future-scientists-7@forsa-eg.github.io
-DTSTAMP:20261213T145408Z
+DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:آخر موعد: المؤتمر العلمي السابع «علماء المستقبل 7»، جامعة دمياط

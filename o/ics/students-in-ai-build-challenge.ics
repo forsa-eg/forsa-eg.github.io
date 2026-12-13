@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:students-in-ai-build-challenge@forsa-eg.github.io
-DTSTAMP:20261213T145408Z
+DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:آخر موعد: Students in AI Build Challenge، تحدّي بناء أداة ذكاء اصطناعي لخدمة مجتمعك
