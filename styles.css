@@ -489,3 +489,8 @@ body.has-tabbar main{padding-bottom:calc(var(--tabbar-h) + 14px)}
 .form select{height:48px;border-radius:12px;border:1px solid var(--line);background:#fff;padding:0 12px;font:inherit;color:inherit;width:100%}
 .submsg{margin-top:12px;font-size:12.5px;line-height:1.7;background:var(--red-bg);border:1px solid #FEE2E2;color:var(--red);border-radius:12px;padding:10px 12px}
 .submsg a{color:var(--red);font-weight:800;text-decoration:underline}
+.cardwrap{position:relative}
+.cardshare{position:absolute;bottom:11px;left:11px;width:32px;height:32px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--ink-2);display:grid;place-items:center;z-index:2;box-shadow:var(--sh-1)}
+.cardshare:active{background:var(--blue-50);color:var(--blue)}
+.cardwrap .meta{padding-left:40px}
+.sheet .hint{font-size:12px;color:var(--muted);line-height:1.7}

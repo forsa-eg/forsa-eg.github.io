@@ -249,7 +249,8 @@
   /* ---------- card ---------- */
   function card(o) {
     var u = due(daysLeft(o));
-    return '<a class="card" href="o/' + encodeURIComponent(o.code) + '.html">' +
+    return '<div class="cardwrap">' +
+      '<a class="card" href="o/' + encodeURIComponent(o.code) + '.html">' +
       '<div class="card-top">' +
         '<span class="tag ' + tagCls(o.kind) + '">' + esc(o.kindLabel) + '</span>' +
         '<span class="due due--' + u.cls + '"><i></i>' + u.text + '</span>' +
@@ -260,7 +261,9 @@
         '<span class="m">' + ic("pin", 13) + '<span>' + esc(shortPlace(o.place)) + '</span></span>' +
         (o.mode ? '<span class="dot"></span><span class="m">' + ic("screen", 13) + '<span>' + esc(o.mode) + '</span></span>' : '') +
       '</div>' +
-    '</a>';
+      '</a>' +
+      '<button class="cardshare" type="button" data-share="' + esc(o.code) + '" aria-label="شير الفرصة">' + ic("share", 15) + '</button>' +
+    '</div>';
   }
   function emptyBox() {
     return '<div class="empty"><div class="ic">' + ic("empty", 22) + '</div>' +
@@ -471,6 +474,14 @@
     if (reset) reset.addEventListener("click", function () {
       state.q = ""; state.fields = {}; state.mode = "all"; render();
     });
+    all("[data-share]").forEach(function (b) {
+      if (b.dataset.wired) return;
+      b.dataset.wired = "1";
+      b.addEventListener("click", function (ev) {
+        ev.preventDefault(); ev.stopPropagation();
+        openShare(this.getAttribute("data-share"));
+      });
+    });
     all("[data-sort]").forEach(function (b) {
       b.addEventListener("click", function () {
         state.sort = this.getAttribute("data-sort");
@@ -546,6 +557,12 @@
     var resetSub = $("[data-reset-sub]");
     if (resetSub) resetSub.addEventListener("click", function () { state.subbed = false; render(); });
 
+    all("[data-share]").forEach(function (b) {
+      b.addEventListener("click", function (ev) {
+        ev.preventDefault(); ev.stopPropagation();
+        openShare(this.getAttribute("data-share"));
+      });
+    });
     wireList();
     stuckWatch();
   }
@@ -612,6 +629,31 @@
     var scrim = $("#scrim"), sheet = $("#sheet");
     sheet.classList.remove("open"); scrim.classList.remove("open");
     setTimeout(function () { sheet.hidden = true; scrim.hidden = true; }, 260);
+  }
+
+  /* ---------- share sheet ---------- */
+  function oppLink(code) { return SITE + 'o/' + encodeURIComponent(code) + '.html'; }
+  function openShare(code) {
+    var o = DATA.filter(function (x) { return x.code === code; })[0] || {};
+    var url = oppLink(code);
+    var txt = (o.title || "فرصة") + (o.deadline ? "\nآخر ميعاد: " + fmtDate(o.deadline) : "") + "\n" + url;
+    var scrim = $("#scrim"), sheet = $("#sheet");
+    sheet.innerHTML = '<div class="grab"></div><h2>شير الفرصة</h2>' +
+      (o.title ? '<p class="hint" style="margin:-4px 0 14px">' + esc(o.title) + '</p>' : '') +
+      '<div class="stackbtns">' +
+        '<a class="btn-primary" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener noreferrer">شير على واتساب</a>' +
+        '<a class="btn-ghost" href="share/' + encodeURIComponent(code) + '.jpg" download="forsa-' + esc(code) + '.jpg">حمّل صورة الفرصة</a>' +
+        '<button class="btn-ghost" type="button" data-copy="' + esc(url) + '">انسخ اللينك</button>' +
+      '</div>';
+    sheet.hidden = false; scrim.hidden = false;
+    requestAnimationFrame(function () { sheet.classList.add("open"); scrim.classList.add("open"); });
+    var cp = $("[data-copy]", sheet);
+    if (cp) cp.addEventListener("click", function () {
+      var link = this.getAttribute("data-copy");
+      if (navigator.clipboard) navigator.clipboard.writeText(link).then(function () { toast("تم نسخ اللينك"); }).catch(function () { toast(link); });
+      else toast(link);
+    });
+    scrim.addEventListener("click", closeSheet, { once: true });
   }
 
   /* ---------- toast ---------- */
