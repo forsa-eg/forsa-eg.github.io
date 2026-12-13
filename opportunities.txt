@@ -97,26 +97,6 @@
 ملاحظة بالإنجليزي: Registration needs approval and places are limited. Fill in every field to be approved.
 الكود: claude-cairo
 ---
-العنوان: هاكاثون السياحة الذكية والتراث الثقافي 2027
-العنوان بالإنجليزي: Smart Tourism and Cultural Heritage Hackathon 2027
-الجهة: جامعة بنها مع وزارة التعليم العالي والبحث العلمي
-الجهة بالإنجليزي: Benha University with the Ministry of Higher Education and Scientific Research
-النوع: مسابقة
-المجال: هندسي
-الشكل: أوفلاين
-المكان: جامعة بنها
-المكان بالإنجليزي: Benha University
-الموعد: فبراير 2027
-الموعد بالإنجليزي: February 2027
-آخر ميعاد: 2026-12-31
-لينك التقديم: https://mail.hackathon.bu.edu.eg/en/register
-الموقع الرسمي: https://bu.edu.eg/BUNews/31119
-الشروط: فرق من فردين لخمسة أفراد.
-الشروط بالإنجليزي: Teams of 2 to 5 people.
-ملاحظة: الإصدار السادس. المسارات: سياحة الواقع الافتراضي، التذاكر الذكية، رقمنة التراث، وتحليلات بيانات السياحة.
-ملاحظة بالإنجليزي: Sixth edition. Tracks include virtual and augmented reality tourism, smart ticketing, digitising heritage, and tourism data analytics.
-الكود: bu-tourism-hack
----
 العنوان: AAIC Neuroscience Next 2027
 العنوان بالإنجليزي: AAIC Neuroscience Next 2027
 الجهة: جمعية الزهايمر (Alzheimer's Association)
