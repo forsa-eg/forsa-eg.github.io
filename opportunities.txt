@@ -1115,3 +1115,99 @@
 ملاحظة: تدريب مجاني في الصحافة الإلكترونية والبودكاست والكتابة والتصوير وإدارة المنصات والمونتاج، بالإقامة والإعاشة، وشهادة مشاركة من الوزارة ومجموعة بيت الحكمة.
 ملاحظة بالإنجليزي: Free training in online journalism, podcasting, writing, photography, platform management and editing, with accommodation, meals and a certificate from the ministry and Beit El Hekma.
 الكود: digital-creator-emys
+
+---
+العنوان: SDG Academy، كورسات مجانية في التنمية المستدامة
+العنوان بالإنجليزي: SDG Academy, free sustainable development courses
+الجهة: SDG Academy (مبادرة من شبكة حلول التنمية المستدامة التابعة للأمم المتحدة SDSN)
+الجهة بالإنجليزي: SDG Academy (SDSN, United Nations)
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://sdgacademy.org/courses/
+الموقع الرسمي: https://sdgacademy.org/
+الشروط: مجاني بالكامل وبدون تسجيل في معظم الكورسات
+الشروط بالإنجليزي: Completely free, no registration for most courses
+ملاحظة: كورسات من خبراء الأمم المتحدة في تغير المناخ والطاقة والصحة والمدن المستدامة وأهداف التنمية المستدامة، مناسبة لأي طالب مهتم بالعمل التنموي.
+ملاحظة بالإنجليزي: Courses from UN experts on climate, energy, health, sustainable cities and the SDGs. Good for any student interested in development work.
+الكود: sdg-academy
+---
+العنوان: Exercism، تدريب برمجة مجاني مع مرشد
+العنوان بالإنجليزي: Exercism, free coding practice with mentors
+الجهة: Exercism (منظمة غير ربحية)
+الجهة بالإنجليزي: Exercism (non-profit)
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://exercism.org/tracks
+الموقع الرسمي: https://exercism.org/
+الشروط: مجاني بالكامل ومفتوح المصدر
+الشروط بالإنجليزي: Completely free and open source
+ملاحظة: أكتر من 80 لغة برمجة، بتمارين عملية ومراجعة من متطوعين، وده اللي بيفرق عن الكورسات العادية.
+ملاحظة بالإنجليزي: Over 80 programming languages with hands-on exercises and volunteer mentoring, which is what sets it apart from ordinary courses.
+الكود: exercism
+---
+العنوان: fast.ai، كورس تعلّم عميق مجاني وعملي
+العنوان بالإنجليزي: fast.ai, a free practical deep learning course
+الجهة: fast.ai
+الجهة بالإنجليزي: fast.ai
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://course.fast.ai/
+الموقع الرسمي: https://www.fast.ai/
+الشروط: مجاني بالكامل، ومحتاج معرفة مبدئية ببايثون
+الشروط بالإنجليزي: Completely free; basic Python helps
+ملاحظة: منهج عملي لتعلّم الآلة والتعلّم العميق من الصفر تقريبًا، بيعتمد على مشاريع حقيقية بدل النظري.
+ملاحظة بالإنجليزي: A practical path into machine learning and deep learning built on real projects rather than pure theory.
+الكود: fast-ai
+---
+العنوان: Hugging Face Learn، كورسات مجانية في النماذج اللغوية والذكاء الاصطناعي
+العنوان بالإنجليزي: Hugging Face Learn, free LLM and AI courses
+الجهة: Hugging Face
+الجهة بالإنجليزي: Hugging Face
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://huggingface.co/learn
+الموقع الرسمي: https://huggingface.co/
+الشروط: مجاني بالكامل بحساب مجاني
+الشروط بالإنجليزي: Completely free with a free account
+ملاحظة: كورسات في نماذج اللغة والوكلاء وتعلّم التعزيز، من الشركة اللي معظم أدوات الذكاء الاصطناعي المفتوحة بتبني عليها.
+ملاحظة بالإنجليزي: Courses on language models, agents and reinforcement learning, from the company most open AI tooling is built on.
+الكود: huggingface-learn
+---
+العنوان: Google Machine Learning Crash Course، كورس تعلّم الآلة مجانًا
+العنوان بالإنجليزي: Google Machine Learning Crash Course
+الجهة: جوجل (Google for Developers)
+الجهة بالإنجليزي: Google for Developers
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، حوالي 15 ساعة
+الموعد بالإنجليزي: Open, about 15 hours
+لينك التقديم: https://developers.google.com/machine-learning/crash-course
+الموقع الرسمي: https://developers.google.com/machine-learning
+الشروط: مجاني بالكامل وبدون تسجيل
+الشروط بالإنجليزي: Completely free, no registration
+ملاحظة: فيديوهات وتمارين تفاعلية في أساسيات تعلّم الآلة والشبكات العصبية، من أفضل نقط البداية لو عايز تدخل المجال بسرعة.
+ملاحظة بالإنجليزي: Videos and interactive exercises on machine learning and neural network basics. One of the fastest solid starts in the field.
+الكود: google-ml-crash-course
