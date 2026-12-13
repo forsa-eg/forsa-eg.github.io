@@ -1,211 +1,63 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عن الموقع | فرص · Forsa</title>
-<meta name="description" content="عن موقع فرص: مين عمله، وليه، وإزاي تتواصل معاه.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1D4ED8">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231D4ED8'/><path d='M24 40 L40 24' stroke='%23fff' stroke-width='6' stroke-linecap='round'/><path d='M27 24 h13 v13' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<title>عن الموقع — فرص</title>
+<meta name="description" content="عن موقع فرص: صدقة جارية مجانية بتجمع الفرص المجانية لطلاب الجامعات في مصر، كل فرصة متحقّق منها من الموقع الرسمي للجهة المنظمة.">
+<link rel="canonical" href="https://forsa-eg.github.io/about.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="عن الموقع | فرص · Forsa">
 <meta property="og:site_name" content="فرص · Forsa">
+<meta property="og:title" content="عن الموقع — فرص">
+<meta property="og:description" content="صدقة جارية مجانية بتجمع الفرص المجانية لطلاب الجامعات في مصر.">
 <meta property="og:url" content="https://forsa-eg.github.io/about.html">
 <meta property="og:image" content="https://forsa-eg.github.io/og.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
- --brand:#0F4C3A;--brand-2:#0B3A2C;--accent:#B45309;--danger:#B3261E;
- --bg:#F6F5F2;--card:#FFFFFF;--ink:#16211D;--ink2:#5A6663;--line:#E6E4DF;--tint:#EAF1EE;
- --r:16px;--sh:0 1px 2px rgba(22,33,29,.05),0 8px 24px rgba(22,33,29,.04);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.name,.stat b{font-family:"Cairo","IBM Plex Sans Arabic",Tahoma,sans-serif}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-/* header */
-.hdr{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.hdr .wrap{display:flex;align-items:center;gap:10px;height:60px}
-.brand{display:flex;flex-direction:row;align-items:center;gap:9px;line-height:1.15;min-width:0}
-.brand .mark{display:inline-flex;flex:none}
-.brand .mark svg{width:28px;height:28px}
-.brand .btxt{display:flex;flex-direction:column;min-width:0}
-.brand i{font-style:normal;font-size:10.5px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw;direction:ltr}
-.brand b{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand span{font-size:11px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:54vw}
-.hdr-actions{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
-.iconbtn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none}
-.iconbtn.brand{background:var(--brand);border-color:var(--brand);color:#fff}
-svg{display:block;flex:none;width:16px;height:16px}
-.apply svg{width:18px;height:18px}
-/* hero */
-.hero{padding:28px 0 8px}
-.hero h1{margin:0;font-size:clamp(26px,6vw,40px);line-height:1.2;font-weight:800;letter-spacing:-0.01em}
-.hero p{margin:10px 0 0;color:var(--ink2);max-width:58ch}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;box-shadow:var(--sh)}
-.stat b{display:block;font-size:20px;color:var(--brand);line-height:1.2}
-.stat span{font-size:12px;color:var(--ink2)}
-/* who */
-.who{margin-top:18px;background:var(--tint);border:1px solid #DCE7E2;border-radius:var(--r);padding:16px}
-.who .name{margin:0;font-size:17px;font-weight:700}
-.who p{margin:6px 0 0;color:#31423C;font-size:14px}
-.who .sadaqa{margin-top:10px;font-weight:700;color:var(--brand-2)}
-.who .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
-.who .mail{font-size:13px;color:#31423C}
-.who .mail a{color:var(--brand);font-weight:600}
-/* section */
-section.block{padding:26px 0 0}
-.slabel{margin:0;font-size:12px;letter-spacing:.02em;color:var(--ink2)}
-h2.sec{margin:2px 0 0;font-size:22px;font-weight:800}
-.criteria{margin:8px 0 0;color:var(--ink2);font-size:14px;max-width:62ch}
-/* filters */
-.filters{position:sticky;top:60px;z-index:15;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
-.frow{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
-.frow::-webkit-scrollbar{display:none}
-.flabel{font-size:11px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.04em;flex:none}
-.chip{flex:none;font:inherit;font-size:13px;font-weight:500;height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer;white-space:nowrap}
-.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
-.count{margin:10px 0 0;font-size:12px;color:var(--ink2)}
-/* cards */
-.cards{display:grid;gap:14px;margin-top:14px}
-article{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.tag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--brand-2)}
-.tag.alt{background:#F1EFEA;color:#5A4B3A}
-.days{margin-inline-start:auto;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--tint);color:var(--brand-2);white-space:nowrap}
-.days.soon{background:#FBEFE3;color:var(--accent)}
-.days.urgent{background:#FBEAE8;color:var(--danger)}
-.days.closed{background:#F1EFEA;color:#8A8A85}
-article h3{margin:10px 0 0;font-size:17px;line-height:1.45;font-weight:700}
-.org{margin:4px 0 0;font-size:13px;color:var(--ink2)}
-.meta{display:grid;gap:6px;margin:12px 0 0;font-size:13px;color:#31423C}
-.meta div{display:flex;gap:8px;align-items:flex-start}
-.meta svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--ink2)}
-.meta b{font-weight:600}
-.note{margin:10px 0 0;font-size:13px;color:var(--ink2)}
-.cta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
-.apply{flex:1 1 100%;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:12px;background:var(--brand);color:#fff;font-weight:700;font-size:15px;text-decoration:none}
-.apply:hover{background:var(--brand-2)}
-.ghost{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:13px;font-weight:600;text-decoration:none}
-.ghost svg{width:15px;height:15px}
-.ghost:hover{border-color:#CFCBC4}
-.is-closed{opacity:.75}
-.is-closed h3{color:#4B5651}
-figure{margin:22px 0 0}
-figure img{display:block;width:100%;height:auto;border-radius:var(--r)}
-figcaption{margin-top:6px;font-size:11px;color:var(--ink2)}
-footer{padding:26px 0 44px;margin-top:26px;border-top:1px solid var(--line);font-size:12px;color:var(--ink2)}
-@media(min-width:640px){
- .cards{grid-template-columns:1fr 1fr}
- .apply{flex:0 0 auto;padding:0 18px;min-width:140px}
-}
-@media(min-width:900px){
- .cards{grid-template-columns:1fr 1fr 1fr}
-}
-@media(max-width:479px){.brand span{display:none}.hdr .wrap{height:56px}}
-
-:root{--brand:#1D4ED8;--brand-2:#1E3A8A;--accent:#D97706;--danger:#DC2626;--bg:#F5F7FB;--card:#FFFFFF;--ink:#0F172A;--ink2:#64748B;--line:#E2E8F0;--tint:#EEF2FF;--r:18px;--sh:0 4px 14px rgba(30,58,138,.08)}
-.hdr{background:#1D4ED8;border-bottom:0}
-.brand b,.brand span{color:#fff}
-.brand span{color:#C7D2FE}
-.hdr .iconbtn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.25);color:#fff}
-.hdr .iconbtn.brand{background:#fff;border-color:#fff;color:#1D4ED8}
-.hero h1{color:#0F172A}
-.stat{border:0;background:linear-gradient(135deg,#1D4ED8,#1E3A8A);color:#fff}
-.stat b{color:#fff}
-.stat span{color:#DBEAFE}
-.who{background:#fff;border:1px solid #E2E8F0;box-shadow:var(--sh)}
-.who .sadaqa{color:#1D4ED8}
-.chip{border-color:#DBE3F0;background:#fff}
-.chip[aria-pressed=true]{background:#1D4ED8;border-color:#1D4ED8}
-.apply{background:linear-gradient(135deg,#1D4ED8,#1E3A8A);border-radius:14px}
-article{border:0;box-shadow:var(--sh)}
-.tag{background:#EEF2FF;color:#1D4ED8}
-.filters{background:#F5F7FB;border-bottom:1px solid #E2E8F0}
-
-
-.thumb{margin:-4px 0 12px}
-.thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#EEF2FF}
-article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
-
-
-.iconbtn{flex-direction:row!important;flex-wrap:nowrap!important;white-space:nowrap!important;height:auto!important;min-height:38px;padding:9px 14px!important;gap:7px!important;width:auto!important;display:inline-flex;align-items:center;justify-content:center}
-.iconbtn span{font-size:12.5px!important;font-weight:700;line-height:1;display:inline-block!important}
-.hdr .iconbtn.brand,.hdr .iconbtn.brand span{color:#1D4ED8!important;background:#fff}
-.who .row .iconbtn,.who .row .iconbtn span{color:#fff!important}
-@media(max-width:400px){.hdr .brand span{font-size:11.5px}}
-
-.about-wrap{max-width:720px;margin:0 auto;padding:26px 16px 60px}
-.about-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);padding:24px}
-.about-card h1{margin:0 0 4px;font-size:clamp(24px,5.5vw,32px);font-weight:800;font-family:Cairo,sans-serif}
-.about-card .lat{color:var(--ink2);font-weight:600;letter-spacing:.2px;direction:ltr;text-align:right}
-.about-card h2{font-size:15px;margin:22px 0 8px;color:var(--brand-2)}
-.about-card p{margin:0 0 10px}
-.about-card a.ln{color:#1D4ED8;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.35);direction:ltr;display:inline-block}
-.about-card .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.about-note{margin-top:14px;font-size:12px;color:var(--ink2)}
-.grpprimary{background:#1D4ED8;border-color:#1D4ED8;color:#fff;font-weight:800;padding:11px 16px!important}
-.ghostwa{background:#fff;color:#1D4ED8;border:1px solid rgba(29,78,216,.35);font-weight:700;padding:11px 16px!important}
-.foot-tel{margin:14px 0 0;font-size:12.5px;color:var(--ink2)}
-.foot-tel a{color:#1D4ED8;font-weight:800;text-decoration:none;direction:ltr;display:inline-block}
-</style>
-<link rel="canonical" href="https://forsa-eg.github.io/about.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D4ED8'/%3E%3Cpath d='M24 40 L40 24' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M27 24 h13 v13' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script data-goatcounter="https://forsa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-<header class="hdr"><div class="wrap">
-  <a class="brand" href="index.html" style="text-decoration:none;color:inherit"><span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#fff"/><path d="M24 40 L40 24" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round"/><path d="M27 24 h13 v13" fill="none" stroke="#1D4ED8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="btxt"><b id="brandName"></b><i id="brandSub"></i></span></a>
-  <div class="hdr-actions">
-    <button class="iconbtn" id="langBtn" type="button"></button>
-    <a class="iconbtn brand" id="waBtn" href="https://wa.me/201002483000?text=" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg><span id="waBtnLbl"></span></a>
-  </div>
-</div></header>
-<main class="about-wrap">
-  <div class="about-card">
-    <h1 id="h1"></h1>
-    <p class="lat">Mohamed ElShafei</p>
-    <p id="line" style="font-weight:600;margin-top:14px"></p>
-    <p id="sadaqa"></p>
-    <p style="margin-top:12px"><a class="ln" href="https://www.linkedin.com/in/mohamed-elshafei1/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-    <div class="row"><a class="iconbtn grpprimary" id="grpLong" href="https://chat.whatsapp.com/FCfBA0wVaMe3xJeH8yDue4?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm7 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3.3 3.1-6 7-6s7 2.7 7 6v1H2v-1zm15.4 1v-1c0-1.9-.8-3.6-2-4.8.9-.4 1.9-.6 2.9-.6 3.2 0 5.7 2.2 5.7 5v1.4h-6.6z"/></svg><span id="grpLongLbl"></span></a><a class="iconbtn ghostwa" id="waLong" href="https://wa.me/201002483000?text=" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20z"/></svg><span id="waLongLbl"></span></a></div>
-    <p class="foot-tel"><span id="inqLbl"></span> <a href="tel:+201002483000" dir="ltr">0100 248 3000</a></p>
-    <p class="about-note" id="note"></p>
-  </div>
-</main>
-<footer style="padding:0 0 40px"><div class="wrap" style="text-align:center"><a class="iconbtn" href="index.html" id="back"></a></div></footer>
-<script>
-var T={
- ar:{brandName:'فرص',brandSub:'Forsa · Free Opportunities',brandSubShort:'Forsa',langBtn:'English',cta:'واتساب',ctaLong:'كلّمنا على واتساب',docTitle:'عن الموقع | فرص · Forsa',
-  h1:'عن الموقع',joinGroup:'انضم لجروب واتساب',inqLbl:'استفسارات:',line:'طالب طب بيطري مهتم بالذكاء الاصطناعي وريادة الأعمال',sadaqa:'الموقع صدقة جارية، مجاني للكل، بيجمع الفرص المجانية لطلاب الجامعات في مكان واحد. استخدمه وانشره.',
-  note:'لو لقيت فرصة جديدة أو رابط مش شغال، كلّمنا على واتساب.',back:'رجوع للفرص'},
- en:{brandName:'Forsa',brandSub:'Free opportunities for students in Egypt',brandSubShort:'Free opportunities',langBtn:'عربي',cta:'WhatsApp',ctaLong:'Message us on WhatsApp',docTitle:'About | Forsa',
-  h1:'About this site',joinGroup:'Join the WhatsApp group',inqLbl:'Inquiries:',line:'Veterinary medicine student interested in AI and entrepreneurship',sadaqa:'This site is sadaqah jariyah: free for everyone, gathering free opportunities for university students in one place. Use it and share it.',
-  note:'If you find a new opportunity or a broken link, message us on WhatsApp.',back:'Back to opportunities'}
-};
-var lang=localStorage.getItem('forsa-lang')||'ar';
-var I={globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>'};
-function render(){var t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.title=t.docTitle;
- document.getElementById('brandName').textContent=t.brandName;
- document.getElementById('brandSub').textContent=(window.innerWidth<560?t.brandSubShort:t.brandSub);
- document.getElementById('langBtn').innerHTML=I.globe+'<span>'+t.langBtn+'</span>';
- document.getElementById('waBtnLbl').textContent=t.cta;
-document.getElementById('grpLongLbl').textContent=t.joinGroup;document.getElementById('inqLbl').textContent=t.inqLbl;document.getElementById('waLongLbl').textContent=t.ctaLong;
- ['h1','line','sadaqa','note','back'].forEach(function(k){document.getElementById(k).textContent=t[k];});
-}
-document.getElementById('langBtn').onclick=function(){lang=lang==='ar'?'en':'ar';localStorage.setItem('forsa-lang',lang);render();};
-render();
-</script>
-
-<!-- عدّاد الزيارات: GoatCounter (مجاني، بدون كوكيز). حط الكود بتاعك في السطر اللي تحت، وبس. -->
-<script>window.GOATCOUNTER_CODE="";</script>
-<script>
-(function(){var c=window.GOATCOUNTER_CODE;if(!c)return;var sc=document.createElement('script');
-sc.async=true;sc.src='https://'+c+'.goatcounter.com/count.js';sc.setAttribute('data-goatcounter-settings','{"no_onload":false}');
-document.body.appendChild(sc);})();
-</script>
+<div class="phone">
+  <header class="topbar">
+    <a class="back" href="index.html" aria-label="رجوع"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16.5 12l-7 6.5"/></svg></a>
+    <span class="topbar-title">عن الموقع</span>
+    <span style="width:38px"></span>
+  </header>
+  <main>
+    <div class="page-head">
+      <div class="kicker">فرص</div>
+      <h1>عن الموقع</h1>
+      <p>صدقة جارية، مجاني للكل، بيجمع الفرص المجانية لطلاب الجامعات في مصر في مكان واحد.</p>
+    </div>
+    <div class="block">
+      <h2>مين اللي بيعمله</h2>
+      <div class="box"><p>محمد الشافعي، طالب طب بيطري مهتم بالذكاء الاصطناعي وريادة الأعمال.</p></div>
+    </div>
+    <div class="block">
+      <h2>الموقع بيشتغل إزاي</h2>
+      <div class="box">
+        <p>كل فرصة بتتراجع من الموقع الرسمي للجهة المنظمة قبل ما تنزل: مجانية بالكامل، التسجيل مفتوح، ولها لينك تقديم شغال.</p>
+        <p>مفيش فرص مدفوعة ولا وسطاء. لو الشهادة بتتكلف فلوس، بنقولها في الملاحظة.</p>
+        <p>الفرص مرتبة بالأحدث. الفرصة اللي آخر ميعادها بيعد بتتشال من القائمة بعد 30 يوم.</p>
+      </div>
+    </div>
+    <div class="block">
+      <h2>تواصل</h2>
+      <div class="box">
+        <p>لو لقيت فرصة جديدة أو رابط مش شغال، كلّمنا على واتساب.</p>
+        <div class="stackbtns">
+          <a class="btn-primary" href="https://chat.whatsapp.com/FCfBA0wVaMe3xJeH8yDue4?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener noreferrer">انضم لجروب واتساب</a>
+          <a class="btn-ghost" href="https://wa.me/201002483000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D9%81%D8%B1%D8%B5" target="_blank" rel="noopener noreferrer">كلّمنا على واتساب</a>
+        </div>
+      </div>
+    </div>
+    <div class="footlinks">
+      <a href="https://www.linkedin.com/in/mohamed-elshafei1/" target="_blank" rel="noopener noreferrer" dir="ltr">LinkedIn</a> · استفسارات: <a href="tel:+201002483000" dir="ltr">0100 248 3000</a><br>
+      <a href="index.html">رجوع للفرص</a><br>
+      <span class="sadaqa">صدقة جارية</span>
+    </div>
+  </main>
+</div>
 </body>
 </html>

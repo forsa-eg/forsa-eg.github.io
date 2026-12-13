@@ -486,3 +486,6 @@ body.has-tabbar main{padding-bottom:calc(var(--tabbar-h) + 14px)}
 .opp .grpband{margin:14px 0 0}
 .opp .footlinks{margin:16px 0 0}
 .opp .sharebox img{max-width:300px}
+.stackbtns{display:grid;gap:10px;margin-top:12px}
+.btn-ghost{height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--blue);font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.subembed{height:700px}
