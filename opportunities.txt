@@ -1947,3 +1947,22 @@
 ملاحظة: شرح لهياكل البيانات والخوارزميات وأسئلة الانترفيو بالكود، وبيستخدموه كتير في التحضير لمقابلات الشركات.
 ملاحظة بالإنجليزي: Data structures, algorithms and interview questions with code. Widely used to prepare for company interviews.
 الكود: geeksforgeeks
+---
+العنوان: CS50 SQL، مقدمة قواعد البيانات بSQL من هارفارد
+العنوان بالإنجليزي: CS50's Introduction to Databases with SQL
+الجهة: جامعة هارفارد (Harvard University)
+الجهة بالإنجليزي: Harvard University
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://cs50.harvard.edu/sql/
+الموقع الرسمي: https://cs50.harvard.edu/
+الشروط: مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة
+الشروط بالإنجليزي: Completely free; the edX certificate is optional and paid
+ملاحظة: كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند.
+ملاحظة بالإنجليزي: A full course in SQL, database design and complex queries, a skill any data or backend role asks for.
+الكود: cs50-sql
