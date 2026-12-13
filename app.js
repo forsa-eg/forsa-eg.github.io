@@ -277,6 +277,24 @@
       '</div>';
   }
 
+  /* ---------- subscribe banner + first-visit prompt ---------- */
+  var PROMPT_KEY = "forsa_sub_prompt_1";
+  function promptSeen() { try { return localStorage.getItem(PROMPT_KEY) === "1"; } catch (e) { return false; } }
+  function markPrompt() { try { localStorage.setItem(PROMPT_KEY, "1"); } catch (e) {} }
+  function openPrompt() {
+    var sc = $("#promptScrim"), p = $("#prompt");
+    if (!sc || !p || promptSeen()) return;
+    sc.hidden = false; p.hidden = false;
+    requestAnimationFrame(function () { sc.classList.add("open"); p.classList.add("open"); });
+  }
+  function closePrompt() {
+    var sc = $("#promptScrim"), p = $("#prompt");
+    markPrompt();
+    if (sc) sc.classList.remove("open");
+    if (p) p.classList.remove("open");
+    setTimeout(function () { if (sc) sc.hidden = true; if (p) p.hidden = true; }, 220);
+  }
+
   /* ---------- chrome ---------- */
   function topbarHTML(kind, title) {
     if (kind === "brand") {
@@ -433,6 +451,8 @@
     var r = parseHash();
     if (r.name === "redirect") { location.replace("o/" + encodeURIComponent(r.code) + ".html"); return; }
     var top = $("#topbar"), app = $("#app"), tab = $("#tabbar");
+    var sb = $("#subbar");
+    if (sb) sb.hidden = r.name !== "home";
     if (!READY) {
       top.innerHTML = topbarHTML("brand");
       app.innerHTML = '<div class="page-head"><h1>بنجهّز الفرص…</h1></div>';
@@ -545,7 +565,7 @@
         if (btn) { btn.disabled = true; btn.textContent = "بنسجّل اشتراكك..."; }
         if (msg) { msg.hidden = true; }
         postForm(fields).then(function (ok) {
-          if (ok) { state.subbed = true; render(); toast("تم الاشتراك"); return; }
+          if (ok) { state.subbed = true; markPrompt(); render(); toast("تم الاشتراك"); return; }
           if (btn) { btn.disabled = false; btn.textContent = "اشترك"; }
           if (msg) {
             msg.hidden = false;
@@ -671,6 +691,12 @@
   }
 
   /* ---------- boot ---------- */
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest) return;
+    if (e.target.closest("[data-prompt-close],[data-prompt-dismiss]")) { closePrompt(); return; }
+    if (e.target.closest("#promptScrim")) { closePrompt(); return; }
+    if (e.target.closest("[data-prompt-go]")) { closePrompt(); location.hash = "#/subscribe"; }
+  });
   window.addEventListener("hashchange", render);
   render();
   load(function (items) {
@@ -679,5 +705,8 @@
     DATA.forEach(function (o, i) { o._n = i; });
     READY = true;
     render();
+    if (!promptSeen() && !state.subbed && parseHash().name !== "subscribe") {
+      setTimeout(openPrompt, 1600);
+    }
   });
 })();
