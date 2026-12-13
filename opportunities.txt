@@ -1832,3 +1832,118 @@
 ملاحظة: كورس MIT الرسمي في التعلّم العميق، بمحاضرات عن الشبكات العصبية والرؤية والروبوتات والتطبيقات الطبية، وكله متاح أونلاين.
 ملاحظة بالإنجليزي: MIT's own deep learning course, with lectures on neural networks, vision, robotics and medical applications, all online.
 الكود: mit-6s191
+
+---
+العنوان: Databricks Academy، تدريب مجاني في البيانات والذكاء الاصطناعي
+العنوان بالإنجليزي: Databricks Academy, free data and AI training
+الجهة: Databricks
+الجهة بالإنجليزي: Databricks
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.databricks.com/learn/training/home
+الموقع الرسمي: https://www.databricks.com/
+الشروط: فيه كورسات مجانية بالكامل، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Free courses are available; paid certifications are optional
+ملاحظة: تدريب على Apache Spark وهندسة البيانات والذكاء الاصطناعي على منصة Databricks، ودي من أهم مهارات سوق البيانات حاليًا.
+ملاحظة بالإنجليزي: Training on Apache Spark, data engineering and AI on Databricks, some of the most in-demand data skills right now.
+الكود: databricks-academy
+---
+العنوان: W3Schools، تعلّم تطوير الويب مجانًا
+العنوان بالإنجليزي: W3Schools, free web development tutorials
+الجهة: W3Schools
+الجهة بالإنجليزي: W3Schools
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://www.w3schools.com/
+الموقع الرسمي: https://www.w3schools.com/
+الشروط: مجاني بالكامل، والشهادة المدفوعة اختيارية
+الشروط بالإنجليزي: Completely free; the paid certificate is optional
+ملاحظة: مرجع ودروس في HTML وCSS وجافاسكريبت وSQL وبايثون، بمحرر تجرب فيه الكود في المتصفح على طول.
+ملاحظة بالإنجليزي: Tutorials and reference for HTML, CSS, JavaScript, SQL and Python, with a browser editor to try code instantly.
+الكود: w3schools
+---
+العنوان: Scrimba، كورسات برمجة تفاعلية مجانية
+العنوان بالإنجليزي: Scrimba, interactive coding courses
+الجهة: Scrimba
+الجهة بالإنجليزي: Scrimba
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://scrimba.com/
+الموقع الرسمي: https://scrimba.com/
+الشروط: فيه كورسات مجانية، والخطة المدفوعة اختيارية
+الشروط بالإنجليزي: Free courses are available; the paid plan is optional
+ملاحظة: طريقة مختلفة للتعلم: بتوقف الفيديو وتعدّل الكود بنفسك جواه، وده أسرع في التثبيت من المشاهدة العادية.
+ملاحظة بالإنجليزي: A different way to learn: pause the video and edit the code inside it, which sticks faster than passive watching.
+الكود: scrimba
+---
+العنوان: CSES Problem Set، تدريب مجاني على الخوارزميات
+العنوان بالإنجليزي: CSES Problem Set, free algorithms practice
+الجهة: CSES (جامعة هلسنكي)
+الجهة بالإنجليزي: CSES (University of Helsinki)
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://cses.fi/problemset/
+الموقع الرسمي: https://cses.fi/
+الشروط: مجاني بالكامل بحساب مجاني
+الشروط بالإنجليزي: Completely free with a free account
+ملاحظة: 300 مسألة مرتبة من السهل للصعب في الخوارزميات وهياكل البيانات، وهي أفضل تحضير للمسابقات والانترفيوهات التقنية.
+ملاحظة بالإنجليزي: 300 problems ordered from easy to hard in algorithms and data structures. The best prep for contests and technical interviews.
+الكود: cses-problem-set
+---
+العنوان: Project Euler، تحديات رياضية وبرمجية مجانية
+العنوان بالإنجليزي: Project Euler, free maths and programming challenges
+الجهة: Project Euler
+الجهة بالإنجليزي: Project Euler
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://projecteuler.net/archives
+الموقع الرسمي: https://projecteuler.net/
+الشروط: مجاني بالكامل بحساب مجاني
+الشروط بالإنجليزي: Completely free with a free account
+ملاحظة: أكتر من 900 مسألة رياضية محتاجة برمجة للحلها، وبتقوّي التفكير الخوارزمي بشكل مش بيحصل من الكورسات العادية.
+ملاحظة بالإنجليزي: Over 900 mathematical problems that need code to solve. Builds algorithmic thinking in a way ordinary courses don't.
+الكود: project-euler
+---
+العنوان: GeeksforGeeks، مرجع ودروس برمجة مجانية
+العنوان بالإنجليزي: GeeksforGeeks, free programming tutorials and reference
+الجهة: GeeksforGeeks
+الجهة بالإنجليزي: GeeksforGeeks
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://www.geeksforgeeks.org/
+الموقع الرسمي: https://www.geeksforgeeks.org/
+الشروط: المحتوى التعليمي مجاني، والكورسات المدفوعة اختيارية
+الشروط بالإنجليزي: The learning content is free; paid courses are optional
+ملاحظة: شرح لهياكل البيانات والخوارزميات وأسئلة الانترفيو بالكود، وبيستخدموه كتير في التحضير لمقابلات الشركات.
+ملاحظة بالإنجليزي: Data structures, algorithms and interview questions with code. Widely used to prepare for company interviews.
+الكود: geeksforgeeks
