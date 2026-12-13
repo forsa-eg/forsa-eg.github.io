@@ -1293,3 +1293,44 @@
 ملاحظة: معسكر مجاني بيحوّل الفكرة لنموذج أولي وMVP قابل للاختبار، والصفحة الرسمية على بوابة إيجيبت إينوفيت بتاعة هيئة تنمية صناعة تكنولوجيا المعلومات.
 ملاحظة بالإنجليزي: A free bootcamp that turns an idea into a testable prototype and MVP. The official page sits on EgyptInnovate, TIEC's portal.
 الكود: creativa-sohag-future-founders-2026
+
+---
+العنوان: «من المهارة للشغل»، تدريب مجاني للمستقلين من كريتيفا المنوفية
+العنوان بالإنجليزي: From Skills to Paid Projects, a free freelancing programme by Creativa Menoufia
+الجهة: كريتيفا المنوفية (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)
+الجهة بالإنجليزي: Creativa Menoufia (TIEC innovation hubs)
+النوع: فعالية
+المجال: ريادة أعمال
+الشكل: أوفلاين
+المكان: كريتيفا المنوفية، المنوفية
+المكان بالإنجليزي: Creativa Menoufia, Menoufia
+الموعد: من 26 لـ29 ديسمبر 2026
+الموعد بالإنجليزي: 26 to 29 December 2026
+آخر ميعاد: 2026-12-26
+لينك التقديم: https://egyptinnovate.com/en/events/training-program-to-help-freelancers-secure-paid-projects
+الموقع الرسمي: https://egyptinnovate.com/en/events/upcoming-events
+الشروط: للمستقلين وأصحاب المهارات اللي عايزين يحولوها لخدمات مدفوعة، والتسجيل عبر كريتيفا المنوفية
+الشروط بالإنجليزي: For freelancers and skilled people who want to turn their skills into paid services; registration through Creativa Menoufia
+ملاحظة: تدريب عملي مكثف بيعلّمك تسعّر شغلك وتجيب عملاء وتتعامل معاهم، والصفحة الرسمية على بوابة إيجيبت إينوفيت بتاعة TIEC.
+ملاحظة بالإنجليزي: Intensive practical training on pricing your work, finding clients and managing them. Official page on EgyptInnovate, TIEC's portal.
+الكود: creativa-menoufia-freelance-2026
+---
+العنوان: Tech Launch Pad، برنامج احتضان مسبق من كريتيفا بني سويف
+العنوان بالإنجليزي: Tech Launch Pad, a pre-incubation programme by Creativa Beni Suef
+الجهة: كريتيفا بني سويف (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)
+الجهة بالإنجليزي: Creativa Beni Suef (TIEC innovation hubs)
+النوع: فعالية
+المجال: ريادة أعمال
+الشكل: أوفلاين
+المكان: كريتيفا بني سويف، بني سويف
+المكان بالإنجليزي: Creativa Beni Suef, Beni Suef
+الموعد: البرنامج بيقفل التقديم آخر ديسمبر 2026
+الموعد بالإنجليزي: Applications close at the end of December 2026
+آخر ميعاد: 2026-12-30
+لينك التقديم: https://egyptinnovate.com/en/events/tech-launch-pad-pre-incubation-program-to-support-startups-and-entrepreneurs
+الموقع الرسمي: https://egyptinnovate.com/en/events/upcoming-events
+الشروط: لأصحاب الأفكار والمشروعات في بدايتها، والتسجيل عبر كريتيفا بني سويف
+الشروط بالإنجليزي: For idea-stage and early-stage founders; registration through Creativa Beni Suef
+ملاحظة: برنامج احتضان مسبق مجاني بيساعدك تحوّل الفكرة لمشروع جاهز للسوق وللاستثمار، والصفحة الرسمية على بوابة إيجيبت إينوفيت بتاعة TIEC.
+ملاحظة بالإنجليزي: A free pre-incubation programme that takes an idea to a market-ready, investment-ready venture. Official page on EgyptInnovate, TIEC's portal.
+الكود: creativa-benisuef-tech-launch-pad-2026
