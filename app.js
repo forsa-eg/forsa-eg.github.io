@@ -12,6 +12,8 @@
   var FORM_VIEW = "https://docs.google.com/forms/d/e/1FAIpQLScZ4mPz9vMLgl2iey4OhMEm8StkwLa1VCKhj68ZE4FVUxIcZg/viewform";
   var SUBMIT_URL = "https://docs.google.com/forms/d/e/1FAIpQLScZ4mPz9vMLgl2iey4OhMEm8StkwLa1VCKhj68ZE4FVUxIcZg/formResponse";
   var EMAIL_ENTRY = "entry.1772147946";
+  var FIELD_ENTRY = "entry.1969260852";
+  var GOV_ENTRY = "entry.543720329";
 
   var CATS = [
     { key: "all", label: "الكل", kinds: null },
@@ -217,6 +219,33 @@
     } else cb(window.FORSA_DATA || []);
   }
 
+  /* ---------- form post (hidden iframe so we can tell success from failure) ---------- */
+  function postForm(pairs) {
+    return new Promise(function (resolve) {
+      var name = "forsa-post-" + Date.now();
+      var ifr = document.createElement("iframe");
+      ifr.name = name; ifr.style.display = "none"; ifr.setAttribute("aria-hidden", "true");
+      var form = document.createElement("form");
+      form.method = "POST"; form.action = SUBMIT_URL; form.target = name; form.style.display = "none";
+      pairs.forEach(function (p) {
+        var i = document.createElement("input");
+        i.type = "hidden"; i.name = p[0]; i.value = p[1];
+        form.appendChild(i);
+      });
+      document.body.appendChild(ifr);
+      document.body.appendChild(form);
+      var done = false;
+      function finish(ok) {
+        if (done) return; done = true;
+        setTimeout(function () { form.remove(); ifr.remove(); }, 800);
+        resolve(ok);
+      }
+      ifr.addEventListener("load", function () { finish(true); });
+      setTimeout(function () { finish(false); }, 15000);
+      try { form.submit(); } catch (e) { finish(false); }
+    });
+  }
+
   /* ---------- card ---------- */
   function card(o) {
     var u = due(daysLeft(o));
@@ -346,6 +375,8 @@
       '<div class="list" id="list">' + (list.length ? list.map(card).join("") : emptyBox()) + '</div>';
   }
 
+  var GOVS = ["القاهرة","الجيزة","الإسكندرية","الدقهلية","الشرقية","المنوفية","القليوبية","البحيرة","الغربية","بورسعيد","دمياط","الإسماعيلية","السويس","كفر الشيخ","الفيوم","بني سويف","المنيا","أسيوط","سوهاج","قنا","الأقصر","أسوان","البحر الأحمر","الوادي الجديد","مطروح","شمال سيناء","جنوب سيناء"];
+
   function screenSubscribe() {
     if (state.subbed) {
       return '<div class="subpage"><div class="success"><div class="ic">' + ic("check", 24) + '</div>' +
@@ -361,21 +392,25 @@
       '<form class="form" id="subForm" novalidate>' +
         '<div class="field"><label for="email">إيميلك</label>' +
           '<input id="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required></div>' +
-        '<div class="field"><label>اهتمامك <span class="opt">(اختياري)</span></label><div class="picks" id="picks">' +
-          ["طبي", "هندسي", "ذكاء اصطناعي", "ريادة أعمال"].map(function (f) {
+        '<div class="field"><label>المجالات اللي تهمك <span class="opt">(اختياري)</span></label><div class="picks" id="picks">' +
+          ["طبي", "هندسي", "ذكاء اصطناعي", "ريادة أعمال", "أخرى"].map(function (f) {
             return '<button class="pick" type="button" aria-pressed="false" data-field="' + f + '">' + f + '</button>';
           }).join("") +
         '</div><p class="hint">سيبها فاضية لو عايز كل الفرص.</p></div>' +
+        '<div class="field"><label for="gov">محافظتك <span class="opt">(اختياري)</span></label>' +
+          '<select id="gov" autocomplete="address-level1"><option value="">اختار محافظتك</option>' +
+            GOVS.map(function (g) { return '<option value="' + g + '">' + g + '</option>'; }).join("") +
+          '</select></div>' +
         '<button class="btn-primary" type="submit">اشترك</button>' +
         '<p class="fine">مفيش رسائل زيادة، وتقدر تلغي الاشتراك في أي وقت.</p>' +
+        '<p class="submsg" id="subMsg" role="status" aria-live="polite" hidden></p>' +
       '</form>' +
       '<ul class="perks">' +
         '<li><span class="tick">' + ic("check", 12) + '</span>تنبيه قبل آخر ميعاد بيومين، عشان متفوّتش فرصة قربت تقفل.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>الفرص مفلترة على اهتمامك.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>كل الفرص مجانية، ومفيش أي رسوم أو وسطاء.</li>' +
       '</ul>' +
-      '<div class="subembed"><iframe src="' + FORM_VIEW + '?embedded=true" height="1400" title="استمارة الاشتراك">جارٍ التحميل…</iframe></div>' +
-      '<p class="hint" style="margin:10px 16px 0;text-align:center">لو الاستمارة مش ظاهرة، <a href="' + FORM_VIEW + '" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:700">افتحها في تاب جديد</a>.</p>' +
+      '<p class="hint" style="margin:14px 0 0;text-align:center">لو الاستمارة مش بتشتغل عندك، <a href="' + FORM_VIEW + '" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:700">افتحها في تاب جديد</a>.</p>' +
       '</div>';
   }
 
@@ -485,14 +520,27 @@
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
         var v = ($("#email").value || "").trim();
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { toast("اكتب إيميل صحيح"); $("#email").focus(); return; }
-        var body = EMAIL_ENTRY + "=" + encodeURIComponent(v);
-        var picked = all("#picks .pick").filter(function (p) { return p.getAttribute("aria-pressed") === "true"; })
-          .map(function (p) { return p.getAttribute("data-field"); });
-        state.subbed = true; render(); toast("تم الاشتراك");
-        try {
-          fetch(SUBMIT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body });
-        } catch (e) {}
+        var msg = $("#subMsg");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+          toast("اكتب إيميل صحيح"); $("#email").focus(); return;
+        }
+        var fields = [];
+        fields.push([EMAIL_ENTRY, v]);
+        all("#picks .pick").filter(function (p) { return p.getAttribute("aria-pressed") === "true"; })
+          .forEach(function (p) { fields.push([FIELD_ENTRY, p.getAttribute("data-field")]); });
+        var gov = ($("#gov").value || "").trim();
+        if (gov) fields.push([GOV_ENTRY, gov]);
+        var btn = $("button[type=submit]", form);
+        if (btn) { btn.disabled = true; btn.textContent = "بنسجّل اشتراكك..."; }
+        if (msg) { msg.hidden = true; }
+        postForm(fields).then(function (ok) {
+          if (ok) { state.subbed = true; render(); toast("تم الاشتراك"); return; }
+          if (btn) { btn.disabled = false; btn.textContent = "اشترك"; }
+          if (msg) {
+            msg.hidden = false;
+            msg.innerHTML = 'مش قادرين نسجّل الاشتراك دلوقتي. جرّب تاني، أو <a href="' + FORM_VIEW + '" target="_blank" rel="noopener noreferrer">افتح الاستمارة</a>.';
+          }
+        });
       });
     }
     var resetSub = $("[data-reset-sub]");
