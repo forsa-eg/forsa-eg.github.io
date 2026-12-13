@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:students-in-ai-build-challenge@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر موعد: Students in AI Build Challenge، تحدّي بناء أداة ذكاء اصطناعي لخدمة مجتمعك
+DESCRIPTION:Students in AI Build Challenge، تحدّي بناء أداة ذكاء اصطناعي لخدمة مجتمعك\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://students-in-ai-build-challenge.devpost.com/\nhttps://forsa-eg.github.io/o/students-in-ai-build-challenge.html
+URL:https://forsa-eg.github.io/o/students-in-ai-build-challenge.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Students in AI Build Challenge، تحدّي بناء أداة ذكاء اصطناعي لخدمة مجتمعك
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sunnyhacks-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:آخر موعد: SunnyHacks Jan 2027، هاكاثون طلابي أونلاين مجاني
+DESCRIPTION:SunnyHacks Jan 2027، هاكاثون طلابي أونلاين مجاني\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://sunnyhacks-jan-2027.devpost.com/\nhttps://forsa-eg.github.io/o/sunnyhacks-2027.html
+URL:https://forsa-eg.github.io/o/sunnyhacks-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: SunnyHacks Jan 2027، هاكاثون طلابي أونلاين مجاني
+END:VALARM
+END:VEVENT
+END:VCALENDAR

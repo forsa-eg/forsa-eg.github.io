@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cosmohacks-2026@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:آخر موعد: Cosmo Hacks 2026، هاكاثون طلابي أونلاين مجاني
+DESCRIPTION:Cosmo Hacks 2026، هاكاثون طلابي أونلاين مجاني\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://cosmohacks.devpost.com/\nhttps://forsa-eg.github.io/o/cosmohacks-2026.html
+URL:https://forsa-eg.github.io/o/cosmohacks-2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Cosmo Hacks 2026، هاكاثون طلابي أونلاين مجاني
+END:VALARM
+END:VEVENT
+END:VCALENDAR

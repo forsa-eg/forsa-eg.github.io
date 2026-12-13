@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:egypt-ai-iot-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:آخر موعد: Egypt AI & IoT Challenge 2027، النسخة الحادية عشرة
+DESCRIPTION:Egypt AI & IoT Challenge 2027، النسخة الحادية عشرة\nالجهة: Arab IoT & AI Challenge بالتعاون مع جهات أكاديمية وصناعية\nالتقديم: https://egypt.arabiotai.org/show-your-interest/\nhttps://forsa-eg.github.io/o/egypt-ai-iot-challenge-2027.html
+URL:https://forsa-eg.github.io/o/egypt-ai-iot-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Egypt AI & IoT Challenge 2027، النسخة الحادية عشرة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

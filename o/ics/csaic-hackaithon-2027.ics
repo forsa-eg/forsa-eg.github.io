@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:csaic-hackaithon-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:آخر موعد: CSAIC Hack-AI-Thon، هاكاثون ذكاء اصطناعي لطلاب المدارس
+DESCRIPTION:CSAIC Hack-AI-Thon، هاكاثون ذكاء اصطناعي لطلاب المدارس\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://csaic-hackaithon.devpost.com/\nhttps://forsa-eg.github.io/o/csaic-hackaithon-2027.html
+URL:https://forsa-eg.github.io/o/csaic-hackaithon-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: CSAIC Hack-AI-Thon، هاكاثون ذكاء اصطناعي لطلاب المدارس
+END:VALARM
+END:VEVENT
+END:VCALENDAR

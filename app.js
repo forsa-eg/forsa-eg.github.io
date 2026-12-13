@@ -22,7 +22,7 @@
     { key: "volunteering", label: "تطوع", kinds: ["volunteer"], icon: "users", desc: "فرق تطوعية وتنظيم فعاليات ومبادرات." },
     { key: "events", label: "فعاليات", kinds: ["event", "conf"], icon: "cal", desc: "مؤتمرات ولقاءات ومحاضرات مفتوحة." }
   ];
-  var FIELDS = ["طبي", "هندسي", "ذكاء اصطناعي", "ريادة أعمال", "أخرى"];
+  var FIELDS = ["طبي", "هندسي", "ذكاء اصطناعي", "ريادة أعمال", "قانون", "زراعة", "فنون", "تعليم", "أخرى"];
   var KIND_LABEL = { comp: "مسابقة", course: "كورس", volunteer: "تطوع", event: "فعالية", conf: "مؤتمر", online: "أونلاين" };
 
   var state = { q: "", sort: "new", fields: {}, mode: "all", subbed: false };
@@ -122,7 +122,7 @@
     }
     var q = state.q.trim().toLowerCase();
     if (q) arr = arr.filter(function (o) {
-      return [o.title, o.org, o.field, o.place, o.kindLabel, o.note].join(" ").toLowerCase().indexOf(q) >= 0;
+      return [o.title, o.org, o.field, o.subfield, o.place, o.kindLabel, o.note].join(" ").toLowerCase().indexOf(q) >= 0;
     });
     return sortList(arr);
   }
@@ -141,7 +141,9 @@
     "الرابط الرسمي": "official", "الشروط": "conditions", "شروط": "conditions",
     "الشروط بالانجليزي": "conditions_en", "الشروط بالإنجليزي": "conditions_en", "ملاحظة": "note",
     "ملاحظات": "note", "الملاحظة": "note", "ملاحظة بالانجليزي": "note_en", "ملاحظة بالإنجليزي": "note_en",
-    "الكود": "code", "الايدي": "code", "id": "code"
+    "الكود": "code", "الايدي": "code", "id": "code",
+    "تخصص": "subfield", "التخصص": "subfield", "التخصص الدقيق": "subfield", "subfield": "subfield",
+    "الرسوم": "fee", "رسوم": "fee", "fee": "fee", "حالة الرسوم": "fee"
   };
   function normKey(k) {
     k = String(k || "").replace(/[\u064B-\u0652\u0640]/g, "");
@@ -156,7 +158,10 @@
     "هاكاثون": "comp", "تطوع": "volunteer", "اونلاين": "online", "أونلاين": "online" };
   var FIELD_AR = { "طبي": "طبي", "طب": "طبي", "هندسي": "هندسي", "هندسة": "هندسي", "هندسه": "هندسي",
     "ذكاء اصطناعي": "ذكاء اصطناعي", "ذكاء": "ذكاء اصطناعي", "ريادة أعمال": "ريادة أعمال",
-    "ريادة اعمال": "ريادة أعمال", "بيزنس": "ريادة أعمال", "أخرى": "أخرى", "اخرى": "أخرى", "اخري": "أخرى" };
+    "ريادة اعمال": "ريادة أعمال", "بيزنس": "ريادة أعمال",
+    "قانون": "قانون", "حقوق": "قانون", "زراعة": "زراعة", "زراعه": "زراعة", "علوم زراعية": "زراعة",
+    "فنون": "فنون", "فن": "فنون", "تعليم": "تعليم", "تربية": "تعليم", "تربيه": "تعليم",
+    "أخرى": "أخرى", "اخرى": "أخرى", "اخري": "أخرى" };
   var MODE_AR = { "أوفلاين": "offline", "اوفلاين": "offline", "أونلاين": "online", "اونلاين": "online",
     "الاتنين": "hybrid", "الاثنين": "hybrid", "هجين": "hybrid" };
 
@@ -202,7 +207,8 @@
         mode: modeKey === "online" ? "أونلاين" : modeKey === "hybrid" ? "أونلاين وأوفلاين" : "أوفلاين",
         title: f.title, org: f.org || "", place: f.place || "", date_text: f.when || "",
         deadline: oppDate(f.deadline), apply: f.apply, site: f.official || f.apply,
-        conditions: f.conditions || "", note: f.note || ""
+        conditions: f.conditions || "", note: f.note || "",
+        subfield: f.subfield || "", fee: f.fee || ""
       });
     });
     return out;
@@ -247,12 +253,26 @@
   }
 
   /* ---------- card ---------- */
+  function feeShort(o) {
+    var f = String(o.fee || "").trim();
+    if (!f) return "";
+    if (f.indexOf("منحة") >= 0) return "منحة كاملة";
+    if (f.indexOf("شهادة") >= 0 && f.indexOf("مدفوع") >= 0) return "شهادة اختيارية";
+    if (f.indexOf("مجاني") >= 0) return "";
+    return "";
+  }
+  function feeTag(o) {
+    var s = feeShort(o);
+    return s ? '<span class="feetag">' + esc(s) + '</span>' : "";
+  }
+
   function card(o) {
     var u = due(daysLeft(o));
     return '<div class="cardwrap">' +
       '<a class="card" href="o/' + encodeURIComponent(o.code) + '.html">' +
       '<div class="card-top">' +
         '<span class="tag ' + tagCls(o.kind) + '">' + esc(o.kindLabel) + '</span>' +
+        feeTag(o) +
         '<span class="due due--' + u.cls + '"><i></i>' + u.text + '</span>' +
       '</div>' +
       '<h3>' + esc(o.title) + '</h3>' +
@@ -357,9 +377,11 @@
         '</button></div>' +
       sortRow() +
       '<div class="list" id="list">' + (list.length ? list.map(card).join("") : emptyBox()) + '</div>' +
+      '<section class="grpband"><p>الفرص الجديدة بتنزل في جروب الواتساب الأول، انضم ووصلتك أول بأول.</p>' +
+        '<a class="btn-primary" href="' + GROUP + '" target="_blank" rel="noopener noreferrer">انضم لجروب واتساب</a></section>' +
       '<div class="foot"><p>فرص · مشروع مجاني لطلاب مصر<br>آخر تحديث: ' + fmtDate(new Date().toISOString().slice(0, 10)) + '</p>' +
         '<span class="mini"><span class="mark">' + MARK + '</span>forsa-eg.github.io</span></div>' +
-      '<div class="footlinks"><a href="#/sections">كل الأقسام</a> · <a href="' + SUGGEST + '" target="_blank" rel="noopener noreferrer">ابعت اقتراح</a> · <a href="' + GROUP + '" target="_blank" rel="noopener noreferrer">جروب واتساب</a> · <a href="about.html">عن الموقع</a><br><span class="sadaqa">صدقة جارية</span></div>';
+      '<div class="footlinks"><a href="all.html">كل الفرص</a> · <a href="#/sections">كل الأقسام</a> · <a href="' + SUGGEST + '" target="_blank" rel="noopener noreferrer">ابعت اقتراح</a> · <a href="' + GROUP + '" target="_blank" rel="noopener noreferrer">انضم لجروب واتساب</a> · <a href="about.html">عن الموقع</a><br><span class="sadaqa">صدقة جارية</span></div>';
   }
 
   function screenSections() {
@@ -375,7 +397,7 @@
             '<span class="cnt">' + n + '</span>' + ic("fwd", 16) + '</a>';
         }).join("") +
       '</div>' +
-      '<div class="footlinks"><a href="' + SUGGEST + '" target="_blank" rel="noopener noreferrer">ابعت اقتراح</a> · <a href="about.html">عن الموقع</a></div>';
+      '<div class="footlinks"><a href="all.html">كل الفرص</a> · <a href="' + GROUP + '" target="_blank" rel="noopener noreferrer">جروب واتساب</a> · <a href="' + SUGGEST + '" target="_blank" rel="noopener noreferrer">ابعت اقتراح</a> · <a href="about.html">عن الموقع</a></div>';
   }
 
   function screenCat(key) {
@@ -426,6 +448,8 @@
         '<p class="fine">مفيش رسائل زيادة، وتقدر تلغي الاشتراك في أي وقت.</p>' +
         '<p class="submsg" id="subMsg" role="status" aria-live="polite" hidden></p>' +
       '</form>' +
+      '<section class="grpband grpband--sub"><p>مستعجل ومش عايز تستنى الإيميل؟ الفرص بتنزل في جروب الواتساب أول بأول.</p>' +
+        '<a class="btn-primary" href="' + GROUP + '" target="_blank" rel="noopener noreferrer">انضم لجروب واتساب</a></section>' +
       '<ul class="perks">' +
         '<li><span class="tick">' + ic("check", 12) + '</span>تنبيه قبل آخر ميعاد بيومين، عشان متفوّتش فرصة قربت تقفل.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>الفرص مفلترة على اهتمامك.</li>' +

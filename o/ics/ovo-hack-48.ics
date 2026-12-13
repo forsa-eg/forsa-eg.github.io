@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ovo-hack-48@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:آخر موعد: OVO Hack 48، هاكاثون 36 ساعة لبناء مساعد ذكاء اصطناعي لصناع المحتوى
+DESCRIPTION:OVO Hack 48، هاكاثون 36 ساعة لبناء مساعد ذكاء اصطناعي لصناع المحتوى\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://ovo-hack-48.devpost.com/\nhttps://forsa-eg.github.io/o/ovo-hack-48.html
+URL:https://forsa-eg.github.io/o/ovo-hack-48.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: OVO Hack 48، هاكاثون 36 ساعة لبناء مساعد ذكاء اصطناعي لصناع المحتوى
+END:VALARM
+END:VEVENT
+END:VCALENDAR

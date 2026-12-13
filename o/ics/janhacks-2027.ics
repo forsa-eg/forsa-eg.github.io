@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:janhacks-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:آخر موعد: JanHacks 2027، هاكاثون مفتوح شهرين لطلاب المدارس
+DESCRIPTION:JanHacks 2027، هاكاثون مفتوح شهرين لطلاب المدارس\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://janhacks-2027.devpost.com/\nhttps://forsa-eg.github.io/o/janhacks-2027.html
+URL:https://forsa-eg.github.io/o/janhacks-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: JanHacks 2027، هاكاثون مفتوح شهرين لطلاب المدارس
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:devfest-luxor-2026@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:آخر موعد: DevFest Luxor 2026، مؤتمر السحابة والذكاء الاصطناعي في الأقصر
+DESCRIPTION:DevFest Luxor 2026، مؤتمر السحابة والذكاء الاصطناعي في الأقصر\nالجهة: GDG Cloud Egypt (مجموعة مطوري جوجل كلاود مصر)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-luxor-cloud-tech-amp-ai-powered-by-gdg-cloud-egypt/\nhttps://forsa-eg.github.io/o/devfest-luxor-2026.html
+URL:https://forsa-eg.github.io/o/devfest-luxor-2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: DevFest Luxor 2026، مؤتمر السحابة والذكاء الاصطناعي في الأقصر
+END:VALARM
+END:VEVENT
+END:VCALENDAR

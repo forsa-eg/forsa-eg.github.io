@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wics-hackathon-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:آخر موعد: WiCS Hackathon 2027، هاكاثون أونلاين للطلاب من Women in Computing Sciences
+DESCRIPTION:WiCS Hackathon 2027، هاكاثون أونلاين للطلاب من Women in Computing Sciences\nالجهة: Women in Computing Sciences مع Major League Hacking\nالتقديم: https://wics-hackathon.devpost.com/\nhttps://forsa-eg.github.io/o/wics-hackathon-2027.html
+URL:https://forsa-eg.github.io/o/wics-hackathon-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: WiCS Hackathon 2027، هاكاثون أونلاين للطلاب من Women in Computing Sciences
+END:VALARM
+END:VEVENT
+END:VCALENDAR

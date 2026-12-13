@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:techfiesta-27@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:آخر موعد: TechFiesta'27، هاكاثون طلابي أونلاين لتحويل الأفكار لحلول واقعية
+DESCRIPTION:TechFiesta'27، هاكاثون طلابي أونلاين لتحويل الأفكار لحلول واقعية\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://techfiesta-27.devpost.com/\nhttps://forsa-eg.github.io/o/techfiesta-27.html
+URL:https://forsa-eg.github.io/o/techfiesta-27.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: TechFiesta'27، هاكاثون طلابي أونلاين لتحويل الأفكار لحلول واقعية
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:datatalks-de-zoomcamp-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:آخر موعد: Data Engineering Zoomcamp 2027، كورس هندسة بيانات مجاني 12 أسبوع
+DESCRIPTION:Data Engineering Zoomcamp 2027، كورس هندسة بيانات مجاني 12 أسبوع\nالجهة: DataTalks.Club\nالتقديم: https://courses.datatalks.club/register/de-zoomcamp/\nhttps://forsa-eg.github.io/o/datatalks-de-zoomcamp-2027.html
+URL:https://forsa-eg.github.io/o/datatalks-de-zoomcamp-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Data Engineering Zoomcamp 2027، كورس هندسة بيانات مجاني 12 أسبوع
+END:VALARM
+END:VEVENT
+END:VCALENDAR

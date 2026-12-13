@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:innovation-ai-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:آخر موعد: Innovation AI، هاكاثون أونلاين عالمي لبناء أدوات بالذكاء الاصطناعي
+DESCRIPTION:Innovation AI، هاكاثون أونلاين عالمي لبناء أدوات بالذكاء الاصطناعي\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://innovation-ai.devpost.com/\nhttps://forsa-eg.github.io/o/innovation-ai-2027.html
+URL:https://forsa-eg.github.io/o/innovation-ai-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Innovation AI، هاكاثون أونلاين عالمي لبناء أدوات بالذكاء الاصطناعي
+END:VALARM
+END:VEVENT
+END:VCALENDAR

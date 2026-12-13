@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:steel-city-healthcare-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:آخر موعد: Steel City Codes Healthcare Hackathon، هاكاثون رعاية صحية وإمكانية وصول
+DESCRIPTION:Steel City Codes Healthcare Hackathon، هاكاثون رعاية صحية وإمكانية وصول\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://scc-healthcare-hackathon.devpost.com/\nhttps://forsa-eg.github.io/o/steel-city-healthcare-2027.html
+URL:https://forsa-eg.github.io/o/steel-city-healthcare-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Steel City Codes Healthcare Hackathon، هاكاثون رعاية صحية وإمكانية وصول
+END:VALARM
+END:VEVENT
+END:VCALENDAR

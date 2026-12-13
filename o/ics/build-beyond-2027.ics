@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:build-beyond-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:آخر موعد: Build Beyond Hackathon، هاكاثون طلابي أونلاين بجوائز 5000 دولار
+DESCRIPTION:Build Beyond Hackathon، هاكاثون طلابي أونلاين بجوائز 5000 دولار\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://build-beyond.devpost.com/\nhttps://forsa-eg.github.io/o/build-beyond-2027.html
+URL:https://forsa-eg.github.io/o/build-beyond-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Build Beyond Hackathon، هاكاثون طلابي أونلاين بجوائز 5000 دولار
+END:VALARM
+END:VEVENT
+END:VCALENDAR

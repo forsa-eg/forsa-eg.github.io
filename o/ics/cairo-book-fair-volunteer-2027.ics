@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cairo-book-fair-volunteer-2027@forsa-eg.github.io
-DTSTAMP:20261212T231008Z
+DTSTAMP:20261213T101252Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:آخر موعد: التطوع في معرض القاهرة الدولي للكتاب 2027، برنامج «أنا متطوع» (الدورة 58)

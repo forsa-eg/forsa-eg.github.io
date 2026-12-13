@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:damietta-future-scientists-7@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:آخر موعد: المؤتمر العلمي السابع «علماء المستقبل 7»، جامعة دمياط
+DESCRIPTION:المؤتمر العلمي السابع «علماء المستقبل 7»، جامعة دمياط\nالجهة: جامعة دمياط، بمشاركة اتحاد طلاب كلية الزراعة جامعة عين شمس\nالتقديم: https://ipcs.asu.edu.eg/ar/news-details/1150/\nhttps://forsa-eg.github.io/o/damietta-future-scientists-7.html
+URL:https://forsa-eg.github.io/o/damietta-future-scientists-7.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: المؤتمر العلمي السابع «علماء المستقبل 7»، جامعة دمياط
+END:VALARM
+END:VEVENT
+END:VCALENDAR

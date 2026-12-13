@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:suez-science-research-conference-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:آخر موعد: المؤتمر السنوي العاشر للبحوث الطلابية، كلية العلوم جامعة قناة السويس 2027
+DESCRIPTION:المؤتمر السنوي العاشر للبحوث الطلابية، كلية العلوم جامعة قناة السويس 2027\nالجهة: كلية العلوم، جامعة قناة السويس\nالتقديم: https://docs.google.com/forms/d/e/1FAIpQLSfK7q6hCxXXIvnhOpPQx4lIvzGi6c3vT_eSxxY_si9VUJ0QzA/viewform\nhttps://forsa-eg.github.io/o/suez-science-research-conference-2027.html
+URL:https://forsa-eg.github.io/o/suez-science-research-conference-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: المؤتمر السنوي العاشر للبحوث الطلابية، كلية العلوم جامعة قناة السويس 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:checkpoint-1-games-for-good@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:آخر موعد: checkpoint 1 — games for good، هاكاثون ألعاب أونلاين 48 ساعة
+DESCRIPTION:checkpoint 1 — games for good، هاكاثون ألعاب أونلاين 48 ساعة\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://checkpoint-1.devpost.com/\nhttps://forsa-eg.github.io/o/checkpoint-1-games-for-good.html
+URL:https://forsa-eg.github.io/o/checkpoint-1-games-for-good.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: checkpoint 1 — games for good، هاكاثون ألعاب أونلاين 48 ساعة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

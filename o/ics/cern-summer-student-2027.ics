@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cern-summer-student-2027@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:آخر موعد: CERN Summer Student Programme 2027، تدريب صيفي مدفوع في سيرن
+DESCRIPTION:CERN Summer Student Programme 2027، تدريب صيفي مدفوع في سيرن\nالجهة: CERN (المنظمة الأوروبية للأبحاث النووية)\nالتقديم: https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/\nhttps://forsa-eg.github.io/o/cern-summer-student-2027.html
+URL:https://forsa-eg.github.io/o/cern-summer-student-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: CERN Summer Student Programme 2027، تدريب صيفي مدفوع في سيرن
+END:VALARM
+END:VEVENT
+END:VCALENDAR

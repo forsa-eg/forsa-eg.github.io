@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:syntax-hacks-2026@forsa-eg.github.io
+DTSTAMP:20261213T101252Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:آخر موعد: Syntax Hacks 2026، هاكاثون أونلاين مجاني للطلاب
+DESCRIPTION:Syntax Hacks 2026، هاكاثون أونلاين مجاني للطلاب\nالجهة: منظمون مستقلون على منصة Devpost\nالتقديم: https://syntax-hacks-2026.devpost.com/\nhttps://forsa-eg.github.io/o/syntax-hacks-2026.html
+URL:https://forsa-eg.github.io/o/syntax-hacks-2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Syntax Hacks 2026، هاكاثون أونلاين مجاني للطلاب
+END:VALARM
+END:VEVENT
+END:VCALENDAR
