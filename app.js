@@ -374,7 +374,8 @@
         '<li><span class="tick">' + ic("check", 12) + '</span>الفرص مفلترة على اهتمامك.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>كل الفرص مجانية، ومفيش أي رسوم أو وسطاء.</li>' +
       '</ul>' +
-      '<div class="subembed"><iframe src="' + FORM_VIEW + '?embedded=true" height="900" title="استمارة الاشتراك">جارٍ التحميل…</iframe></div>' +
+      '<div class="subembed"><iframe src="' + FORM_VIEW + '?embedded=true" height="1400" title="استمارة الاشتراك">جارٍ التحميل…</iframe></div>' +
+      '<p class="hint" style="margin:10px 16px 0;text-align:center">لو الاستمارة مش ظاهرة، <a href="' + FORM_VIEW + '" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:700">افتحها في تاب جديد</a>.</p>' +
       '</div>';
   }
 
