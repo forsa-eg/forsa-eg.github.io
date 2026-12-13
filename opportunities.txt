@@ -1506,3 +1506,118 @@
 ملاحظة: أكتر من 600 كورس مجاني في الذكاء الاصطناعي والبيانات والكلاود وإدارة المشاريع.
 ملاحظة بالإنجليزي: Over 600 free courses in AI, data, cloud and project management.
 الكود: simplilearn-skillup
+
+---
+العنوان: SAP Learning، كورسات مجانية في أنظمة الشركات وإدارة الأعمال
+العنوان بالإنجليزي: SAP Learning, free enterprise and business courses
+الجهة: SAP
+الجهة بالإنجليزي: SAP
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://learning.sap.com/
+الموقع الرسمي: https://www.sap.com/
+الشروط: مجاني بحساب SAP Learning مجاني، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Free with a free SAP Learning account; paid certifications are optional
+ملاحظة: مسارات مجانية في أساسيات SAP وتحليل الأعمال وإدارة سلسلة الإمداد، ومهارات مطلوبة في شركات كتير في مصر والخليج.
+ملاحظة بالإنجليزي: Free learning journeys in SAP basics, business analysis and supply chain, skills many employers in Egypt and the Gulf ask for.
+الكود: sap-learning
+---
+العنوان: Pega Academy، كورسات مجانية في أتمتة العمليات
+العنوان بالإنجليزي: Pega Academy, free process automation courses
+الجهة: Pega
+الجهة بالإنجليزي: Pega
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://academy.pega.com/
+الموقع الرسمي: https://www.pega.com/
+الشروط: مجاني بالكامل بحساب مجاني
+الشروط بالإنجليزي: Completely free with a free account
+ملاحظة: مسارات في أتمتة العمليات وإدارة البيانات وتجربة المستخدم، مع مشاريع تطبيقية على منصة Pega.
+ملاحظة بالإنجليزي: Missions in process automation, data management and UX, with hands-on work on the Pega platform.
+الكود: pega-academy
+---
+العنوان: UiPath Academy، كورسات مجانية في أتمتة العمليات بالروبوت (RPA)
+العنوان بالإنجليزي: UiPath Academy, free RPA courses
+الجهة: UiPath
+الجهة بالإنجليزي: UiPath
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://academy.uipath.com/
+الموقع الرسمي: https://www.uipath.com/
+الشروط: مجاني بالكامل، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Completely free; paid certifications are optional
+ملاحظة: كورسات من الصفر في RPA والذكاء الاصطناعي في الأتمتة، وبتخلص بمشروع عملي.
+ملاحظة بالإنجليزي: Courses from zero in RPA and AI in automation, ending with a hands-on project.
+الكود: uipath-academy
+---
+العنوان: MongoDB University، كورسات مجانية في قواعد البيانات
+العنوان بالإنجليزي: MongoDB University, free database courses
+الجهة: MongoDB
+الجهة بالإنجليزي: MongoDB
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://learn.mongodb.com/
+الموقع الرسمي: https://www.mongodb.com/
+الشروط: مجاني بحساب مجاني، والشهادة المدفوعة اختيارية
+الشروط بالإنجليزي: Free with a free account; the paid certificate is optional
+ملاحظة: مسارات في MongoDB وتصميم قواعد البيانات والتجميع والبحث، مناسبة لأي حد بيتعلم باك إند.
+ملاحظة بالإنجليزي: Paths in MongoDB, data modelling, aggregation and search. Good for anyone learning backend development.
+الكود: mongodb-university
+---
+العنوان: Neo4j GraphAcademy، كورسات مجانية في قواعد البيانات الرسومية
+العنوان بالإنجليزي: Neo4j GraphAcademy, free graph database courses
+الجهة: Neo4j
+الجهة بالإنجليزي: Neo4j
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://graphacademy.neo4j.com/
+الموقع الرسمي: https://neo4j.com/
+الشروط: مجاني بالكامل وبدون رسوم
+الشروط بالإنجليزي: Completely free, no fees
+ملاحظة: كورسات عملية في قواعد البيانات الرسومية وCypher وبناء تطبيقات ذكاء اصطناعي على الرسوم البيانية.
+ملاحظة بالإنجليزي: Hands-on courses in graph databases, Cypher, and building AI applications on graphs.
+الكود: neo4j-graphacademy
+---
+العنوان: Linux Foundation Training، كورسات مفتوحة المصدر مجانية
+العنوان بالإنجليزي: Linux Foundation Training, free open source courses
+الجهة: Linux Foundation
+الجهة بالإنجليزي: Linux Foundation
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://training.linuxfoundation.org/resources/free-courses/
+الموقع الرسمي: https://training.linuxfoundation.org/
+الشروط: فيه كورسات مجانية بالكامل، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Free courses are available; paid certifications are optional
+ملاحظة: كورسات مجانية في لينكس والكوبرنيتس والكلاود والأمن مفتوح المصدر، وهي أساس قوي لأي شغل DevOps.
+ملاحظة بالإنجليزي: Free courses in Linux, Kubernetes, cloud and open source security. A strong base for DevOps work.
+الكود: linux-foundation-free
