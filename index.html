@@ -241,6 +241,16 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
 @media(max-width:560px){#waBtn,#aboutLink{display:none!important}}
 /* الفلاتر بتفضل ملزوقة تحت الهيدر وانت بتنزل في القايمة */
 .filters{position:-webkit-sticky;position:sticky;top:60px;z-index:18}
+.botbar{display:none}
+@media(max-width:560px){
+ body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+ .botbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid #E2E8F0;
+  box-shadow:0 -6px 18px rgba(15,23,42,.07);padding:6px 6px calc(6px + env(safe-area-inset-bottom));gap:4px}
+ .botbar button{flex:1 1 0;font:inherit;font-size:12.5px;font-weight:700;color:#64748B;background:none;border:0;
+  border-radius:10px;padding:8px 2px;cursor:pointer;line-height:1.2}
+ .botbar button[aria-pressed="true"]{background:#1D4ED8;color:#fff}
+ .botbar button:active{transform:scale(.98)}
+}
 </style>
 <meta name="google-site-verification" content="Wby7Q7NJjOGw_y2Yhj7vHlfrr6BumBNfJ0sR8DrLwAY" />
 <script data-goatcounter="https://forsa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -327,6 +337,7 @@ article.is-closed .thumb img{filter:grayscale(1);opacity:.7}
     <p class="foot-tel"><span id="inqLbl"></span> <a href="tel:+201002483000" dir="ltr">0100 248 3000</a></p></footer>
   </div>
 </main>
+<nav class="botbar" id="botbar" aria-label="الأقسام"></nav>
 <script src="data.js"></script>
 <script>
 var DATA = (function(){
@@ -530,6 +541,17 @@ function render(){
  var qEl=document.getElementById('q');
  qEl.placeholder=t.searchPh;qEl.setAttribute('aria-label',t.searchPh);
  if(!qEl.dataset.w){qEl.dataset.w='1';qEl.addEventListener('input',function(){Q=qEl.value;render();});}
+ var bb=document.getElementById('botbar');
+ if(bb){
+  var botItems=[['all',t.all],['comp',t.types.comp],['course',t.types.course],['volunteer',t.types.volunteer],['event',t.types.event]];
+  bb.innerHTML='';
+  botItems.forEach(function(pair){
+   var b=document.createElement('button');b.type='button';b.textContent=pair[1];
+   b.setAttribute('aria-pressed',String(tf===pair[0]));
+   b.onclick=function(){tf=pair[0];render();};
+   bb.appendChild(b);
+  });
+ }
  document.getElementById('featL').textContent=t.featL;document.getElementById('featH').textContent=t.featH;document.getElementById('criteria').textContent=t.criteria;
  document.getElementById('typeL').textContent=t.typeL;document.getElementById('fieldL').textContent=t.fieldL;
  document.getElementById('img').src=IMG;document.getElementById('cap').textContent=t.cap;
