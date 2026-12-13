@@ -1966,3 +1966,63 @@
 ملاحظة: كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند.
 ملاحظة بالإنجليزي: A full course in SQL, database design and complex queries, a skill any data or backend role asks for.
 الكود: cs50-sql
+---
+العنوان: DevFest Luxor 2026، مؤتمر السحابة والذكاء الاصطناعي في الأقصر
+العنوان بالإنجليزي: DevFest Luxor: Cloud Tech & AI 2026
+الجهة: GDG Cloud Egypt (مجموعة مطوري جوجل كلاود مصر)
+الجهة بالإنجليزي: GDG Cloud Egypt
+النوع: مؤتمر
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: Egytrust Academy، 1 شارع صلاح الدين، الأقصر
+المكان بالإنجليزي: Egytrust Academy, 1 Salah El-Deen St, Luxor
+الموعد: 14 ديسمبر 2026، من 12 الضهر لـ6 مساءً
+الموعد بالإنجليزي: 14 December 2026, 12:00 PM to 6:00 PM
+آخر ميعاد: 2026-12-14
+لينك التقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-luxor-cloud-tech-amp-ai-powered-by-gdg-cloud-egypt/
+الموقع الرسمي: https://gdg.community.dev/gdg-cloud-egypt/
+الشروط: الحضور مجاني والتسجيل مفتوح للطلاب والمطورين وأي حد مهتم، والمقاعد بتتأكد بحجز RSVP.
+الشروط بالإنجليزي: Free attendance, open to students, developers and anyone interested; seats are confirmed by RSVP.
+ملاحظة: نص يوم محاضرات وورش عن السحابة والذكاء الاصطناعي، ومتكلمين منهم Fady Ibrahim (Google Developer Expert). التسجيل من زرار RSVP في صفحة الحدث.
+ملاحظة بالإنجليزي: Half a day of talks and workshops on cloud and AI, with speakers including Fady Ibrahim (Google Developer Expert). Register with the RSVP button on the event page.
+الكود: devfest-luxor-2026
+---
+العنوان: DevFest Qina 2026، انطلاق السحابة والذكاء الاصطناعي في قنا
+العنوان بالإنجليزي: DevFest Qina: Cloud Tech & AI Kickoff 2026
+الجهة: GDG Cloud Egypt (مجموعة مطوري جوجل كلاود مصر)
+الجهة بالإنجليزي: GDG Cloud Egypt
+النوع: مؤتمر
+المجال: ذكاء اصطناعي
+الشكل: أوفلاين
+المكان: قاعة لامور (L'amour)، شارع 1، قنا
+المكان بالإنجليزي: L'amour Hall, Street 1, Qena
+الموعد: 15 ديسمبر 2026، من 12 الضهر لـ6 مساءً
+الموعد بالإنجليزي: 15 December 2026, 12:00 PM to 6:00 PM
+آخر ميعاد: 2026-12-15
+لينك التقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-qina-cloud-tech-amp-ai-kickoff-gdg-cloud-egypt/
+الموقع الرسمي: https://gdg.community.dev/gdg-cloud-egypt/
+الشروط: الحضور مجاني والتسجيل مفتوح للطلاب وأي حد مهتم بالتكنولوجيا، والمقاعد بتتأكد بحجز RSVP.
+الشروط بالإنجليزي: Free attendance, open to students and anyone interested in tech; seats are confirmed by RSVP.
+ملاحظة: محاضرات وعروض عملية عن السحابة والذكاء الاصطناعي وتشبيك مع مجتمع المطورين. التسجيل من زرار RSVP في صفحة الحدث.
+ملاحظة بالإنجليزي: Talks and hands-on demos on cloud and AI plus networking with the developer community. Register with the RSVP button on the event page.
+الكود: devfest-qina-2026
+---
+العنوان: ورشة أونلاين: بناء محرك بحث ذكي بالمستندات باستخدام Gemini API
+العنوان بالإنجليزي: DevFest Online Evening: Multimodal RAG with Gemini API
+الجهة: GDG Cloud Egypt (مجموعة مطوري جوجل كلاود مصر)
+الجهة بالإنجليزي: GDG Cloud Egypt
+النوع: أونلاين
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين (Zoom/Meet حسب صفحة الحدث)
+المكان بالإنجليزي: Online
+الموعد: 25 ديسمبر 2026، من 4 لـ5 مساءً بتوقيت القاهرة
+الموعد بالإنجليزي: 25 December 2026, 4:00 PM to 5:00 PM Cairo time
+آخر ميعاد: 2026-12-25
+لينك التقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/
+الموقع الرسمي: https://gdg.community.dev/gdg-cloud-egypt/
+الشروط: الورشة مجانية ومفتوحة للطلاب والمطورين، ومحتاجة حجز RSVP مسبق.
+الشروط بالإنجليزي: Free and open to students and developers; RSVP required.
+ملاحظة: ورشة عملية بالعربي مع Amira Yassin عن بناء نظام RAG متعدد الوسائط: استخراج النص والصور من المستندات، وتحويلها لمتجهات، والبحث بالكلام والصور. مناسبة لأي حد عنده أساسيات بايثون.
+ملاحظة بالإنجليزي: A hands-on Arabic session with Amira Yassin on building a multimodal RAG system: extracting text and images from documents, embedding them, and searching with text and image queries. Good for anyone with Python basics.
+الكود: devfest-online-rag-2026
