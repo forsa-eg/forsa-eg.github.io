@@ -1621,3 +1621,80 @@
 ملاحظة: كورسات مجانية في لينكس والكوبرنيتس والكلاود والأمن مفتوح المصدر، وهي أساس قوي لأي شغل DevOps.
 ملاحظة بالإنجليزي: Free courses in Linux, Kubernetes, cloud and open source security. A strong base for DevOps work.
 الكود: linux-foundation-free
+
+---
+العنوان: GitHub Skills، كورسات مجانية في Git وGitHub
+العنوان بالإنجليزي: GitHub Skills, free Git and GitHub courses
+الجهة: GitHub
+الجهة بالإنجليزي: GitHub
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://learn.github.com/skills
+الموقع الرسمي: https://github.com/
+الشروط: مجاني بحساب GitHub مجاني
+الشروط بالإنجليزي: Free with a free GitHub account
+ملاحظة: كورسات تفاعلية بتتعلم فيها جوه GitHub نفسه، من أول Git لحد الأكشنز وأمن الكود، وكلها عملية.
+ملاحظة بالإنجليزي: Interactive courses you take inside GitHub itself, from Git basics to Actions and code security. All hands-on.
+الكود: github-skills
+---
+العنوان: Postman Academy، كورسات مجانية في واجهات البرمجة (APIs)
+العنوان بالإنجليزي: Postman Academy, free API courses
+الجهة: Postman
+الجهة بالإنجليزي: Postman
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://academy.postman.com/
+الموقع الرسمي: https://www.postman.com/
+الشروط: مجاني بحساب مجاني
+الشروط بالإنجليزي: Free with a free account
+ملاحظة: كورسات في أساسيات الـ API والاختبار والأتمتة، ومهارة مطلوبة في أي فريق باك إند.
+ملاحظة بالإنجليزي: Courses in API fundamentals, testing and automation, a skill every backend team needs.
+الكود: postman-academy
+---
+العنوان: KodeKloud، كورسات مجانية في DevOps والكلاود
+العنوان بالإنجليزي: KodeKloud free DevOps and cloud courses
+الجهة: KodeKloud
+الجهة بالإنجليزي: KodeKloud
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://kodekloud.com/free-courses/
+الموقع الرسمي: https://kodekloud.com/
+الشروط: الكورسات المجانية متاحة بحساب مجاني، والخطة المدفوعة اختيارية
+الشروط بالإنجليزي: Free courses are available with a free account; the paid plan is optional
+ملاحظة: كورسات في لينكس ودوكر وكوبرنيتس وTerraform بمعامل عملية، من أفضل اللي بيبدأ بيه في DevOps.
+ملاحظة بالإنجليزي: Linux, Docker, Kubernetes and Terraform courses with hands-on labs. One of the best DevOps starting points.
+الكود: kodekloud-free
+---
+العنوان: برامج إنجاز مصر لريادة الأعمال للطلاب
+العنوان بالإنجليزي: INJAZ Egypt entrepreneurship programmes for students
+الجهة: إنجاز مصر (INJAZ Egypt)
+الجهة بالإنجليزي: INJAZ Egypt
+النوع: فعالية
+المجال: ريادة أعمال
+الشكل: أوفلاين
+المكان: مدارس وجامعات في محافظات مصر
+المكان بالإنجليزي: Schools and universities across Egypt
+الموعد: بتتنفذ على مدار العام الدراسي، والتسجيل حسب البرنامج المتاح في جامعتك
+الموعد بالإنجليزي: Runs through the academic year; enrolment depends on the programme at your university
+لينك التقديم: https://injazegypt.org/programs/
+الموقع الرسمي: https://injazegypt.org/
+الشروط: لطلاب المدارس والجامعات، والتقديم من خلال إنجاز مصر
+الشروط بالإنجليزي: For school and university students; apply through INJAZ Egypt
+ملاحظة: برامج تدريبية مجانية في ريادة الأعمال والمهارات المالية والجاهزية للعمل، بمدربين متطوعين من شركات، وبتنتهي بمسابقات مشروعات.
+ملاحظة بالإنجليزي: Free training in entrepreneurship, financial literacy and work readiness, taught by corporate volunteers, ending in project competitions.
+الكود: injaz-egypt-programs
