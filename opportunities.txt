@@ -1430,3 +1430,99 @@
 ملاحظة: كورسات جامعية في البرمجة وقواعد البيانات والأمن والذكاء الاصطناعي، بالإنجليزي والألماني، من معهد ألماني معروف.
 ملاحظة بالإنجليزي: University-level courses in programming, databases, security and AI, in English and German, from a well-known German institute.
 الكود: openhpi
+
+---
+العنوان: HackerRank Skills Certification، شهادات مهارات مجانية
+العنوان بالإنجليزي: HackerRank Skills Certification, free skill certificates
+الجهة: HackerRank
+الجهة بالإنجليزي: HackerRank
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://www.hackerrank.com/skills-verification
+الموقع الرسمي: https://www.hackerrank.com/
+الشروط: مجاني بحساب مجاني، والاختبار أونلاين
+الشروط بالإنجليزي: Free with a free account; the test is online
+ملاحظة: اختبارات معيارية في بايثون وجافاسكريبت وSQL وغيرها، والشهادة بتتحط على لينكدإن وبتفرق في السي في.
+ملاحظة بالإنجليزي: Standardised tests in Python, JavaScript, SQL and more. The certificate goes on LinkedIn and stands out on a CV.
+الكود: hackerrank-certifications
+---
+العنوان: DeepLearning.AI Short Courses، كورسات ذكاء اصطناعي قصيرة مجانية
+العنوان بالإنجليزي: DeepLearning.AI Short Courses
+الجهة: DeepLearning.AI (أندرو إنج)
+الجهة بالإنجليزي: DeepLearning.AI
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، كل كورس من ساعة لساعتين
+الموعد بالإنجليزي: Open; each course runs one to two hours
+لينك التقديم: https://www.deeplearning.ai/short-courses/
+الموقع الرسمي: https://www.deeplearning.ai/
+الشروط: مجاني بالكامل بحساب مجاني
+الشروط بالإنجليزي: Completely free with a free account
+ملاحظة: كورسات قصيرة في الذكاء الاصطناعي التوليدي والوكلاء وRAG، بمحتوى من فرق جوجل وأوبن إيه آي وميتا.
+ملاحظة بالإنجليزي: Short courses on generative AI, agents and RAG, built with teams from Google, OpenAI and Meta.
+الكود: deeplearning-ai-short-courses
+---
+العنوان: Fortinet Free Cybersecurity Training، تدريب أمن سيبراني مجاني
+العنوان بالإنجليزي: Fortinet free cybersecurity training
+الجهة: Fortinet
+الجهة بالإنجليزي: Fortinet
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.fortinet.com/training/cybersecurity-professionals
+الموقع الرسمي: https://www.fortinet.com/training
+الشروط: مجاني بالكامل بدون رسوم
+الشروط بالإنجليزي: Completely free, no fees
+ملاحظة: مسار أساسيات الأمن السيبراني (FCF) وشهادات مجانية، مناسب كأول خطوة في مجال الأمن.
+ملاحظة بالإنجليزي: The Fundamentals of Cybersecurity path with free certifications. A good first step into security.
+الكود: fortinet-free-training
+---
+العنوان: Great Learning Academy، كورسات مجانية بشهادات
+العنوان بالإنجليزي: Great Learning Academy, free courses with certificates
+الجهة: Great Learning
+الجهة بالإنجليزي: Great Learning
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.mygreatlearning.com/academy
+الموقع الرسمي: https://www.mygreatlearning.com/
+الشروط: مجاني بالكامل وشهادة إتمام مجانية
+الشروط بالإنجليزي: Completely free with a free completion certificate
+ملاحظة: مئات الكورسات القصيرة في البيانات والذكاء الاصطناعي والتسويق والإدارة والبرمجة.
+ملاحظة بالإنجليزي: Hundreds of short courses in data, AI, marketing, management and programming.
+الكود: great-learning-academy
+---
+العنوان: Simplilearn SkillUp، كورسات مجانية بشهادات
+العنوان بالإنجليزي: Simplilearn SkillUp, free courses with certificates
+الجهة: Simplilearn
+الجهة بالإنجليزي: Simplilearn
+النوع: كورس
+المجال: أخرى
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.simplilearn.com/skillup-free-online-courses
+الموقع الرسمي: https://www.simplilearn.com/
+الشروط: مجاني بالكامل، والشهادات المدفوعة اختيارية
+الشروط بالإنجليزي: Completely free; paid certificates are optional
+ملاحظة: أكتر من 600 كورس مجاني في الذكاء الاصطناعي والبيانات والكلاود وإدارة المشاريع.
+ملاحظة بالإنجليزي: Over 600 free courses in AI, data, cloud and project management.
+الكود: simplilearn-skillup
