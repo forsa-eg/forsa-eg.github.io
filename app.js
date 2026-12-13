@@ -642,9 +642,9 @@
     sheet.innerHTML = '<div class="grab"></div><h2>شير الفرصة</h2>' +
       (o.title ? '<p class="hint" style="margin:-4px 0 14px">' + esc(o.title) + '</p>' : '') +
       '<div class="stackbtns">' +
-        (canNative ? '<button class="btn-primary" type="button" data-nshare>شير…</button>' : '') +
-        '<a class="' + (canNative ? 'btn-ghost' : 'btn-primary') + '" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener noreferrer">شير على واتساب</a>' +
+        '<a class="btn-primary" href="https://wa.me/?text=' + encodeURIComponent(txt) + '" target="_blank" rel="noopener noreferrer">شير على واتساب</a>' +
         '<button class="btn-ghost" type="button" data-copy="' + esc(url) + '">انسخ اللينك</button>' +
+        (canNative ? '<button class="btn-ghost" type="button" data-nshare>المزيد</button>' : '') +
       '</div>';
     sheet.hidden = false; scrim.hidden = false;
     requestAnimationFrame(function () { sheet.classList.add("open"); scrim.classList.add("open"); });
