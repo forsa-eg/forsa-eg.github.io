@@ -1334,3 +1334,99 @@
 ملاحظة: برنامج احتضان مسبق مجاني بيساعدك تحوّل الفكرة لمشروع جاهز للسوق وللاستثمار، والصفحة الرسمية على بوابة إيجيبت إينوفيت بتاعة TIEC.
 ملاحظة بالإنجليزي: A free pre-incubation programme that takes an idea to a market-ready, investment-ready venture. Official page on EgyptInnovate, TIEC's portal.
 الكود: creativa-benisuef-tech-launch-pad-2026
+
+---
+العنوان: Salesforce Trailhead، تدريب مجاني على Salesforce والذكاء الاصطناعي
+العنوان بالإنجليزي: Salesforce Trailhead, free Salesforce and AI training
+الجهة: Salesforce
+الجهة بالإنجليزي: Salesforce
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://trailhead.salesforce.com/
+الموقع الرسمي: https://www.salesforce.com/
+الشروط: مجاني بالكامل بحساب Trailhead مجاني
+الشروط بالإنجليزي: Completely free with a free Trailhead account
+ملاحظة: مسارات عملية على منصة Salesforce نفسها، وبتحصل على شارات (badges) وبتتعلم مهارات مطلوبة في سوق العمل عن بُعد.
+ملاحظة بالإنجليزي: Hands-on trails on the Salesforce platform itself, earning badges and learning skills the remote job market asks for.
+الكود: salesforce-trailhead
+---
+العنوان: Google Analytics Academy، كورسات تحليل البيانات مجانًا
+العنوان بالإنجليزي: Google Analytics Academy, free analytics courses
+الجهة: جوجل (Google Skillshop)
+الجهة بالإنجليزي: Google Skillshop
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://skillshop.withgoogle.com/
+الموقع الرسمي: https://analytics.google.com/analytics/academy/
+الشروط: مجاني بالكامل، والشهادات اختيارية
+الشروط بالإنجليزي: Completely free; certificates are optional
+ملاحظة: كورسات جوجل الرسمية في Google Analytics 4 وقياس الأداء، باختبارات في آخر كل كورس.
+ملاحظة بالإنجليزي: Google's official courses on Analytics 4 and performance measurement, with assessments at the end of each course.
+الكود: google-analytics-academy
+---
+العنوان: Semrush Academy، كورسات تسويق رقمي مجانية بشهادات
+العنوان بالإنجليزي: Semrush Academy, free digital marketing courses with certificates
+الجهة: Semrush
+الجهة بالإنجليزي: Semrush
+النوع: كورس
+المجال: ريادة أعمال
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.semrush.com/academy/
+الموقع الرسمي: https://www.semrush.com/
+الشروط: مجاني بالكامل وشهادات إتمام مجانية
+الشروط بالإنجليزي: Completely free with free completion certificates
+ملاحظة: كورسات في السيو والتسويق بالمحتوى والإعلانات والسوشيال ميديا، بيدرّسها متخصصين من شركات معروفة.
+ملاحظة بالإنجليزي: Courses on SEO, content marketing, ads and social media, taught by specialists from well-known companies.
+الكود: semrush-academy
+---
+العنوان: Cognitive Class من IBM، كورسات مجانية في البيانات والذكاء الاصطناعي
+العنوان بالإنجليزي: IBM Cognitive Class, free data and AI courses
+الجهة: IBM
+الجهة بالإنجليزي: IBM
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://cognitiveclass.ai/courses
+الموقع الرسمي: https://cognitiveclass.ai/
+الشروط: مجاني بحساب مجاني، والشارات الرقمية متاحة
+الشروط بالإنجليزي: Free with a free account; digital badges available
+ملاحظة: أكتر من 100 كورس في البيانات والذكاء الاصطناعي والكلاود، مع مشاريع عملية ومسارات كاملة.
+ملاحظة بالإنجليزي: Over 100 courses in data, AI and cloud, with hands-on projects and full learning paths.
+الكود: cognitive-class-ibm
+---
+العنوان: openHPI، كورسات علوم الحاسب والذكاء الاصطناعي مجانًا
+العنوان بالإنجليزي: openHPI, free computer science and AI courses
+الجهة: معهد هاسو بلاتنر (Hasso Plattner Institute)
+الجهة بالإنجليزي: Hasso Plattner Institute
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، وكورسات جديدة بتفتح على مدار السنة
+الموعد بالإنجليزي: Open, with new courses through the year
+لينك التقديم: https://open.hpi.de/courses
+الموقع الرسمي: https://open.hpi.de/
+الشروط: مجاني بالكامل، والشهادات اختيارية
+الشروط بالإنجليزي: Completely free; certificates are optional
+ملاحظة: كورسات جامعية في البرمجة وقواعد البيانات والأمن والذكاء الاصطناعي، بالإنجليزي والألماني، من معهد ألماني معروف.
+ملاحظة بالإنجليزي: University-level courses in programming, databases, security and AI, in English and German, from a well-known German institute.
+الكود: openhpi
