@@ -1698,3 +1698,137 @@
 ملاحظة: برامج تدريبية مجانية في ريادة الأعمال والمهارات المالية والجاهزية للعمل، بمدربين متطوعين من شركات، وبتنتهي بمسابقات مشروعات.
 ملاحظة بالإنجليزي: Free training in entrepreneurship, financial literacy and work readiness, taught by corporate volunteers, ending in project competitions.
 الكود: injaz-egypt-programs
+
+---
+العنوان: OpenAI Academy، تعلّم استخدام الذكاء الاصطناعي مجانًا
+العنوان بالإنجليزي: OpenAI Academy, free AI learning
+الجهة: OpenAI
+الجهة بالإنجليزي: OpenAI
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://academy.openai.com/
+الموقع الرسمي: https://openai.com/
+الشروط: مجاني بالكامل
+الشروط بالإنجليزي: Completely free
+ملاحظة: محتوى تعليمي من OpenAI نفسه في استخدام الذكاء الاصطناعي في الدراسة والشغل، بفيديوهات وأمثلة عملية.
+ملاحظة بالإنجليزي: Learning material from OpenAI on using AI for study and work, with videos and practical examples.
+الكود: openai-academy
+---
+العنوان: Elastic Free Training، كورسات مجانية في البحث وتحليل البيانات
+العنوان بالإنجليزي: Elastic free training
+الجهة: Elastic
+الجهة بالإنجليزي: Elastic
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://www.elastic.co/training/free
+الموقع الرسمي: https://www.elastic.co/
+الشروط: الكورسات المجانية متاحة بحساب مجاني
+الشروط بالإنجليزي: Free courses available with a free account
+ملاحظة: كورسات في Elasticsearch وKibana والمراقبة، مفيدة لأي حد داخل في تحليل البيانات أو الـ Observability.
+ملاحظة بالإنجليزي: Courses in Elasticsearch, Kibana and observability. Useful for anyone moving into data analysis or monitoring.
+الكود: elastic-free-training
+---
+العنوان: Full Stack Open، كورس مجاني كامل لتطوير الويب
+العنوان بالإنجليزي: Full Stack Open, a free full web development course
+الجهة: جامعة هلسنكي (University of Helsinki)
+الجهة بالإنجليزي: University of Helsinki
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://fullstackopen.com/en/
+الموقع الرسمي: https://www.helsinki.fi/en
+الشروط: مجاني بالكامل، وفيه شهادة مجانية بعد إتمام التمارين
+الشروط بالإنجليزي: Completely free, with a free certificate after the exercises
+ملاحظة: كورس جامعي كامل في React وNode وقواعد البيانات وGraphQL، بتمارين إجبارية بتتصحح، وده اللي بيخليه قوي في السي في.
+ملاحظة بالإنجليزي: A full university course in React, Node, databases and GraphQL with graded exercises, which is what makes it strong on a CV.
+الكود: fullstackopen
+---
+العنوان: The Missing Semester، مهارات الحاسب اللي محدش بيعلّمها في الكلية
+العنوان بالإنجليزي: The Missing Semester of Your CS Education
+الجهة: معهد ماساتشوستس للتكنولوجيا (MIT)
+الجهة بالإنجليزي: MIT
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح طول السنة
+الموعد بالإنجليزي: Open all year
+لينك التقديم: https://missing.csail.mit.edu/
+الموقع الرسمي: https://www.mit.edu/
+الشروط: مجاني بالكامل وبدون تسجيل
+الشروط بالإنجليزي: Completely free, no registration
+ملاحظة: محاضرات عن سطر الأوامر وGit وتصحيح الأخطاء والأدوات اللي بتفرق فعليًا في الشغل، ومش موجودة في المناهج.
+ملاحظة بالإنجليزي: Lectures on the shell, Git, debugging and the tools that actually matter at work but are missing from most curricula.
+الكود: missing-semester-mit
+---
+العنوان: CS50 AI، مقدمة الذكاء الاصطناعي ببايثون من هارفارد
+العنوان بالإنجليزي: CS50's Introduction to Artificial Intelligence with Python
+الجهة: جامعة هارفارد (Harvard University)
+الجهة بالإنجليزي: Harvard University
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://cs50.harvard.edu/ai/
+الموقع الرسمي: https://cs50.harvard.edu/
+الشروط: مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة
+الشروط بالإنجليزي: Completely free; the edX certificate is optional and paid
+ملاحظة: كورس متقدم في خوارزميات البحث والتعلّم الآلي والشبكات العصبية ومعالجة اللغة، بمشاريع برمجية في كل وحدة.
+ملاحظة بالإنجليزي: An advanced course in search, machine learning, neural networks and language, with a programming project in every unit.
+الكود: cs50-ai
+---
+العنوان: CS50 Python، مقدمة البرمجة ببايثون من هارفارد
+العنوان بالإنجليزي: CS50's Introduction to Programming with Python
+الجهة: جامعة هارفارد (Harvard University)
+الجهة بالإنجليزي: Harvard University
+النوع: كورس
+المجال: هندسي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، بتتعلم بالسرعة اللي تناسبك
+الموعد بالإنجليزي: Open, self-paced
+لينك التقديم: https://cs50.harvard.edu/python/
+الموقع الرسمي: https://cs50.harvard.edu/
+الشروط: مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة
+الشروط بالإنجليزي: Completely free; the edX certificate is optional and paid
+ملاحظة: أفضل نقطة بداية لبايثون لو مبتدئ تمامًا: محاضرات قصيرة وتمارين بتتصحح تلقائيًا.
+ملاحظة بالإنجليزي: The best Python starting point for a complete beginner: short lectures with automatically checked exercises.
+الكود: cs50-python
+---
+العنوان: MIT 6.S191، مقدمة التعلّم العميق من MIT
+العنوان بالإنجليزي: MIT 6.S191 Introduction to Deep Learning
+الجهة: معهد ماساتشوستس للتكنولوجيا (MIT)
+الجهة بالإنجليزي: MIT
+النوع: كورس
+المجال: ذكاء اصطناعي
+الشكل: أونلاين
+المكان: أونلاين من أي مكان
+المكان بالإنجليزي: Online from anywhere
+الموعد: مفتوح، محاضرات مسجلة وشرائح
+الموعد بالإنجليزي: Open; recorded lectures and slides
+لينك التقديم: https://introtodeeplearning.com/
+الموقع الرسمي: https://www.mit.edu/
+الشروط: مجاني بالكامل وبدون تسجيل
+الشروط بالإنجليزي: Completely free, no registration
+ملاحظة: كورس MIT الرسمي في التعلّم العميق، بمحاضرات عن الشبكات العصبية والرؤية والروبوتات والتطبيقات الطبية، وكله متاح أونلاين.
+ملاحظة بالإنجليزي: MIT's own deep learning course, with lectures on neural networks, vision, robotics and medical applications, all online.
+الكود: mit-6s191
