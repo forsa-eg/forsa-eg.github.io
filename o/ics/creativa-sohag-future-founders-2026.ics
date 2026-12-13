@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:creativa-sohag-future-founders-2026@forsa-eg.github.io
+DTSTAMP:20261213T031134Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:آخر موعد: Future Founders BootCamp من كريتيفا سوهاج
+DESCRIPTION:Future Founders BootCamp من كريتيفا سوهاج\nالجهة: كريتيفا سوهاج (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)\nالتقديم: https://egyptinnovate.com/en/events/future-founders-bootcamp-to-help-aspiring-entrepreneurs-build-startups\nhttps://forsa-eg.github.io/o/creativa-sohag-future-founders-2026.html
+URL:https://forsa-eg.github.io/o/creativa-sohag-future-founders-2026.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Future Founders BootCamp من كريتيفا سوهاج
+END:VALARM
+END:VEVENT
+END:VCALENDAR
