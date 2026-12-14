@@ -8,13 +8,8 @@ UID:creativa-benisuef-tech-launch-pad-2026@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:آخر موعد: Tech Launch Pad، برنامج احتضان مسبق من كريتيفا بني سويف
+SUMMARY:موعد الفعالية
 DESCRIPTION:Tech Launch Pad، برنامج احتضان مسبق من كريتيفا بني سويف\nالجهة: كريتيفا بني سويف (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)\nالتقديم: https://egyptinnovate.com/en/events/tech-launch-pad-pre-incubation-program-to-support-startups-and-entrepreneurs\nhttps://forsa-eg.github.io/o/creativa-benisuef-tech-launch-pad-2026.html
 URL:https://forsa-eg.github.io/o/creativa-benisuef-tech-launch-pad-2026.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: Tech Launch Pad، برنامج احتضان مسبق من كريتيفا بني سويف
-END:VALARM
 END:VEVENT
 END:VCALENDAR

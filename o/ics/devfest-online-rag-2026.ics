@@ -8,13 +8,8 @@ UID:devfest-online-rag-2026@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-SUMMARY:آخر موعد: ورشة أونلاين: بناء محرك بحث ذكي بالمستندات باستخدام Gemini API
+SUMMARY:موعد الفعالية
 DESCRIPTION:ورشة أونلاين: بناء محرك بحث ذكي بالمستندات باستخدام Gemini API\nالجهة: GDG Cloud Egypt (مجموعة مطوري جوجل كلاود مصر)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/\nhttps://forsa-eg.github.io/o/devfest-online-rag-2026.html
 URL:https://forsa-eg.github.io/o/devfest-online-rag-2026.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: ورشة أونلاين: بناء محرك بحث ذكي بالمستندات باستخدام Gemini API
-END:VALARM
 END:VEVENT
 END:VCALENDAR

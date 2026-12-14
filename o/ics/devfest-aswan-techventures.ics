@@ -8,13 +8,8 @@ UID:devfest-aswan-techventures@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:آخر موعد: TechVentures 2026 في أسوان، يوم عن التكنولوجيا وريادة الأعمال
+SUMMARY:موعد الفعالية
 DESCRIPTION:TechVentures 2026 في أسوان، يوم عن التكنولوجيا وريادة الأعمال\nالجهة: GDG Aswan (مجموعة مطوري جوجل أسوان)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-aswan-presents-techventures/\nhttps://forsa-eg.github.io/o/devfest-aswan-techventures.html
 URL:https://forsa-eg.github.io/o/devfest-aswan-techventures.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: TechVentures 2026 في أسوان، يوم عن التكنولوجيا وريادة الأعمال
-END:VALARM
 END:VEVENT
 END:VCALENDAR

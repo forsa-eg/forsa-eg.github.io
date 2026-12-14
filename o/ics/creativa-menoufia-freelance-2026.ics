@@ -8,13 +8,8 @@ UID:creativa-menoufia-freelance-2026@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:آخر موعد: «من المهارة للشغل»، تدريب مجاني للمستقلين من كريتيفا المنوفية
+SUMMARY:موعد الفعالية
 DESCRIPTION:«من المهارة للشغل»، تدريب مجاني للمستقلين من كريتيفا المنوفية\nالجهة: كريتيفا المنوفية (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)\nالتقديم: https://egyptinnovate.com/en/events/training-program-to-help-freelancers-secure-paid-projects\nhttps://forsa-eg.github.io/o/creativa-menoufia-freelance-2026.html
 URL:https://forsa-eg.github.io/o/creativa-menoufia-freelance-2026.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: «من المهارة للشغل»، تدريب مجاني للمستقلين من كريتيفا المنوفية
-END:VALARM
 END:VEVENT
 END:VCALENDAR

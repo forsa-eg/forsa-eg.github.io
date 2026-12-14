@@ -8,13 +8,8 @@ UID:creativa-qena-innovation-lab-2026@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:آخر موعد: Innovation Lab Bootcamp من كريتيفا قنا، معسكر تأسيس الشركات الناشئة
+SUMMARY:موعد الفعالية
 DESCRIPTION:Innovation Lab Bootcamp من كريتيفا قنا، معسكر تأسيس الشركات الناشئة\nالجهة: كريتيفا قنا (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)\nالتقديم: https://egyptinnovate.com/en/events/innovation-lab-bootcamp-to-help-aspiring-entrepreneurs-develop-startup-ideas\nhttps://forsa-eg.github.io/o/creativa-qena-innovation-lab-2026.html
 URL:https://forsa-eg.github.io/o/creativa-qena-innovation-lab-2026.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: Innovation Lab Bootcamp من كريتيفا قنا، معسكر تأسيس الشركات الناشئة
-END:VALARM
 END:VEVENT
 END:VCALENDAR

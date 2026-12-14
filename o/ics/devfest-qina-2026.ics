@@ -8,13 +8,8 @@ UID:devfest-qina-2026@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:آخر موعد: DevFest Qina 2026، انطلاق السحابة والذكاء الاصطناعي في قنا
+SUMMARY:موعد الفعالية
 DESCRIPTION:DevFest Qina 2026، انطلاق السحابة والذكاء الاصطناعي في قنا\nالجهة: GDG Cloud Egypt (مجموعة مطوري جوجل كلاود مصر)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-qina-cloud-tech-amp-ai-kickoff-gdg-cloud-egypt/\nhttps://forsa-eg.github.io/o/devfest-qina-2026.html
 URL:https://forsa-eg.github.io/o/devfest-qina-2026.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: DevFest Qina 2026، انطلاق السحابة والذكاء الاصطناعي في قنا
-END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -8,13 +8,8 @@ UID:alexandria-devfest-2026@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:آخر موعد: Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية
+SUMMARY:موعد الفعالية
 DESCRIPTION:Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية\nالجهة: GDG Alexandria (مجموعة مطوري جوجل بالإسكندرية)\nالتقديم: https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/\nhttps://forsa-eg.github.io/o/alexandria-devfest-2026.html
 URL:https://forsa-eg.github.io/o/alexandria-devfest-2026.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: Alexandria DevFest 2026، مؤتمر المطورين في الإسكندرية
-END:VALARM
 END:VEVENT
 END:VCALENDAR

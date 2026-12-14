@@ -8,13 +8,8 @@ UID:conf42-db-devops-2027@forsa-eg.github.io
 DTSTAMP:20261213T145556Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
-SUMMARY:آخر موعد: Conf42 Database DevOps 2027، مؤتمر أونلاين مجاني
+SUMMARY:موعد الفعالية
 DESCRIPTION:Conf42 Database DevOps 2027، مؤتمر أونلاين مجاني\nالجهة: Conf42\nالتقديم: https://www.conf42.com/dbd2027\nhttps://forsa-eg.github.io/o/conf42-db-devops-2027.html
 URL:https://forsa-eg.github.io/o/conf42-db-devops-2027.html
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:آخر موعد بكرة: Conf42 Database DevOps 2027، مؤتمر أونلاين مجاني
-END:VALARM
 END:VEVENT
 END:VCALENDAR
