@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:gogec-global-open-genetic-engineering-competition-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:آخر موعد: GOGEC 2027، مسابقة ومؤتمر عالمي مجاني أونلاين في البيولوجيا التركيبية
+DESCRIPTION:GOGEC 2027، مسابقة ومؤتمر عالمي مجاني أونلاين في البيولوجيا التركيبية\nالجهة: Gogec Inc.\nالتقديم: https://tally.so/r/812AZ5\nhttps://forsa-eg.github.io/o/gogec-global-open-genetic-engineering-competition-2027.html
+URL:https://forsa-eg.github.io/o/gogec-global-open-genetic-engineering-competition-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: GOGEC 2027، مسابقة ومؤتمر عالمي مجاني أونلاين في البيولوجيا التركيبية
+END:VALARM
+END:VEVENT
+END:VCALENDAR
