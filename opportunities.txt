@@ -1195,28 +1195,6 @@
 
 
 ---
-العنوان: مبادرة Code Camp، معسكر برمجة مجاني من وزارة الشباب والرياضة
-العنوان بالإنجليزي: Code Camp, a free programming camp by the Ministry of Youth and Sports
-الجهة: وزارة الشباب والرياضة مع مؤسسة مصر الخير ومؤسسة مواهب
-الجهة بالإنجليزي: Ministry of Youth and Sports with Misr El Kheir and Mawaheb foundations
-النوع: فعالية
-المجال: هندسي
-الشكل: أوفلاين
-المكان: المدينة الشبابية بأبوقير، الإسكندرية
-المكان بالإنجليزي: Abu Qir Youth City, Alexandria
-الموعد: خمسة أيام تدريب مكثف، والتقديم مفتوح دلوقتي
-الموعد بالإنجليزي: Five days of intensive training; applications open now
-لينك التقديم: https://apps.emys.gov.eg/sport/forms_sys/public/emys_form/66
-الموقع الرسمي: https://www.emys.gov.eg/
-الشروط: السن من 18 لـ25 سنة، واجتياز مقابلة أو اختبار تقييم مهاري في البرمجة أو الروبوتات، والالتزام بحضور الورش
-الشروط بالإنجليزي: Ages 18 to 25, pass an interview or skills assessment in programming or robotics, and commit to the workshops
-ملاحظة: الإقامة والإعاشة والأدوات التدريبية كلها متوفرة مجانًا من الوزارة ومؤسسة مصر الخير، وفي الآخر شهادة مشاركة وفكرة مشروع. البرنامج في البرمجة وعلوم الحاسب وتطوير البرمجيات بجافا وبايثون.
-ملاحظة بالإنجليزي: Accommodation, meals and training materials are provided free by the ministry and Misr El Kheir, with a participation certificate and a project idea at the end. The programme covers programming, computer science and software development in Java and Python.
-الرسوم: مجاني بالكامل
-الكود: code-camp-emys
-
-
----
 العنوان: مبادرة المبدع الرقمي «جيل يحكي» من وزارة الشباب والرياضة
 العنوان بالإنجليزي: The Digital Creator programme "A Generation That Tells" by the Ministry of Youth and Sports
 الجهة: وزارة الشباب والرياضة مع مجموعة بيت الحكمة للثقافة
