@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:expedite-2027-skills-track@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:آخر موعد: Skills Track من تحدي Siemens Expedite 2027، تدريب فردي مجاني للطلاب
+DESCRIPTION:Skills Track من تحدي Siemens Expedite 2027، تدريب فردي مجاني للطلاب\nالجهة: Siemens Expedite Design Challenge\nالتقديم: https://register.expedite-design-challenge.com/\nhttps://forsa-eg.github.io/o/expedite-2027-skills-track.html
+URL:https://forsa-eg.github.io/o/expedite-2027-skills-track.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Skills Track من تحدي Siemens Expedite 2027، تدريب فردي مجاني للطلاب
+END:VALARM
+END:VEVENT
+END:VCALENDAR

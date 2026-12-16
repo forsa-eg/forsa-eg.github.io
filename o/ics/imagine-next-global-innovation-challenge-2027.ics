@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:imagine-next-global-innovation-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:آخر موعد: تحدي Imagine Next للابتكار العالمي 2027، اختراعات قابلة للتطبيق
+DESCRIPTION:تحدي Imagine Next للابتكار العالمي 2027، اختراعات قابلة للتطبيق\nالجهة: Imagine Next\nالتقديم: https://www.imaginenext.co/apply\nhttps://forsa-eg.github.io/o/imagine-next-global-innovation-challenge-2027.html
+URL:https://forsa-eg.github.io/o/imagine-next-global-innovation-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: تحدي Imagine Next للابتكار العالمي 2027، اختراعات قابلة للتطبيق
+END:VALARM
+END:VEVENT
+END:VCALENDAR

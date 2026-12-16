@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qs-impact-skills-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:آخر موعد: تحدي QS ImpACT للألعاب الرقمية من أجل الخير 2027
+DESCRIPTION:تحدي QS ImpACT للألعاب الرقمية من أجل الخير 2027\nالجهة: QS ImpACT\nالتقديم: https://qsimpact.org/auth?mode=login&redirect=%2Fskillschallenge%2Fregister\nhttps://forsa-eg.github.io/o/qs-impact-skills-challenge-2027.html
+URL:https://forsa-eg.github.io/o/qs-impact-skills-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: تحدي QS ImpACT للألعاب الرقمية من أجل الخير 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
