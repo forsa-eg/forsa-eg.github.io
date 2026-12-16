@@ -1,6 +1,6 @@
 /* فرص service worker: keeps the app shell and visited pages so the site opens
    with no connection. Bump CACHE when the shell changes. */
-var CACHE = 'forsa-v2026-12-13b';
+var CACHE = 'forsa-v2026-12-16b';
 var SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/data.js',
              '/all.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 
