@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oulu-european-health-data-space-mooc-2026-27@forsa-eg.github.io
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:آخر موعد: مقدمة إلى فضاء البيانات الصحية الأوروبي، دورة مجانية من جامعة أولو
+DESCRIPTION:مقدمة إلى فضاء البيانات الصحية الأوروبي، دورة مجانية من جامعة أولو\nالجهة: جامعة أولو (University of Oulu)، فنلندا\nالتقديم: https://digicampus.fi/enrol/index.php?id=7483\nhttps://forsa-eg.github.io/o/oulu-european-health-data-space-mooc-2026-27.html
+URL:https://forsa-eg.github.io/o/oulu-european-health-data-space-mooc-2026-27.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: مقدمة إلى فضاء البيانات الصحية الأوروبي، دورة مجانية من جامعة أولو
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oulu-unsung-climate-hero-mooc-2026-27@forsa-eg.github.io
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:آخر موعد: بطل المناخ المجهول، دورة أونلاين مجانية من جامعة أولو
+DESCRIPTION:بطل المناخ المجهول، دورة أونلاين مجانية من جامعة أولو\nالجهة: جامعة أولو (University of Oulu)، فنلندا\nالتقديم: https://digicampus.fi/course/view.php?id=7603\nhttps://forsa-eg.github.io/o/oulu-unsung-climate-hero-mooc-2026-27.html
+URL:https://forsa-eg.github.io/o/oulu-unsung-climate-hero-mooc-2026-27.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: بطل المناخ المجهول، دورة أونلاين مجانية من جامعة أولو
+END:VALARM
+END:VEVENT
+END:VCALENDAR
