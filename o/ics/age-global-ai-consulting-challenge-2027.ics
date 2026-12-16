@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:age-global-ai-consulting-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261216T150000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:آخر موعد: تحدي AGE العالمي للاستشارات بالذكاء الاصطناعي 2027
+DESCRIPTION:تحدي AGE العالمي للاستشارات بالذكاء الاصطناعي 2027\nالجهة: Association of Global Educators (AGE)\nالتقديم: https://submit.globaleducators.net/age/challenge/team\nhttps://forsa-eg.github.io/o/age-global-ai-consulting-challenge-2027.html
+URL:https://forsa-eg.github.io/o/age-global-ai-consulting-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: تحدي AGE العالمي للاستشارات بالذكاء الاصطناعي 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR

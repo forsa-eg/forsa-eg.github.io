@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:youthx-global-campus-innovation-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261216T150000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:آخر موعد: تحدي YouthX العالمي لابتكار الحرم الجامعي 2027
+DESCRIPTION:تحدي YouthX العالمي لابتكار الحرم الجامعي 2027\nالجهة: Unicorn Next Advisory\nالتقديم: https://unicornnext.com/youthx/#youthx-apply\nhttps://forsa-eg.github.io/o/youthx-global-campus-innovation-challenge-2027.html
+URL:https://forsa-eg.github.io/o/youthx-global-campus-innovation-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: تحدي YouthX العالمي لابتكار الحرم الجامعي 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
