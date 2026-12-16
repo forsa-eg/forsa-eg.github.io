@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:synapse-youth-facilitators-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:آخر موعد: دعوة SYNAPSE لميسّري الشباب، تدريب وتبادل افتراضي مجاني من أفريقيا وأوروبا
+DESCRIPTION:دعوة SYNAPSE لميسّري الشباب، تدريب وتبادل افتراضي مجاني من أفريقيا وأوروبا\nالجهة: SYNAPSE، مشروع Erasmus+ للتبادل الافتراضي\nالتقديم: https://synapse-africa.eu/form/#form\nhttps://forsa-eg.github.io/o/synapse-youth-facilitators-2027.html
+URL:https://forsa-eg.github.io/o/synapse-youth-facilitators-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: دعوة SYNAPSE لميسّري الشباب، تدريب وتبادل افتراضي مجاني من أفريقيا وأوروبا
+END:VALARM
+END:VEVENT
+END:VCALENDAR
