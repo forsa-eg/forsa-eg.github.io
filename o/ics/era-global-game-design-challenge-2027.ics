@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:era-global-game-design-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:آخر موعد: تحدي ERA العالمي لتصميم الألعاب 2027، مسابقة مجانية أونلاين حول إعادة استخدام الإلكترونيات
+DESCRIPTION:تحدي ERA العالمي لتصميم الألعاب 2027، مسابقة مجانية أونلاين حول إعادة استخدام الإلكترونيات\nالجهة: Electronic Recycling Association (ERA)\nالتقديم: https://www.era.ca/games/competition/#register\nhttps://forsa-eg.github.io/o/era-global-game-design-challenge-2027.html
+URL:https://forsa-eg.github.io/o/era-global-game-design-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: تحدي ERA العالمي لتصميم الألعاب 2027، مسابقة مجانية أونلاين حول إعادة استخدام الإلكترونيات
+END:VALARM
+END:VEVENT
+END:VCALENDAR

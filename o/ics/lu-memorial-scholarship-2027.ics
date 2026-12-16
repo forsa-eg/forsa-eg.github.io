@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:lu-memorial-scholarship-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:آخر موعد: منحة Lu Memorial للطلاب الجامعيين 2027، 5,000 دولار لمن تعوقه التكلفة عن الدراسة
+DESCRIPTION:منحة Lu Memorial للطلاب الجامعيين 2027، 5,000 دولار لمن تعوقه التكلفة عن الدراسة\nالجهة: Lu Memorial Foundation\nالتقديم: https://apply.lu-memorial.org/apply?sr=60777356-a822-4ceb-bf12-677228484a44\nhttps://forsa-eg.github.io/o/lu-memorial-scholarship-2027.html
+URL:https://forsa-eg.github.io/o/lu-memorial-scholarship-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: منحة Lu Memorial للطلاب الجامعيين 2027، 5,000 دولار لمن تعوقه التكلفة عن الدراسة
+END:VALARM
+END:VEVENT
+END:VCALENDAR
