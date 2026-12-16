@@ -1,8 +1,17 @@
 /* فرص service worker: keeps the app shell and visited pages so the site opens
-   with no connection. Bump CACHE when the shell changes. */
-var CACHE = 'forsa-v2026-12-16c';
+   with no connection. Bump CACHE when the shell changes.
+
+   Caching strategy:
+   - pages (navigate): network first, cached copy as fallback
+   - data that changes on every publish (data.js, all.html, opportunities.txt):
+     network first, cached copy only as fallback, so a visitor never sees a
+     card marked closed or a stale count while online
+   - shell assets (styles, app.js, icons) and images: cache first, refresh in
+     the background, which is what makes the site open fast and work offline */
+var CACHE = 'forsa-v2026-12-16d';
 var SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/data.js',
              '/all.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
+var LIVE = ['/data.js', '/all.html', '/opportunities.txt'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
@@ -51,7 +60,19 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  /* css, js, data: serve cached immediately, refresh in the background */
+  /* live data: network first, cache only as the offline fallback */
+  if (LIVE.indexOf(url.pathname) > -1) {
+    e.respondWith(fetch(req).then(function (r) {
+      var copy = r.clone();
+      caches.open(CACHE).then(function (c) { c.put(req, copy); });
+      return r;
+    }).catch(function () {
+      return caches.match(req);
+    }));
+    return;
+  }
+
+  /* css, app js, other assets: serve cached immediately, refresh in the background */
   e.respondWith(caches.match(req).then(function (hit) {
     var net = fetch(req).then(function (r) {
       var copy = r.clone();
