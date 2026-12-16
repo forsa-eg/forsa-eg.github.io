@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aicd-global-hackathon-2027-app-agent@forsa-eg.github.io
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:آخر موعد: هاكاثون AICD العالمي 2027: تطبيق ووكيل ذكاء اصطناعي
+DESCRIPTION:هاكاثون AICD العالمي 2027: تطبيق ووكيل ذكاء اصطناعي\nالجهة: AI Community Days (AICD)\nالتقديم: https://aicommunitydays.ai/cfp/aicd-global-hackathon-2027/submit\nhttps://forsa-eg.github.io/o/aicd-global-hackathon-2027-app-agent.html
+URL:https://forsa-eg.github.io/o/aicd-global-hackathon-2027-app-agent.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: هاكاثون AICD العالمي 2027: تطبيق ووكيل ذكاء اصطناعي
+END:VALARM
+END:VEVENT
+END:VCALENDAR

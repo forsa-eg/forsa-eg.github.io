@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:campus54-global-ai-summit-speaker-call-2027@forsa-eg.github.io
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:آخر موعد: Campus 54، فرصة لطلاب أفريقيا للتحدث في قمة ذكاء اصطناعي افتراضية
+DESCRIPTION:Campus 54، فرصة لطلاب أفريقيا للتحدث في قمة ذكاء اصطناعي افتراضية\nالجهة: NSK AI\nالتقديم: https://forms.gle/j43KSvppZR3Pyz5v7\nhttps://forsa-eg.github.io/o/campus54-global-ai-summit-speaker-call-2027.html
+URL:https://forsa-eg.github.io/o/campus54-global-ai-summit-speaker-call-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Campus 54، فرصة لطلاب أفريقيا للتحدث في قمة ذكاء اصطناعي افتراضية
+END:VALARM
+END:VEVENT
+END:VCALENDAR

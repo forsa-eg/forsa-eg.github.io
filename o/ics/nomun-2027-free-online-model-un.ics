@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nomun-2027-free-online-model-un@forsa-eg.github.io
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:آخر موعد: NOMUN 2027، نموذج أمم متحدة مجاني عبر الإنترنت
+DESCRIPTION:NOMUN 2027، نموذج أمم متحدة مجاني عبر الإنترنت\nالجهة: Nordic Diplomacy Initiative (NDI)\nالتقديم: https://portal.nordicdiplomacy.org/conferences/nomun-2027/apply\nhttps://forsa-eg.github.io/o/nomun-2027-free-online-model-un.html
+URL:https://forsa-eg.github.io/o/nomun-2027-free-online-model-un.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: NOMUN 2027، نموذج أمم متحدة مجاني عبر الإنترنت
+END:VALARM
+END:VEVENT
+END:VCALENDAR
