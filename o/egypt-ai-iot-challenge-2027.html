@@ -126,12 +126,7 @@ https://forsa-eg.github.io/o/egypt-ai-iot-challenge-2027.html">شير الصور
    +'<div style="margin-top:14px"><a style="color:#1D4ED8;font-weight:700;font-size:13px" href="https://chat.whatsapp.com/FCfBA0wVaMe3xJeH8yDue4?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer">انضم لجروب الواتساب</a></div>'
    +'</div>';
  }
- if(dl){var d=new Date(dl+'T23:59:59');if(!isNaN(d)&&(new Date()).getTime()>d.getTime()+30*86400000){showClosed();return;}}
- if(!window.fetch)return;
- fetch('../opportunities.txt',{cache:'no-store'}).then(function(r){return r.ok?r.text():'';}).then(function(t){
-  if(!t)return;
-  if(t.indexOf(id)<0)showClosed();
- }).catch(function(){});
+ if(dl){var d=new Date(dl+'T23:59:59');if(!isNaN(d)&&(new Date()).getTime()>d.getTime()){showClosed();return;}}
 })();
 </script>
 </body>
