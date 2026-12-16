@@ -25,7 +25,7 @@
   var FIELDS = ["طبي", "هندسي", "ذكاء اصطناعي", "ريادة أعمال", "قانون", "زراعة", "فنون", "تعليم", "أخرى"];
   var KIND_LABEL = { comp: "مسابقة", course: "كورس", volunteer: "تطوع", event: "فعالية", conf: "مؤتمر", online: "أونلاين" };
 
-  var state = { q: "", sort: "new", fields: {}, mode: "all", subbed: false };
+  var state = { q: "", sort: "new", fields: {}, mode: "all" };
   var SKEY = "forsa.state.v1";
   var sortTouched = false;
 
@@ -266,31 +266,20 @@
     } else cb(window.FORSA_DATA || []);
   }
 
-  /* ---------- form post (hidden iframe so we can tell success from failure) ---------- */
+  /* ---------- form post: Google Forms owns the recorded/error result ---------- */
   function postForm(pairs) {
-    return new Promise(function (resolve) {
-      var name = "forsa-post-" + Date.now();
-      var ifr = document.createElement("iframe");
-      ifr.name = name; ifr.style.display = "none"; ifr.setAttribute("aria-hidden", "true");
-      var form = document.createElement("form");
-      form.method = "POST"; form.action = SUBMIT_URL; form.target = name; form.style.display = "none";
-      pairs.forEach(function (p) {
-        var i = document.createElement("input");
-        i.type = "hidden"; i.name = p[0]; i.value = p[1];
-        form.appendChild(i);
-      });
-      document.body.appendChild(ifr);
-      document.body.appendChild(form);
-      var done = false;
-      function finish(ok) {
-        if (done) return; done = true;
-        setTimeout(function () { form.remove(); ifr.remove(); }, 800);
-        resolve(ok);
-      }
-      ifr.addEventListener("load", function () { finish(true); });
-      setTimeout(function () { finish(false); }, 15000);
-      try { form.submit(); } catch (e) { finish(false); }
+    var form = document.createElement("form");
+    form.method = "POST";
+    form.action = SUBMIT_URL;
+    form.target = "_self";
+    form.style.display = "none";
+    pairs.forEach(function (p) {
+      var i = document.createElement("input");
+      i.type = "hidden"; i.name = p[0]; i.value = p[1];
+      form.appendChild(i);
     });
+    document.body.appendChild(form);
+    form.submit();
   }
 
   /* ---------- card ---------- */
@@ -462,17 +451,10 @@
   var GOVS = ["القاهرة","الجيزة","الإسكندرية","الدقهلية","الشرقية","المنوفية","القليوبية","البحيرة","الغربية","بورسعيد","دمياط","الإسماعيلية","السويس","كفر الشيخ","الفيوم","بني سويف","المنيا","أسيوط","سوهاج","قنا","الأقصر","أسوان","البحر الأحمر","الوادي الجديد","مطروح","شمال سيناء","جنوب سيناء"];
 
   function screenSubscribe() {
-    if (state.subbed) {
-      return '<div class="subpage"><div class="success"><div class="ic">' + ic("check", 24) + '</div>' +
-        '<h2>تم الاشتراك</h2>' +
-        '<p>هنبعتلك أول إيميل مع أقرب دفعة فرص، وإيميل واحد كل أسبوع بعدها. تقدر تلغي في أي وقت.</p>' +
-        '<a class="cta" href="#/">شوف الفرص المفتوحة</a>' +
-        '<button class="again" type="button" data-reset-sub>استخدم إيميل تاني</button></div></div>';
-    }
     return '<div class="subpage">' +
       '<div class="badge-ic">' + ic("mail", 25) + '</div>' +
       '<h1>خلّينا نبلّغك بالفرص الجديدة</h1>' +
-      '<p class="lede">إيميل واحد كل أسبوع فيه أحدث الفرص المفتوحة اللي تناسب اهتمامك.</p>' +
+      '<p class="lede">إيميل كل ٤ أيام بأحدث الفرص المفتوحة اللي تناسب اهتمامك. يوم الجمعة أو لو مفيش فرص مناسبة، يوصلك بدلًا منه إيميل دعوة لمشاركة الموقع.</p>' +
       '<form class="form" id="subForm" novalidate>' +
         '<div class="field"><label for="email">إيميلك</label>' +
           '<input id="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required></div>' +
@@ -487,7 +469,6 @@
           '</select></div>' +
         '<button class="btn-primary" type="submit">اشترك</button>' +
         '<p class="fine">مفيش رسائل زيادة، وتقدر تلغي الاشتراك في أي وقت.</p>' +
-        '<p class="submsg" id="subMsg" role="status" aria-live="polite" hidden></p>' +
       '</form>' +
       '<section class="grpband grpband--sub"><p>مستعجل ومش عايز تستنى الإيميل؟ الفرص بتنزل في جروب الواتساب أول بأول.</p>' +
         '<a class="btn-primary" href="' + GROUP + '" target="_blank" rel="noopener noreferrer">انضم لجروب واتساب</a></section>' +
@@ -618,7 +599,6 @@
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
         var v = ($("#email").value || "").trim();
-        var msg = $("#subMsg");
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
           toast("اكتب إيميل صحيح"); $("#email").focus(); return;
         }
@@ -629,21 +609,10 @@
         var gov = ($("#gov").value || "").trim();
         if (gov) fields.push([GOV_ENTRY, gov]);
         var btn = $("button[type=submit]", form);
-        if (btn) { btn.disabled = true; btn.textContent = "بنسجّل اشتراكك..."; }
-        if (msg) { msg.hidden = true; }
-        postForm(fields).then(function (ok) {
-          if (ok) { state.subbed = true; markPrompt(); render(); toast("تم الاشتراك"); return; }
-          if (btn) { btn.disabled = false; btn.textContent = "اشترك"; }
-          if (msg) {
-            msg.hidden = false;
-            msg.innerHTML = 'مش قادرين نسجّل الاشتراك دلوقتي. جرّب تاني، أو <a href="' + FORM_VIEW + '" target="_blank" rel="noopener noreferrer">افتح الاستمارة</a>.';
-          }
-        });
+        if (btn) { btn.disabled = true; btn.textContent = "جارٍ فتح تأكيد الاشتراك..."; }
+        postForm(fields);
       });
     }
-    var resetSub = $("[data-reset-sub]");
-    if (resetSub) resetSub.addEventListener("click", function () { state.subbed = false; render(); });
-
     all("[data-share]").forEach(function (b) {
       b.addEventListener("click", function (ev) {
         ev.preventDefault(); ev.stopPropagation();
@@ -786,7 +755,7 @@
     /* the email prompt never blocks a first landing, and comes back at most
        once a week, so a returning reader gets straight to the list */
     var week = 7 * 24 * 60 * 60 * 1000;
-    var duePrompt = visits >= 2 && !promptSeen() && !state.subbed && (!lastPrompt || (Date.now() - lastPrompt) > week);
+    var duePrompt = visits >= 2 && !promptSeen() && (!lastPrompt || (Date.now() - lastPrompt) > week);
     if (duePrompt && parseHash().name !== "subscribe") {
       try { localStorage.setItem("forsa.promptAt", String(Date.now())); } catch (e) {}
       setTimeout(openPrompt, 1200);
