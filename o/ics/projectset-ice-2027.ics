@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:projectset-ice-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:آخر موعد: ICE 2027 من ProjectSet، تحدي مجاني أونلاين للابتكار وريادة الأعمال الجامعية
+DESCRIPTION:ICE 2027 من ProjectSet، تحدي مجاني أونلاين للابتكار وريادة الأعمال الجامعية\nالجهة: ProjectSet\nالتقديم: https://projectset.com/ice\nhttps://forsa-eg.github.io/o/projectset-ice-2027.html
+URL:https://forsa-eg.github.io/o/projectset-ice-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: ICE 2027 من ProjectSet، تحدي مجاني أونلاين للابتكار وريادة الأعمال الجامعية
+END:VALARM
+END:VEVENT
+END:VCALENDAR

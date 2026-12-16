@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:helsinki-introduction-to-programming-mooc@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:آخر موعد: Introduction to Programming، مساق بايثون مجاني من جامعة هلسنكي
+DESCRIPTION:Introduction to Programming، مساق بايثون مجاني من جامعة هلسنكي\nالجهة: University of Helsinki\nالتقديم: https://studies.helsinki.fi/courses/course-implementation/otm-a5b33d69-1b0d-49a0-a0fd-56e4f51248ab\nhttps://forsa-eg.github.io/o/helsinki-introduction-to-programming-mooc.html
+URL:https://forsa-eg.github.io/o/helsinki-introduction-to-programming-mooc.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Introduction to Programming، مساق بايثون مجاني من جامعة هلسنكي
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hacksaigon-innovation-sprint-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:آخر موعد: HackSaigon Innovation Sprint 2027، هاكاثون مجاني أونلاين لسلاسل الإمداد
+DESCRIPTION:HackSaigon Innovation Sprint 2027، هاكاثون مجاني أونلاين لسلاسل الإمداد\nالجهة: HackSaigon\nالتقديم: https://docs.google.com/forms/d/e/1FAIpQLScLe-614PtXtm2kyCbIecZdHyqqVF-jyPOAdHqTD0n_7K8WIQ/viewform?usp=send_form\nhttps://forsa-eg.github.io/o/hacksaigon-innovation-sprint-2027.html
+URL:https://forsa-eg.github.io/o/hacksaigon-innovation-sprint-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: HackSaigon Innovation Sprint 2027، هاكاثون مجاني أونلاين لسلاسل الإمداد
+END:VALARM
+END:VEVENT
+END:VCALENDAR
