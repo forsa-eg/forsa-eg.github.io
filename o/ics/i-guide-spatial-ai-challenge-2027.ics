@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:i-guide-spatial-ai-challenge-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:آخر موعد: Spatial AI Challenge 2027 من I-GUIDE، تحدي عالمي مجاني للذكاء الاصطناعي المكاني
+DESCRIPTION:Spatial AI Challenge 2027 من I-GUIDE، تحدي عالمي مجاني للذكاء الاصطناعي المكاني\nالجهة: I-GUIDE\nالتقديم: https://i-guide.io/spatial-ai-challenge-2027/spatial-ai-challenge-2027-abstract-submission-form/\nhttps://forsa-eg.github.io/o/i-guide-spatial-ai-challenge-2027.html
+URL:https://forsa-eg.github.io/o/i-guide-spatial-ai-challenge-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: Spatial AI Challenge 2027 من I-GUIDE، تحدي عالمي مجاني للذكاء الاصطناعي المكاني
+END:VALARM
+END:VEVENT
+END:VCALENDAR

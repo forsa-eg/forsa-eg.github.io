@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nasa-data-to-discovery-challenge-phase-1-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:آخر موعد: NASA Data to Discovery 2027، تحدٍّ بحثي مجاني في صحة رواد الفضاء والمحاصيل الفضائية
+DESCRIPTION:NASA Data to Discovery 2027، تحدٍّ بحثي مجاني في صحة رواد الفضاء والمحاصيل الفضائية\nالجهة: NASA Open Science Data Repository مع DrivenData\nالتقديم: https://www.drivendata.org/accounts/signup/?next=/competitions/314/data-to-discovery-propose/\nhttps://forsa-eg.github.io/o/nasa-data-to-discovery-challenge-phase-1-2027.html
+URL:https://forsa-eg.github.io/o/nasa-data-to-discovery-challenge-phase-1-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: NASA Data to Discovery 2027، تحدٍّ بحثي مجاني في صحة رواد الفضاء والمحاصيل الفضائية
+END:VALARM
+END:VEVENT
+END:VCALENDAR

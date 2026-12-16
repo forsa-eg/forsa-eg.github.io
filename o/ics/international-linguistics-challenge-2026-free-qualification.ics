@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:international-linguistics-challenge-2026-free-qualification@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:آخر موعد: جولة التأهل المجانية من International Linguistics Challenge 2026
+DESCRIPTION:جولة التأهل المجانية من International Linguistics Challenge 2026\nالجهة: International Linguistics Challenge\nالتقديم: https://lingchallenge.org/en/submission\nhttps://forsa-eg.github.io/o/international-linguistics-challenge-2026-free-qualification.html
+URL:https://forsa-eg.github.io/o/international-linguistics-challenge-2026-free-qualification.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: جولة التأهل المجانية من International Linguistics Challenge 2026
+END:VALARM
+END:VEVENT
+END:VCALENDAR
