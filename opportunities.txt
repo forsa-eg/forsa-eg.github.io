@@ -2277,11 +2277,11 @@
 الموعد بالإنجليزي: 25 December 2026, 4:00 PM to 5:00 PM Cairo time
 لينك التقديم: https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/
 الموقع الرسمي: https://gdg.community.dev/gdg-cloud-egypt/
-الشروط: الورشة مفتوحة للطلاب والمطورين ومحتاجة حجز RSVP مسبق، ورسومها مش معلنة على صفحة المنظم.
+الشروط: الورشة مجانية ومفتوحة للطلاب والمطورين، ومحتاجة حجز RSVP مسبق.
 الشروط بالإنجليزي: Free and open to students and developers; RSVP required.
 ملاحظة: ورشة عملية بالعربي مع Amira Yassin عن بناء نظام RAG متعدد الوسائط: استخراج النص والصور من المستندات، وتحويلها لمتجهات، والبحث بالكلام والصور. مناسبة لأي حد عنده أساسيات بايثون. التاريخ المذكور هو موعد الفعالية أو البرنامج، وليس آخر ميعاد للتقديم. لا يوجد موعد نهائي معلن على صفحة الجهة.
 ملاحظة بالإنجليزي: A hands-on Arabic session with Amira Yassin on building a multimodal RAG system: extracting text and images from documents, embedding them, and searching with text and image queries. Good for anyone with Python basics.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: devfest-online-rag-2026
 
 
