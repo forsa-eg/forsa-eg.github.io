@@ -594,7 +594,7 @@
 الشروط بالإنجليزي: Completely free with free completion badges
 ملاحظة: مسارات كاملة في أساسيات الشبكات والأمن السيبراني وعلوم البيانات وبايثون، مناسبة كبداية قوية لسوق العمل.
 ملاحظة بالإنجليزي: Full learning paths in networking basics, cybersecurity, data science and Python. A strong start for the job market.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: cisco-skillsforall
 
 
@@ -616,7 +616,7 @@
 الشروط بالإنجليزي: Free for students, with digital completion credentials
 ملاحظة: مسارات في الذكاء الاصطناعي والأمن السيبراني وتحليل البيانات وأساسيات البرمجة، وموجهة للطلاب والباحثين عن أول شغل.
 ملاحظة بالإنجليزي: Paths in AI, cybersecurity, data analysis and programming basics, built for students and first-job seekers.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: ibm-skillsbuild
 
 
@@ -660,7 +660,7 @@
 الشروط بالإنجليزي: Completely free with a free Kaggle account
 ملاحظة: كورسات قصيرة عمليّة في بايثون وتحليل البيانات وتعلّم الآلة، وكل كورس بيخلص بمشروع صغير على منصة Kaggle نفسها.
 ملاحظة بالإنجليزي: Short hands-on courses in Python, data analysis and machine learning, each ending with a small project on Kaggle itself.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: kaggle-learn
 
 
