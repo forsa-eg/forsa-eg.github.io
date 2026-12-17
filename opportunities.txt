@@ -572,7 +572,7 @@
 الشروط بالإنجليزي: Free for everyone with no registration; no certificate
 ملاحظة: أكثر من 2500 كورس بمواد المحاضرات والامتحانات والحلول في الهندسة والعلوم والاقتصاد وإدارة الأعمال.
 ملاحظة بالإنجليزي: Over 2,500 courses with lecture notes, exams and solutions across engineering, science, economics and management.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: mit-ocw
 
 
@@ -814,7 +814,7 @@
 الشروط بالإنجليزي: Completely free and ad-free
 ملاحظة: شرح كامل للرياضيات والفيزياء والكيمياء والأحياء والبرمجة، بتمارين واختبارات، ومفيد جدًا لطلاب الثانوي والجامعة.
 ملاحظة بالإنجليزي: Full lessons in maths, physics, chemistry, biology and programming, with practice and tests. Very useful for school and university students.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: khan-academy
 
 
@@ -990,7 +990,7 @@
 الشروط بالإنجليزي: Completely free with no fees; certifications are free
 ملاحظة: مسارات كاملة في تطوير الويب والبايثون وتحليل البيانات، بمشاريع عملية لازم تخلصها قبل الشهادة.
 ملاحظة بالإنجليزي: Full paths in web development, Python and data analysis, with hands-on projects required before each certification.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: freecodecamp
 
 
@@ -1012,7 +1012,7 @@
 الشروط بالإنجليزي: Completely free and open source
 ملاحظة: منهج مرتب من الصفر لحد شغل full-stack، بمشاريع حقيقية ومجتمع مساعدة، وبدون رسوم.
 ملاحظة بالإنجليزي: A structured path from zero to full-stack work, with real projects and a help community, at no cost.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: the-odin-project
 
 
