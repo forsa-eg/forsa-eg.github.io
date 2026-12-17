@@ -2083,7 +2083,7 @@
 الشروط بالإنجليزي: Free courses are available; paid certifications are optional
 ملاحظة: تدريب على Apache Spark وهندسة البيانات والذكاء الاصطناعي على منصة Databricks، ودي من أهم مهارات سوق البيانات حاليًا.
 ملاحظة بالإنجليزي: Training on Apache Spark, data engineering and AI on Databricks, some of the most in-demand data skills right now.
-الرسوم: مش معلن من المنظم
+الرسوم: التدريب مجاني، وامتحان الشهادة بـ200 دولار
 الكود: databricks-academy
 
 
@@ -2105,7 +2105,7 @@
 الشروط بالإنجليزي: Completely free; the paid certificate is optional
 ملاحظة: مرجع ودروس في HTML وCSS وجافاسكريبت وSQL وبايثون، بمحرر تجرب فيه الكود في المتصفح على طول.
 ملاحظة بالإنجليزي: Tutorials and reference for HTML, CSS, JavaScript, SQL and Python, with a browser editor to try code instantly.
-الرسوم: مش معلن من المنظم
+الرسوم: فيه دروس مجانية على الموقع، والكورس بالامتحان والشهادة بـ95 دولار (Full Access بـ499 دولار)
 الكود: w3schools
 
 
