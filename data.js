@@ -10,11 +10,11 @@ window.FORSA_DATA = [
 "org": "صندوق رعاية المبتكرين والنوابغ (ISF) مع المؤسسة العلاجية بوزارة الصحة",
 "place": "أكاديمية الأميرة فاطمة، القاهرة",
 "date_text": "النهائيات يومي 14 و15 يناير 2027",
-"deadline": "2026-12-15",
+"deadline": "2026-12-14",
 "apply": "https://innovators.isf.gov.eg/c0p8r/program/pediatric-surgery-innovation-hackathon-2027",
 "site": "https://innovators.isf.gov.eg/",
 "conditions": "طالب أو باحث أو متخصص في الطب أو العلوم أو التكنولوجيا أو ريادة الأعمال. فردي أو فريق.",
-"note": "التقديم من صفحة البرنامج بعد إنشاء حساب على منصة الصندوق.",
+"note": "التقديم من صفحة البرنامج بعد إنشاء حساب على منصة الصندوق. التقديم قفل 14 ديسمبر 2026، وصفحة البرنامج على منصة الصندوق مش متاحة (18 ديسمبر).",
 "cost": "unknown",
 "sections": [
 "gov"
@@ -405,12 +405,12 @@ window.FORSA_DATA = [
 "title": "Science Slam، الجامعة الأمريكية بالقاهرة",
 "org": "الجامعة الأمريكية بالقاهرة (AUC)",
 "place": "القاهرة، حرم الجامعة الأمريكية بالقاهرة الجديدة",
-"date_text": "21 مارس 2027، من 12 لـ2 الضهر",
-"deadline": "2026-12-12",
+"date_text": "الفعالية 21 مارس 2027، من 12 لـ2 الضهر في قاعة معتز الألفي؛ التقديم المبكر للمقترحات كان 12 ديسمبر 2026",
+"deadline": "2027-03-21",
 "apply": "https://www.aucegypt.edu/research/convention/science-slam",
 "site": "https://www.aucegypt.edu/research/convention/science-slam",
 "conditions": "طلاب بكالوريوس ودراسات عليا من أي تخصص، فردي أو فريق.",
-"note": "جوائز 15 و13 و10 آلاف جنيه. التقديم المبكر للمقترحات اتقفل 12 ديسمبر 2026، راجع الصفحة لو فيه موعد تاني.",
+"note": "جوائز 15 و13 و10 آلاف جنيه. 12 ديسمبر 2026 ده آخر ميعاد للتقديم المبكر على المقترحات، مش آخر ميعاد للفعالية؛ صفحة الجامعة مش بتذكر أي رسوم للتقديم.",
 "cost": "unknown"
 },
 {
@@ -2037,24 +2037,6 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب في سن الرشد القانوني، كل الدول، فريق مطلوب.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. أفضل 10 مشاركين بيدخلوا مقابلة في OVO Talent. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
-},
-{
-"code": "techfiesta-27",
-"kind": "comp",
-"kindLabel": "مسابقة",
-"field": "هندسي",
-"modeKey": "online",
-"mode": "أونلاين",
-"title": "TechFiesta'27، هاكاثون طلابي أونلاين لتحويل الأفكار لحلول واقعية",
-"org": "منظمون مستقلون على منصة Devpost",
-"place": "أونلاين بالكامل",
-"date_text": "15 – 20 ديسمبر 2026",
-"deadline": "2026-12-20",
-"apply": "https://techfiesta-27.devpost.com/",
-"site": "https://devpost.com/hackathons",
-"conditions": "طلاب في سن الرشد القانوني، كل الدول.",
-"note": "رسوم المشاركة مش معلنة على صفحة المنظم. ينظمه نادي PICT، ومفتوح لأي فكرة تقنية. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
 "cost": "unknown"
 },
 {
@@ -4399,27 +4381,6 @@ window.FORSA_DATA = [
 "cost_source": "https://contest.rilegno.org/en/enter/ — \"Participation is free, and you can enter either individually or as a team.\" / \"Submission by 14 May 2027, 11:59 PM\""
 },
 {
-"code": "bu-tourism-hack",
-"kind": "comp",
-"kindLabel": "مسابقة",
-"field": "هندسي",
-"modeKey": "offline",
-"mode": "أوفلاين",
-"title": "هاكاثون السياحة الذكية والتراث الثقافي 2027",
-"org": "جامعة بنها مع وزارة التعليم العالي والبحث العلمي",
-"place": "جامعة بنها",
-"date_text": "فبراير 2027، وآخر موعد للتقديم 31 ديسمبر 2026",
-"deadline": "2026-12-31",
-"apply": "https://mail.hackathon.bu.edu.eg/en/register",
-"site": "https://bu.edu.eg/BUNews/31119",
-"conditions": "فرق من فردين لخمسة أفراد.",
-"note": "الإصدار السادس. المسارات: سياحة الواقع الافتراضي، التذاكر الذكية، رقمنة التراث، وتحليلات بيانات السياحة. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown",
-"sections": [
-"event-eg"
-]
-},
-{
 "code": "nti-ai-ambassadors",
 "kind": "course",
 "kindLabel": "كورس",
@@ -4933,13 +4894,13 @@ window.FORSA_DATA = [
 "apply": "https://egtap.com/dashboard/courses/details/609",
 "site": "https://egtap.com/dashboard/courses/unlogged",
 "conditions": "المنصة موجهة للعاملين والمهتمين والدارسين في قطاعي السياحة والآثار؛ مستوى الدورة متوسط. يلزم إنشاء حساب على EGTAP للتسجيل.",
-"note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. تشرح أساسيات التجارة الإلكترونية وإدارة المتاجر الرقمية. صفحة EGTAP بتعرض الدورة مجانًا، ومفيش موعد نهائي للتسجيل منشور. الكلاس معاده ثابت: 19 ديسمبر 2026 من 8 لـ10 بالليل.",
+"note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. تشرح أساسيات التجارة الإلكترونية وإدارة المتاجر الرقمية. صفحة EGTAP بتعرض الدورة مجانًا، ومفيش موعد نهائي للتسجيل منشور. الكلاس معاده ثابت: 19 ديسمبر 2026 من 8 لـ10 بالليل. صفحة الدورة على EGTAP بقت بتقول «لا توجد دورات متاحة لك حاليا» (18 ديسمبر 2026)، فالتسجيل مقفول.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة الدورة تعرض كلمة مجاناً.",
 "sections": [
 "gov"
 ],
-"deadline": "2026-12-19"
+"deadline": "2026-12-17"
 },
 {
 "code": "egtap-guest-service-quality-2026-12-24",
