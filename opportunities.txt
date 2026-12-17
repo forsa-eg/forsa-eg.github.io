@@ -748,7 +748,7 @@
 الشروط بالإنجليزي: Learning is completely free; proctored exams are optional and paid
 ملاحظة: أكثر من 100 كورس بمستوى جامعي في إدارة الأعمال والبرمجة والرياضيات، بمواد كاملة وامتحانات تدريبية.
 ملاحظة بالإنجليزي: Over 100 university-level courses in business, computing and maths, with full materials and practice exams.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: saylor-university
 
 
@@ -836,7 +836,7 @@
 الشروط بالإنجليزي: Free with no registration; no certificate
 ملاحظة: محاضرات كاملة بالفيديو والملفات من كورسات ييل في العلوم والسياسة والفلسفة والأدب.
 ملاحظة بالإنجليزي: Complete video lectures and materials from Yale courses in science, politics, philosophy and literature.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: open-yale-courses
 
 
@@ -1258,7 +1258,7 @@
 الشروط بالإنجليزي: Completely free and open source
 ملاحظة: أكتر من 80 لغة برمجة، بتمارين عملية ومراجعة من متطوعين، وده اللي بيفرق عن الكورسات العادية.
 ملاحظة بالإنجليزي: Over 80 programming languages with hands-on exercises and volunteer mentoring, which is what sets it apart from ordinary courses.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: exercism
 
 
@@ -1280,7 +1280,7 @@
 الشروط بالإنجليزي: Completely free; basic Python helps
 ملاحظة: منهج عملي لتعلّم الآلة والتعلّم العميق من الصفر تقريبًا، بيعتمد على مشاريع حقيقية بدل النظري.
 ملاحظة بالإنجليزي: A practical path into machine learning and deep learning built on real projects rather than pure theory.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: fast-ai
 
 
@@ -1302,7 +1302,7 @@
 الشروط بالإنجليزي: Completely free with a free account
 ملاحظة: كورسات في نماذج اللغة والوكلاء وتعلّم التعزيز، من الشركة اللي معظم أدوات الذكاء الاصطناعي المفتوحة بتبني عليها.
 ملاحظة بالإنجليزي: Courses on language models, agents and reinforcement learning, from the company most open AI tooling is built on.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: huggingface-learn
 
 
