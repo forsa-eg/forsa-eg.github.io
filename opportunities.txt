@@ -162,7 +162,7 @@
 الموقع الرسمي: https://elearning.fao.org/
 ملاحظة: كورسات مجانية متعددة اللغات، ومنها صحة الحيوان والأمن الحيوي. راجع شروط الشهادة في صفحة كل كورس.
 ملاحظة بالإنجليزي: Free multilingual courses, including animal health and biosecurity. Check the certificate terms on each course page.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: fao-elearning
 
 
@@ -682,7 +682,7 @@
 الشروط بالإنجليزي: Free with a free account on the platform
 ملاحظة: كورسات في حقوق الطفل والحماية والمتابعة والتقييم والعمل الإنساني، وبتفيد أي حد مهتم بالعمل التنموي أو التطوعي.
 ملاحظة بالإنجليزي: Courses on child rights, protection, monitoring and evaluation, and humanitarian work. Useful for anyone interested in development or volunteering.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: unicef-agora
 
 
@@ -1100,7 +1100,7 @@
 الشروط بالإنجليزي: Completely free, with digital certificates
 ملاحظة: كورسات في تغيّر المناخ والاستدامة والاقتصاد الأخضر، بالعربي والإنجليزي، مناسبة لأي طالب مهتم بالبيئة.
 ملاحظة بالإنجليزي: Courses on climate change, sustainability and the green economy, in Arabic and English, for any student interested in the environment.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: un-cc-learn
 
 
@@ -1972,7 +1972,7 @@
 الشروط بالإنجليزي: Completely free, with a free certificate after the exercises
 ملاحظة: كورس جامعي كامل في React وNode وقواعد البيانات وGraphQL، بتمارين إجبارية بتتصحح، وده اللي بيخليه قوي في السي في.
 ملاحظة بالإنجليزي: A full university course in React, Node, databases and GraphQL with graded exercises, which is what makes it strong on a CV.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: fullstackopen
 
 
@@ -2171,7 +2171,7 @@
 الشروط بالإنجليزي: Completely free with a free account
 ملاحظة: أكتر من 900 مسألة رياضية محتاجة برمجة للحلها، وبتقوّي التفكير الخوارزمي بشكل مش بيحصل من الكورسات العادية.
 ملاحظة بالإنجليزي: Over 900 mathematical problems that need code to solve. Builds algorithmic thinking in a way ordinary courses don't.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: project-euler
 
 
@@ -3235,7 +3235,7 @@
 الموقع الرسمي: https://www.disasterready.org/
 الشروط: مفتوح لأي حد، والتسجيل مجاني بإيميل.
 ملاحظة: مجاني بالكامل حسب صفحة المنصة. كورسات في الصحة والإغاثة والقانون الإنساني وإدارة المشروعات واللوجستيات، وفيه شهادات إتمام. مناسب لطلاب الطب والتمريض والحقوق والتنمية.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: disasterready-platform
 
 
