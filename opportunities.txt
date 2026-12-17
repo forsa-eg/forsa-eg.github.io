@@ -726,7 +726,7 @@
 الشروط بالإنجليزي: Completely free; paid certificates are optional
 ملاحظة: مجموعة مختارة من كورسات ستانفورد المجانية في البرمجة والذكاء الاصطناعي والصحة والطاقة.
 ملاحظة بالإنجليزي: A selected set of free Stanford courses in programming, AI, health and energy.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: stanford-free
 
 
@@ -1122,7 +1122,7 @@
 الشروط بالإنجليزي: Some courses are fully free; paid certificates are optional
 ملاحظة: قائمة كورسات هارفارد المجانية في الصحة والبيانات والعلوم الإنسانية والتاريخ، مع فلتر بالسعر صفر.
 ملاحظة بالإنجليزي: Harvard's free course list across health, data, humanities and history, with the price filter set to zero.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: harvard-free-courses
 
 
@@ -1706,7 +1706,7 @@
 الشروط بالإنجليزي: Free with a free SAP Learning account; paid certifications are optional
 ملاحظة: مسارات مجانية في أساسيات SAP وتحليل الأعمال وإدارة سلسلة الإمداد، ومهارات مطلوبة في شركات كتير في مصر والخليج.
 ملاحظة بالإنجليزي: Free learning journeys in SAP basics, business analysis and supply chain, skills many employers in Egypt and the Gulf ask for.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: sap-learning
 
 
