@@ -20,7 +20,9 @@
     { key: "competitions", label: "مسابقات", kinds: ["comp"], icon: "trophy", desc: "هاكاثونات ومسابقات بجوائز وفرص تدريب." },
     { key: "courses", label: "كورسات", kinds: ["course", "online"], icon: "book", desc: "كورسات مجانية من جهات معتمدة. الشهادة في بعض المنصات بفلوس، ومكتوبة في كل كارت." },
     { key: "volunteering", label: "تطوع", kinds: ["volunteer"], icon: "users", desc: "فرق تطوعية وتنظيم فعاليات ومبادرات." },
-    { key: "events", label: "فعاليات", kinds: ["event", "conf"], icon: "cal", desc: "مؤتمرات ولقاءات ومحاضرات مفتوحة." }
+    { key: "events", label: "فعاليات", kinds: ["event", "conf"], icon: "cal", desc: "مؤتمرات ولقاءات ومحاضرات مفتوحة." },
+    { key: "gov", label: "تدريبات حكومية", sections: ["gov"], icon: "users", desc: "تدريبات ومنح من الوزارات والهيئات الحكومية. الرسوم على كل كارت: مجاني بمصدره، أو مدعم ونصيب المتدرب لو معلن، أو مش معلنة." },
+    { key: "mega", label: "أحداث مصر", sections: ["event-eg"], icon: "cal", desc: "أكبر الفعاليات والمؤتمرات والمعارض اللي بتتعمل في مصر، والرسوم على كل كارت." }
   ];
   var FIELDS = ["طبي", "هندسي", "ذكاء اصطناعي", "ريادة أعمال", "قانون", "زراعة", "فنون", "تعليم", "أخرى"];
   var KIND_LABEL = { comp: "مسابقة", course: "كورس", volunteer: "تطوع", event: "فعالية", conf: "مؤتمر", online: "أونلاين" };
@@ -149,6 +151,7 @@
     var arr = openOpps();
     var c = CATS.filter(function (x) { return x.key === catKey; })[0];
     if (c && c.kinds) arr = arr.filter(function (o) { return c.kinds.indexOf(o.kind) >= 0; });
+    if (c && c.sections) arr = arr.filter(function (o) { return o.sections && o.sections.indexOf(c.sections[0]) >= 0; });
     if (filterCount()) {
       var fs = Object.keys(state.fields);
       if (fs.length) arr = arr.filter(function (o) { return fs.indexOf(o.field) >= 0; });
@@ -418,7 +421,10 @@
         '<p>اختار القسم اللي يهمك، وهتلاقي الفرص المفتوحة فيه مرتبة بالأحدث.</p></div>' +
       '<div class="section-list">' +
         CATS.filter(function (c) { return c.key !== "all"; }).map(function (c) {
-          var n = open.filter(function (o) { return c.kinds.indexOf(o.kind) >= 0; }).length;
+          var n = open.filter(function (o) {
+            if (c.sections) return o.sections && o.sections.indexOf(c.sections[0]) >= 0;
+            return c.kinds && c.kinds.indexOf(o.kind) >= 0;
+          }).length;
           return '<a class="section-row" href="#/c/' + c.key + '">' +
             '<span class="sq">' + ic(c.icon, 21) + '</span>' +
             '<span class="tx"><b>' + c.label + '</b><span>' + c.desc + '</span></span>' +
