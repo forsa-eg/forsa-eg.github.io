@@ -770,7 +770,7 @@
 الشروط بالإنجليزي: Auditing is free; the certificate is optional and paid
 ملاحظة: أكثر من 4700 كورس من جامعات زي هارفارد وMIT وبيركلي، وتقدر تحضر أي كورس مجانًا وتدفع بس لو عايز الشهادة.
 ملاحظة بالإنجليزي: Over 4,700 courses from universities such as Harvard, MIT and Berkeley. Audit any course free and pay only if you want the certificate.
-الرسوم: مش معلن من المنظم
+الرسوم: الاستماع مجاني، والشهادة الرسمية بفلوس
 الكود: edx-learn
 
 
@@ -792,7 +792,7 @@
 الشروط بالإنجليزي: Free access for the course duration; the certificate is optional and paid
 ملاحظة: كورسات قصيرة من جامعات ومؤسسات بريطانية في الصحة والبيزنس والتقنية والاستدامة.
 ملاحظة بالإنجليزي: Short courses from UK universities and institutions in health, business, technology and sustainability.
-الرسوم: مش معلن من المنظم
+الرسوم: الوصول المحدود مجاني، والشهادة بتحتاج ترقية بفلوس
 الكود: futurelearn
 
 
@@ -885,7 +885,7 @@
 
 
 ---
-العنوان: Alison: كورسات مجانية بالشهادة في مهارات العمل
+العنوان: Alison: كورسات مجانية في مهارات العمل، والشهادة بفلوس اختيارية
 العنوان بالإنجليزي: Alison: free workplace-skills courses
 الجهة: Alison
 الجهة بالإنجليزي: Alison
@@ -902,7 +902,7 @@
 الشروط بالإنجليزي: Courses are free; the printed certificate is optional and paid
 ملاحظة: كورسات قصيرة في اللغة الإنجليزية والمحاسبة وإدارة المشاريع والتقنية، باختبار في آخر كل كورس.
 ملاحظة بالإنجليزي: Short courses in English, accounting, project management and technology, each with an end-of-course test.
-الرسوم: مش معلن من المنظم
+الرسوم: التعلم مجاني بالكامل، والشهادة بفلوس اختيارية
 الكود: alison
 
 
@@ -1034,7 +1034,7 @@
 الشروط بالإنجليزي: Full free courses are available; the paid plan is optional
 ملاحظة: كورسات تفاعلية في بايثون وجافاسكريبت وSQL، بتكتب كود في المتصفح على طول.
 ملاحظة بالإنجليزي: Interactive courses in Python, JavaScript and SQL where you write code right in the browser.
-الرسوم: مش معلن من المنظم
+الرسوم: فيه خطة مجانية، والخطة المدفوعة من 14.99 دولار في الشهر
 الكود: codecademy-free
 
 
@@ -1078,7 +1078,7 @@
 الشروط بالإنجليزي: Auditing lectures is free; the certificate or graded work is optional and paid
 ملاحظة: كورسات من جامعات وشركات زي جوجل وIBM وستانفورد، وتقدر تحضر أي كورس مجانًا بنظام الاستماع.
 ملاحظة بالإنجليزي: Courses from universities and companies such as Google, IBM and Stanford. You can audit most courses free.
-الرسوم: مش معلن من المنظم
+الرسوم: التعلم مجاني بالاستماع، والشهادة بفلوس اختيارية
 الكود: coursera-audit
 
 
@@ -3667,7 +3667,7 @@
 الموقع الرسمي: https://nptel.ac.in/
 الشروط: مفتوح لأي حد في أي دولة، مفيش شروط قبول، والتسجيل بسيط بالاسم والإيميل.
 ملاحظة: التعلم مجاني بالكامل وفيه امتحان اختياري برسوم لو عايز شهادة معتمدة من IIT. 2027 كورس تقريبًا في الهندسة وعلوم الحاسب والإدارة، بفيديوهات ومحاضرات مكتوبة.
-الرسوم: مش معلن من المنظم
+الرسوم: الكورس مجاني، والامتحان والشهادة بفلوس
 الكود: nptel-free-courses
 
 
