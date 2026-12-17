@@ -968,7 +968,7 @@
 الشروط بالإنجليزي: Completely free; the certificate is optional and paid
 ملاحظة: كورسات جامعية بالعربي في البرمجة والتصميم والعلوم والإدارة، بمواد فيديو وملفات واختبارات.
 ملاحظة بالإنجليزي: Arabic university-level courses in programming, design, science and management, with videos, files and quizzes.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: rwaq
 
 
@@ -1772,7 +1772,7 @@
 الشروط بالإنجليزي: Free with a free account; the paid certificate is optional
 ملاحظة: مسارات في MongoDB وتصميم قواعد البيانات والتجميع والبحث، مناسبة لأي حد بيتعلم باك إند.
 ملاحظة بالإنجليزي: Paths in MongoDB, data modelling, aggregation and search. Good for anyone learning backend development.
-الرسوم: مش معلن من المنظم
+الرسوم: الكورسات مجانية، وامتحان الشهادة بـ150 دولار (خصم 50% بعد مسار التعلم، ومجاني لحاملي GitHub Student Pack)
 الكود: mongodb-university
 
 
@@ -1816,7 +1816,7 @@
 الشروط بالإنجليزي: Free courses are available; paid certifications are optional
 ملاحظة: كورسات مجانية في لينكس والكوبرنيتس والكلاود والأمن مفتوح المصدر، وهي أساس قوي لأي شغل DevOps.
 ملاحظة بالإنجليزي: Free courses in Linux, Kubernetes, cloud and open source security. A strong base for DevOps work.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: linux-foundation-free
 
 
@@ -3649,7 +3649,7 @@
 الموقع الرسمي: https://maharatech.gov.eg/
 الشروط: مفتوح لأي حد، والتسجيل بحساب مجاني على المنصة.
 ملاحظة: منصة حكومية تابعة لمعهد تكنولوجيا المعلومات، وفيها مسارات زي AI Talents Hub وMERN Stack وPalo Alto Initiative وبرنامج قانون وتكنولوجيا، وكلها بالعربي.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: maharatech-platform
 
 
