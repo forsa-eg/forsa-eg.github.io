@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aec-rick-merluzzi-student-design-competition-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:آخر موعد: مسابقة Rick Merluzzi الدولية لتصميم قطاعات الألمنيوم للطلاب 2027
+DESCRIPTION:مسابقة Rick Merluzzi الدولية لتصميم قطاعات الألمنيوم للطلاب 2027\nالجهة: Aluminum Extruders Council وET Foundation\nالتقديم: mailto:mail@ETFoundation.org\nhttps://forsa-eg.github.io/o/aec-rick-merluzzi-student-design-competition-2027.html
+URL:https://forsa-eg.github.io/o/aec-rick-merluzzi-student-design-competition-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: مسابقة Rick Merluzzi الدولية لتصميم قطاعات الألمنيوم للطلاب 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
