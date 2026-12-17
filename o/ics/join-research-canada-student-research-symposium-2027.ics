@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Forsa//Free Opportunities//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:join-research-canada-student-research-symposium-2027@forsa-eg.github.io
+DTSTAMP:20261216T160000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:آخر موعد: الملتقى المجاني لأبحاث الطلاب من Join Research Canada، أونلاين أو في تورنتو 2027
+DESCRIPTION:الملتقى المجاني لأبحاث الطلاب من Join Research Canada، أونلاين أو في تورنتو 2027\nالجهة: Join Research Canada في معهد Fields\nالتقديم: https://joinresearch.ca/symposium#claim\nhttps://forsa-eg.github.io/o/join-research-canada-student-research-symposium-2027.html
+URL:https://forsa-eg.github.io/o/join-research-canada-student-research-symposium-2027.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:آخر موعد بكرة: الملتقى المجاني لأبحاث الطلاب من Join Research Canada، أونلاين أو في تورنتو 2027
+END:VALARM
+END:VEVENT
+END:VCALENDAR
