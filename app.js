@@ -284,11 +284,8 @@
 
   /* ---------- card ---------- */
   function feeShort(o) {
-    var f = String(o.fee || "").trim();
-    if (!f) return "";
-    if (f.indexOf("منحة") >= 0) return "منحة كاملة";
-    if (f.indexOf("شهادة") >= 0 && f.indexOf("مدفوع") >= 0) return "شهادة اختيارية";
-    if (f.indexOf("مجاني") >= 0) return "";
+    var c = String(o.cost || "").trim();
+    if (c === "unknown") return "الرسوم مش معلنة";
     return "";
   }
   function feeTag(o) {
