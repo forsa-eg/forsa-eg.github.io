@@ -858,7 +858,7 @@
 الشروط بالإنجليزي: Completely free with free certifications
 ملاحظة: كورسات في التسويق الرقمي والمحتوى والسوشيال ميديا وخدمة العملاء، وكل كورس بيخلص بشهادة تتحط على لينكدإن.
 ملاحظة بالإنجليزي: Courses in digital marketing, content, social media and customer service, each ending with a certificate you can add to LinkedIn.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: hubspot-academy
 
 
@@ -880,7 +880,7 @@
 الشروط بالإنجليزي: Fully free courses are available; the paid subscription is optional for advanced labs
 ملاحظة: أساسيات السحابة والأمن وقواعد البيانات والذكاء الاصطناعي على AWS، مناسبة لأول خطوة في مجال الكلاود.
 ملاحظة بالإنجليزي: Cloud fundamentals, security, databases and AI on AWS. A good first step into cloud work.
-الرسوم: مش معلن من المنظم
+الرسوم: فيه حساب مجاني، والاشتراك المدفوع من 29 دولار في الشهر (449 في السنة)
 الكود: aws-skill-builder
 
 
@@ -946,7 +946,7 @@
 الشروط بالإنجليزي: Completely free, with free certificates
 ملاحظة: دورات بالعربي في المهارات المهنية والبرمجة والريادة وإدارة المشاريع، وكلها مجانية بشهادات.
 ملاحظة بالإنجليزي: Arabic courses in professional skills, programming, entrepreneurship and project management, all free with certificates.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: edraak
 
 
@@ -1572,7 +1572,7 @@
 الشروط بالإنجليزي: Completely free; certificates are optional
 ملاحظة: كورسات جامعية في البرمجة وقواعد البيانات والأمن والذكاء الاصطناعي، بالإنجليزي والألماني، من معهد ألماني معروف.
 ملاحظة بالإنجليزي: University-level courses in programming, databases, security and AI, in English and German, from a well-known German institute.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: openhpi
 
 
@@ -2127,7 +2127,7 @@
 الشروط بالإنجليزي: Free courses are available; the paid plan is optional
 ملاحظة: طريقة مختلفة للتعلم: بتوقف الفيديو وتعدّل الكود بنفسك جواه، وده أسرع في التثبيت من المشاهدة العادية.
 ملاحظة بالإنجليزي: A different way to learn: pause the video and edit the code inside it, which sticks faster than passive watching.
-الرسوم: مش معلن من المنظم
+الرسوم: فيه خطة مجانية محدودة، والكورسات الكاملة والشهادة في خطة Pro بـ294 دولار في السنة
 الكود: scrimba
 
 
