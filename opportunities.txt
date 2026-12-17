@@ -222,7 +222,7 @@
 الموقع الرسمي: https://www.open.edu/openlearn/free-courses
 ملاحظة: مئات الكورسات المجانية، أكبرها في العلوم والرياضيات والتكنولوجيا، وبعضها بشارة رقمية. الكورسات بالإنجليزية.
 ملاحظة بالإنجليزي: Hundreds of free courses, the largest group in science, maths and technology, and some carry a digital badge. The courses are in English.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: openlearn
 
 
@@ -550,7 +550,7 @@
 الشروط بالإنجليزي: Open to everyone and completely free; the official edX certificate is optional and paid
 ملاحظة: أشهر كورس مقدمة لعلوم الحاسب في العالم، بمحاضرات وتمارين وتصحيح تلقائي، ومناسب لو مبتدئ تمامًا.
 ملاحظة بالإنجليزي: The best-known introduction to computer science, with lectures, problem sets and automatic checks. Beginner friendly.
-الرسوم: مش معلن من المنظم
+الرسوم: الكورس مجاني، والشهادة الرسمية من edX بفلوس
 الكود: cs50x-2026
 
 
@@ -2016,7 +2016,7 @@
 الشروط بالإنجليزي: Completely free; the edX certificate is optional and paid
 ملاحظة: كورس متقدم في خوارزميات البحث والتعلّم الآلي والشبكات العصبية ومعالجة اللغة، بمشاريع برمجية في كل وحدة.
 ملاحظة بالإنجليزي: An advanced course in search, machine learning, neural networks and language, with a programming project in every unit.
-الرسوم: مش معلن من المنظم
+الرسوم: الكورس مجاني، والشهادة الرسمية من edX بفلوس
 الكود: cs50-ai
 
 
@@ -2038,7 +2038,7 @@
 الشروط بالإنجليزي: Completely free; the edX certificate is optional and paid
 ملاحظة: أفضل نقطة بداية لبايثون لو مبتدئ تمامًا: محاضرات قصيرة وتمارين بتتصحح تلقائيًا.
 ملاحظة بالإنجليزي: The best Python starting point for a complete beginner: short lectures with automatically checked exercises.
-الرسوم: مش معلن من المنظم
+الرسوم: الكورس مجاني، والشهادة الرسمية من edX بفلوس
 الكود: cs50-python
 
 
@@ -2215,7 +2215,7 @@
 الشروط بالإنجليزي: Completely free; the edX certificate is optional and paid
 ملاحظة: كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند.
 ملاحظة بالإنجليزي: A full course in SQL, database design and complex queries, a skill any data or backend role asks for.
-الرسوم: مش معلن من المنظم
+الرسوم: الكورس مجاني، والشهادة الرسمية من edX بفلوس
 الكود: cs50-sql
 
 
@@ -2586,7 +2586,7 @@
 الموقع الرسمي: https://datatalks.club/courses/de-zoomcamp
 الشروط: مفتوح لأي حد في أي مكان، مفيش خبرة سابقة مطلوبة، والتسجيل مجاني.
 ملاحظة: مجاني بالكامل وشهادة إتمام للدفعة. Docker وTerraform وdbt وSpark وKafka ومشروع نهائي. 20 ألف مسجل في الدفعة.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: datatalks-de-zoomcamp-2027
 
 
