@@ -743,6 +743,9 @@
   load(function (items) {
     items.forEach(function (o, i) { o._n = i; });
     DATA = items.reverse();          /* newest added first */
+    var SEC = {};
+    (window.FORSA_DATA || []).forEach(function (r) { if (r.sections) SEC[r.code] = r.sections; });
+    DATA.forEach(function (o) { if (SEC[o.code]) o.sections = SEC[o.code]; });
     DATA.forEach(function (o, i) {
       o._n = i;
       o._s = nrm([o.title, o.org, o.field, o.subfield, o.place, o.kindLabel,
