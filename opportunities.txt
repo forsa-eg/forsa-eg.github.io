@@ -243,9 +243,9 @@
 الموقع الرسمي: https://www.hultprize.org/
 الشروط: فرق من 2 إلى 4 أعضاء مسجلين في جامعة، وكل الأعضاء 18 سنة على الأقل بحلول 28 فبراير 2027.
 الشروط بالإنجليزي: Teams of 2 to 4 members enrolled at a university. Every member must be 18 or older by 28 February 2027.
-ملاحظة: أكبر مسابقة شركات ناشئة للطلاب في العالم. التسجيل مجاني.
-ملاحظة بالإنجليزي: The largest student startup competition in the world. Registration is free.
-الرسوم: مش معلن من المنظم
+ملاحظة: أكبر مسابقة شركات ناشئة للطلاب في العالم. مفيش رسوم تقديم خالص، لكن شروط المسابقة بتنص إن كل تكاليف المشاركة، ومنها السفر والأكل والإقامة، على الطالب نفسه. يعني التسجيل مجاني، ومصاريف المشاركة مش مجانية.
+ملاحظة بالإنجليزي: The largest student startup competition in the world. There is no entry fee, but the competition terms make all participation costs, including transport, meals and accommodation, the responsibility of the participant.
+الرسوم: التقديم مجاني، ومصاريف المشاركة على الطالب
 الكود: hult-prize-2027
 
 

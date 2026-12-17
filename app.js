@@ -286,6 +286,7 @@
   function feeShort(o) {
     var f = String(o.fee || "").trim();
     if (f.indexOf("مش معلن") >= 0) return "الرسوم مش معلنة";
+    if (f.indexOf("مصاريف المشاركة") >= 0) return "مصاريف المشاركة على الطالب";
     return "";
   }
   function feeTag(o) {
