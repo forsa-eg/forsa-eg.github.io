@@ -284,8 +284,8 @@
 
   /* ---------- card ---------- */
   function feeShort(o) {
-    var c = String(o.cost || "").trim();
-    if (c === "unknown") return "الرسوم مش معلنة";
+    var f = String(o.fee || "").trim();
+    if (f.indexOf("مش معلن") >= 0) return "الرسوم مش معلنة";
     return "";
   }
   function feeTag(o) {
