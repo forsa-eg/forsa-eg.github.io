@@ -18,7 +18,7 @@
   var CATS = [
     { key: "all", label: "الكل", kinds: null },
     { key: "competitions", label: "مسابقات", kinds: ["comp"], icon: "trophy", desc: "هاكاثونات ومسابقات بجوائز وفرص تدريب." },
-    { key: "courses", label: "كورسات", kinds: ["course", "online"], icon: "book", desc: "كورسات مجانية بشهادات من جهات معتمدة." },
+    { key: "courses", label: "كورسات", kinds: ["course", "online"], icon: "book", desc: "كورسات مجانية من جهات معتمدة. الشهادة في بعض المنصات بفلوس، ومكتوبة في كل كارت." },
     { key: "volunteering", label: "تطوع", kinds: ["volunteer"], icon: "users", desc: "فرق تطوعية وتنظيم فعاليات ومبادرات." },
     { key: "events", label: "فعاليات", kinds: ["event", "conf"], icon: "cal", desc: "مؤتمرات ولقاءات ومحاضرات مفتوحة." }
   ];
@@ -473,7 +473,7 @@
       '<ul class="perks">' +
         '<li><span class="tick">' + ic("check", 12) + '</span>تنبيه قبل آخر ميعاد بيومين، عشان متفوّتش فرصة قربت تقفل.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>الفرص مفلترة على اهتمامك.</li>' +
-        '<li><span class="tick">' + ic("check", 12) + '</span>كل الفرص مجانية، ومفيش أي رسوم أو وسطاء.</li>' +
+        '<li><span class="tick">' + ic("check", 12) + '</span>كل فرصة هنا التقديم أو التعلم فيها مجاني، ومفيش وسطاء. وأي تكلفة زيادة، زي الشهادة أو الامتحان، مكتوبة في كارت الفرصة.</li>' +
       '</ul>' +
       '<p class="hint" style="margin:14px 0 0;text-align:center">لو الاستمارة مش بتشتغل عندك، <a href="' + FORM_VIEW + '" target="_blank" rel="noopener noreferrer" style="color:#1D4ED8;font-weight:700">افتحها في تاب جديد</a>.</p>' +
       '</div>';
