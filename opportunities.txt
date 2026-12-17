@@ -704,7 +704,7 @@
 الشروط بالإنجليزي: Completely free; the paid certification exams are optional
 ملاحظة: مسارات كاملة في Azure وعلوم البيانات والذكاء الاصطناعي وأساسيات الأمن، بتمارين عملية على المنصة نفسها.
 ملاحظة بالإنجليزي: Full paths in Azure, data science, AI and security basics, with hands-on exercises on the platform itself.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: microsoft-learn
 
 
@@ -1484,7 +1484,7 @@
 الشروط بالإنجليزي: Completely free with a free Trailhead account
 ملاحظة: مسارات عملية على منصة Salesforce نفسها، وبتحصل على شارات (badges) وبتتعلم مهارات مطلوبة في سوق العمل عن بُعد.
 ملاحظة بالإنجليزي: Hands-on trails on the Salesforce platform itself, earning badges and learning skills the remote job market asks for.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: salesforce-trailhead
 
 
@@ -1528,7 +1528,7 @@
 الشروط بالإنجليزي: Completely free with free completion certificates
 ملاحظة: كورسات في السيو والتسويق بالمحتوى والإعلانات والسوشيال ميديا، بيدرّسها متخصصين من شركات معروفة.
 ملاحظة بالإنجليزي: Courses on SEO, content marketing, ads and social media, taught by specialists from well-known companies.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: semrush-academy
 
 
@@ -1639,7 +1639,7 @@
 الشروط بالإنجليزي: Completely free, no fees
 ملاحظة: مسار أساسيات الأمن السيبراني (FCF) وشهادات مجانية، مناسب كأول خطوة في مجال الأمن.
 ملاحظة بالإنجليزي: The Fundamentals of Cybersecurity path with free certifications. A good first step into security.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: fortinet-free-training
 
 
