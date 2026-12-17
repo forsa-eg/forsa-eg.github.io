@@ -1550,7 +1550,7 @@
 الشروط بالإنجليزي: Free with a free account; digital badges available
 ملاحظة: أكتر من 100 كورس في البيانات والذكاء الاصطناعي والكلاود، مع مشاريع عملية ومسارات كاملة.
 ملاحظة بالإنجليزي: Over 100 courses in data, AI and cloud, with hands-on projects and full learning paths.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: cognitive-class-ibm
 
 
@@ -1750,7 +1750,7 @@
 الشروط بالإنجليزي: Completely free; paid certifications are optional
 ملاحظة: كورسات من الصفر في RPA والذكاء الاصطناعي في الأتمتة، وبتخلص بمشروع عملي.
 ملاحظة بالإنجليزي: Courses from zero in RPA and AI in automation, ending with a hands-on project.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: uipath-academy
 
 
@@ -1794,7 +1794,7 @@
 الشروط بالإنجليزي: Completely free, no fees
 ملاحظة: كورسات عملية في قواعد البيانات الرسومية وCypher وبناء تطبيقات ذكاء اصطناعي على الرسوم البيانية.
 ملاحظة بالإنجليزي: Hands-on courses in graph databases, Cypher, and building AI applications on graphs.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: neo4j-graphacademy
 
 
@@ -1950,7 +1950,7 @@
 الشروط بالإنجليزي: Free courses available with a free account
 ملاحظة: كورسات في Elasticsearch وKibana والمراقبة، مفيدة لأي حد داخل في تحليل البيانات أو الـ Observability.
 ملاحظة بالإنجليزي: Courses in Elasticsearch, Kibana and observability. Useful for anyone moving into data analysis or monitoring.
-الرسوم: مش معلن من المنظم
+الرسوم: مجاني بالكامل
 الكود: elastic-free-training
 
 
