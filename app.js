@@ -458,7 +458,7 @@
     return '<div class="subpage">' +
       '<div class="badge-ic">' + ic("mail", 25) + '</div>' +
       '<h1>خلّينا نبلّغك بالفرص الجديدة</h1>' +
-      '<p class="lede">إيميل كل ٤ أيام بأحدث الفرص المفتوحة اللي تناسب اهتمامك. يوم الجمعة أو لو مفيش فرص مناسبة، يوصلك بدلًا منه إيميل دعوة لمشاركة الموقع.</p>' +
+      '<p class="lede">إيميل واحد كل ٤ أيام بأحدث الفرص المفتوحة اللي تناسب اهتمامك، ومعاه المواعيد النهائية المؤكدة القريبة. لو مفيش فرص مناسبة، يوصلك بدلًا منه إيميل دعوة لمشاركة الموقع. ولو الإيميل الدوري جه يوم الجمعة، الدعوة بتكون جواه.</p>' +
       '<form class="form" id="subForm" novalidate>' +
         '<div class="field"><label for="email">إيميلك</label>' +
           '<input id="email" type="email" inputmode="email" autocomplete="email" placeholder="name@example.com" required></div>' +
@@ -477,7 +477,7 @@
       '<section class="grpband grpband--sub"><p>مستعجل ومش عايز تستنى الإيميل؟ الفرص بتنزل في جروب الواتساب أول بأول.</p>' +
         '<a class="btn-primary" href="' + GROUP + '" target="_blank" rel="noopener noreferrer">انضم لجروب واتساب</a></section>' +
       '<ul class="perks">' +
-        '<li><span class="tick">' + ic("check", 12) + '</span>تنبيه قبل آخر ميعاد بيومين، عشان متفوّتش فرصة قربت تقفل.</li>' +
+        '<li><span class="tick">' + ic("check", 12) + '</span>المواعيد النهائية المؤكدة بتتجمع في الإيميل الدوري.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>الفرص مفلترة على اهتمامك.</li>' +
         '<li><span class="tick">' + ic("check", 12) + '</span>كل فرصة هنا التقديم أو التعلم فيها مجاني، ومفيش وسطاء. وأي تكلفة زيادة، زي الشهادة أو الامتحان، مكتوبة في كارت الفرصة.</li>' +
       '</ul>' +
