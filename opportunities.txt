@@ -14,26 +14,19 @@
 الكود: isf-peds-hack
 ---
 العنوان: هاكاثون الذكاء الاصطناعي في المالية العامة
-العنوان بالإنجليزي: AI in Public Finance Hackathon
 الجهة: وزارة المالية مع وزارة الاتصالات وإيتيدا
-الجهة بالإنجليزي: Ministry of Finance with the Ministry of Communications and ITIDA
 النوع: مسابقة
 المجال: ذكاء اصطناعي
 الشكل: أوفلاين
 المكان: مصر، التفاصيل على موقع المسابقة
-المكان بالإنجليزي: Egypt. Details on the competition site
 الموعد: المواعيد التفصيلية على موقع المسابقة
-الموعد بالإنجليزي: Detailed dates on the competition site
 لينك التقديم: https://impacthackathon.itida.gov.eg/
 الموقع الرسمي: https://impacthackathon.itida.gov.eg/
 الشروط: شركات ناشئة مسجلة قانونيًا في مصر تأسست بعد 2019، أو فرق محترفين من 3 إلى 5 أفراد.
-الشروط بالإنجليزي: Startups legally registered in Egypt and founded after 2019, or professional teams of 3 to 5 people.
-ملاحظة: لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة المسابقة الرسمية. لا أضع تاريخًا غير منشور.
-ملاحظة بالإنجليزي: The official page does not state an application deadline. No date has been inferred.
+ملاحظة: لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة المسابقة الرسمية. لا أضع تاريخًا غير منشور. التقديم قفل 17 ديسمبر 2026 حسب إعلان وزارة المالية.
 الرسوم: مش معلن من المنظم
+آخر ميعاد: 2026-12-17
 الكود: mof-ai-hack
-
-
 ---
 العنوان: Cairo | Claude for Everyone
 العنوان بالإنجليزي: Cairo | Claude for Everyone
