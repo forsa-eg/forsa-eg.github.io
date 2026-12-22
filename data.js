@@ -34,12 +34,13 @@ window.FORSA_DATA = [
 "apply": "https://impacthackathon.itida.gov.eg/",
 "site": "https://impacthackathon.itida.gov.eg/",
 "conditions": "شركات ناشئة مسجلة قانونيًا في مصر تأسست بعد 2019، أو فرق محترفين من 3 إلى 5 أفراد.",
-"note": "لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة المسابقة الرسمية. لا أضع تاريخًا غير منشور.",
+"note": "لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة المسابقة الرسمية. لا أضع تاريخًا غير منشور. التقديم قفل 17 ديسمبر 2026 حسب إعلان وزارة المالية.",
 "note_en": "The official page does not state an application deadline. No date has been inferred.",
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"deadline": "2026-12-17"
 },
 {
 "code": "claude-cairo",
