@@ -30,12 +30,12 @@ window.FORSA_DATA = [
 "title": "هاكاثون الذكاء الاصطناعي في المالية العامة",
 "org": "وزارة المالية مع وزارة الاتصالات وإيتيدا",
 "place": "مصر، التفاصيل على موقع المسابقة",
-"date_text": "المواعيد التفصيلية على موقع المسابقة",
+"date_text": "التقديم قفل 17 ديسمبر 2026",
 "apply": "https://impacthackathon.itida.gov.eg/",
 "site": "https://impacthackathon.itida.gov.eg/",
 "conditions": "شركات ناشئة مسجلة قانونيًا في مصر تأسست بعد 2019، أو فرق محترفين من 3 إلى 5 أفراد.",
-"note": "لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة المسابقة الرسمية. لا أضع تاريخًا غير منشور. التقديم قفل 17 ديسمبر 2026 حسب إعلان وزارة المالية.",
-"note_en": "The official page does not state an application deadline. No date has been inferred.",
+"note": "الموعد النهائي مش معلن على صفحة المسابقة الرسمية؛ التقديم قفل 17 ديسمبر 2026 حسب إعلان وزارة المالية.",
+"note_en": "The official page does not state a deadline; applications closed on 17 December 2026 according to the Ministry of Finance announcement.",
 "cost": "unknown",
 "sections": [
 "gov"
