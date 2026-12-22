@@ -5897,6 +5897,26 @@ window.FORSA_DATA = [
 "sections": [
 "gov"
 ]
+},
+{
+"code": "sprints-sprintup-free",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "مهارات رقمية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "SprintUp من Sprints، 9 مسارات تأسيسية مجانية بشهادة في التقنية والأعمال",
+"org": "Sprints (منصة تدريب تقنية مصرية)",
+"place": "أونلاين بالكامل",
+"date_text": "المسارات مفتوحة على مدار السنة، والتسجيل من المنصة",
+"deadline": null,
+"apply": "https://sprints.ai/en-us/categories-journeys/all-programs/SprintUp",
+"site": "https://sprints.ai/en-us",
+"conditions": "مفتوح لأي حد، والمستوى مبتدئ. الدراسة أونلاين، والمنصة بتقدّر الالتزام بحوالي 10 ساعات في الأسبوع.",
+"note": "تسعة مسارات تأسيسية، كل واحد بشهادة، وكل مسار حوالي 40 ساعة على 3-4 أسابيع: DevOps Foundations، Mobile Development بـFlutter، Cybersecurity Fundamentals، Product Management، Digital Marketing، UI/UX Design، AI and Machine Learning Foundations، Web Development Fundamentals، Introduction to Software Testing. خد بالك: Sprints منصة تجارية وفيها برامج متقدمة برسوم، والمسارات التسعة دي بس هي اللي معلّمة Free على صفحة الكتالوج.",
+"cost": "free_entry_costs_extra",
+"cost_badge": "9 مسارات مجانية؛ باقي برامج المنصة برسوم",
+"cost_source": "https://sprints.ai/en-us/categories-journeys/all-programs/SprintUp — التسعة مسارات كل واحد مكتوب جنبه «Certificate» و«Free» على صفحة الكتالوج؛ الصفحة نفسها بتعرض برامج تانية بأسعار"
 }
 ];
 
