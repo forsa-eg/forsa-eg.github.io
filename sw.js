@@ -8,7 +8,7 @@
      card marked closed or a stale count while online
    - shell assets (styles, app.js, icons) and images: cache first, refresh in
      the background, which is what makes the site open fast and work offline */
-var CACHE = 'forsa-v2026-12-21c10';
+var CACHE = 'forsa-v2026-12-22c11';
 var SHELL = ['/', '/index.html', '/styles.css', '/app.js', '/data.js',
              '/all.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png'];
 var LIVE = ['/data.js', '/all.html', '/opportunities.txt'];
