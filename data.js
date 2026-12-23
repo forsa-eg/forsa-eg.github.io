@@ -2879,7 +2879,7 @@ window.FORSA_DATA = [
 "title": "مبادرة الرواد الرقميون (Digilians)، الدفعة الثالثة",
 "org": "وزارة الاتصالات وتكنولوجيا المعلومات مع الأكاديمية العسكرية المصرية",
 "place": "الأكاديمية العسكرية المصرية (إقامة كاملة)",
-"date_text": "3 برامج: دبلوم مكثف 4 شهور، دبلوم متخصص 9 شهور، وماجستير مهني 12 شهر؛ التسجيل قفل 31 ديسمبر 2026",
+"date_text": "3 برامج: دبلوم مكثف 4 شهور، دبلوم متخصص 9 شهور، وماجستير مهني 12 شهر؛ آخر موعد للتسجيل 31 ديسمبر 2026",
 "deadline": "2026-12-31",
 "apply": "https://digilians.gov.eg/auth/register",
 "site": "https://mcit.gov.eg/ar/Human_Capacity/MCIT/Digilians_Initiative",
@@ -4920,10 +4920,11 @@ window.FORSA_DATA = [
 "note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تركز على جودة الخدمة والضيافة. زر التسجيل يطلب حساب EGTAP؛ لا موعد نهائي منشور.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged، بطاقة الدورة تعرض كلمة مجاناً.",
-"deadline": "2026-12-24",
+"deadline": null,
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-24"
 },
 {
 "code": "egtap-hotel-training-management-2026-12-22",
@@ -4942,10 +4943,11 @@ window.FORSA_DATA = [
 "note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تركز على تحديد الاحتياجات التدريبية وتصميم حقائب التدريب الفندقي وتقييمه. الكتالوج بيعرض بداية الجلسة ونهايتها في 22 ديسمبر 2026، ومفيش جلسة قادمة معلنة لنفس الدورة، فالصف بيتقفل بعد الجلسة.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged، بطاقة الدورة تعرض كلمة مجاناً.",
-"deadline": "2026-12-22",
+"deadline": null,
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-22"
 },
 {
 "code": "egtap-marketing-promotion-2026-12-26",
@@ -4964,10 +4966,11 @@ window.FORSA_DATA = [
 "note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تتناول التسويق التقليدي والرقمي، تحليل السوق، والجمهور المستهدف. زر التسجيل يطلب حساب EGTAP؛ لا موعد نهائي منشور.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged، بطاقة الدورة تعرض كلمة مجاناً.",
-"deadline": "2026-12-26",
+"deadline": null,
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-26"
 },
 {
 "code": "egtap-leadership-2027-01",
@@ -6105,7 +6108,7 @@ window.FORSA_DATA = [
 "org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
 "place": "بث مباشر عبر منصة EGTAP",
 "date_text": "جلسة مباشرة يوم 27 ديسمبر 2026، مدتها ساعتان ومحاضرة واحدة، المستوى عام",
-"deadline": "2026-12-27",
+"deadline": null,
 "apply": "https://egtap.com/signup",
 "site": "https://egtap.com/dashboard/courses/unlogged",
 "conditions": "المستوى عام، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
@@ -6114,7 +6117,8 @@ window.FORSA_DATA = [
 "cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «الحضارة المصرية» معلّمة «مجاناً»، ساعتان، محاضرة واحدة، تبدأ وتنتهي 2026-12-27",
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-27"
 },
 {
 "code": "egtap-preparation-department-basics-2026-12-28",
@@ -6127,7 +6131,7 @@ window.FORSA_DATA = [
 "org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
 "place": "بث مباشر عبر منصة EGTAP",
 "date_text": "جلسة مباشرة يوم 28 ديسمبر 2026، مدتها ساعتان ومحاضرة واحدة، المستوى مبتدئ",
-"deadline": "2026-12-28",
+"deadline": null,
 "apply": "https://egtap.com/signup",
 "site": "https://egtap.com/dashboard/courses/unlogged",
 "conditions": "مستوى مبتدئ، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
@@ -6136,7 +6140,8 @@ window.FORSA_DATA = [
 "cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «مبادئ قسم التجهيز والتحضير» معلّمة «مجاناً»، ساعتان، محاضرة واحدة، تبدأ وتنتهي 2026-12-28",
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-28"
 }
 ];
 

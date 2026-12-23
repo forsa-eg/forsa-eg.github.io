@@ -106,6 +106,11 @@
     if (isNaN(d)) return null;
     return Math.round((d - today()) / 86400000);
   }
+  function sessionPassed(o) {
+    if (!o.session_date) return false;
+    var d = new Date(o.session_date + "T00:00:00");
+    return !isNaN(d) && d < today();
+  }
   function fmtDate(iso) {
     if (!iso) return "";
     var d = new Date(iso + "T00:00:00");
@@ -133,7 +138,7 @@
     var first = String(p).split(/[،,]/)[0].trim();
     return first.length > 22 ? first.slice(0, 22) + "…" : first;
   }
-  function openOpps() { return DATA.filter(function (o) { var d = daysLeft(o); return d === null || d >= 0; }); }
+  function openOpps() { return DATA.filter(function (o) { if (sessionPassed(o)) return false; var d = daysLeft(o); return d === null || d >= 0; }); }
   function sortList(arr, mode) {
     var a = arr.slice();
     if ((mode || state.sort) === "new") a.sort(function (x, y) { return x._n - y._n; });
@@ -180,7 +185,7 @@
     "المكان بالانجليزي": "place_en", "المكان بالإنجليزي": "place_en", "الموعد": "when", "متى": "when",
     "التاريخ": "when", "الموعد بالانجليزي": "when_en", "الموعد بالإنجليزي": "when_en",
     "آخر ميعاد": "deadline", "اخر ميعاد": "deadline", "آخر موعد": "deadline", "اخر موعد": "deadline",
-    "الموعد النهائي": "deadline", "الديدلاين": "deadline", "لينك التقديم": "apply", "رابط التقديم": "apply",
+    "الموعد النهائي": "deadline", "الديدلاين": "deadline", "تاريخ الجلسة": "session_date", "يوم الجلسة": "session_date", "تاريخ الحدث": "session_date", "لينك التقديم": "apply", "رابط التقديم": "apply",
     "التقديم": "apply", "الموقع الرسمي": "official", "الموقع": "official", "اللينك الرسمي": "official",
     "الرابط الرسمي": "official", "الشروط": "conditions", "شروط": "conditions",
     "الشروط بالانجليزي": "conditions_en", "الشروط بالإنجليزي": "conditions_en", "ملاحظة": "note",
@@ -250,7 +255,7 @@
         modeKey: modeKey,
         mode: modeKey === "online" ? "أونلاين" : modeKey === "hybrid" ? "أونلاين وأوفلاين" : "أوفلاين",
         title: f.title, org: f.org || "", place: f.place || "", date_text: f.when || "",
-        deadline: oppDate(f.deadline), apply: f.apply, site: f.official || f.apply,
+        deadline: oppDate(f.deadline), session_date: oppDate(f.session_date), apply: f.apply, site: f.official || f.apply,
         conditions: f.conditions || "", note: f.note || "",
         subfield: f.subfield || "", fee: f.fee || ""
       });
@@ -298,7 +303,7 @@
   }
 
   function card(o) {
-    var u = due(daysLeft(o));
+    var u = (daysLeft(o) === null && o.session_date) ? { text: "الجلسة " + fmtDate(o.session_date), cls: "none" } : due(daysLeft(o));
     return '<div class="cardwrap">' +
       '<a class="card" href="o/' + encodeURIComponent(o.code) + '.html">' +
       '<div class="card-top">' +
