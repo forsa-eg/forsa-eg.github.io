@@ -383,7 +383,7 @@
   /* ---------- screens ---------- */
   function screenHome() {
     var open = openOpps();
-    var soon = sortList(open.filter(function (o) { var d = daysLeft(o); return d !== null && d >= 0 && d <= 7; })).slice(0, 6);
+    var soon = sortList(open.filter(function (o) { var d = daysLeft(o); return d !== null && d >= 0 && d <= 7; }), "soon").slice(0, 6);
     var list = filtered("all");
     var nSoon = open.filter(function (o) { var d = daysLeft(o); return d !== null && d >= 0 && d <= 7; }).length;
     return '<section class="hero">' +
