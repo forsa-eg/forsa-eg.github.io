@@ -444,27 +444,26 @@
 
 
 ---
-العنوان: Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب العرب
+العنوان: Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب، نسخة 2027
 العنوان بالإنجليزي: Rally Egypt 2027, entrepreneurship competition for Arab students
-الجهة: الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري (AAST)، مركز ريادة الأعمال
-الجهة بالإنجليزي: AAST Entrepreneurship Center
+الجهة: Rally Egypt، مسابقة ريادة أعمال للطلاب — التقديم في نسخة 2027 عن طريق مركز الابتكار وريادة الأعمال بجامعة فاروس (PUA) ونوادي Rally بالجامعات
+الجهة بالإنجليزي: Rally Egypt — 2027 season applications via Pharos University (PUA) Innovation & Entrepreneurship Center and university Rally societies
 النوع: مسابقة
 المجال: ريادة أعمال
 الشكل: الاتنين
-المكان: تصفيات أونلاين ونهائيات في مصر
-المكان بالإنجليزي: Online rounds, finals in Egypt
-الموعد: التقديم مفتوح لآخر يناير 2027
-الموعد بالإنجليزي: Applications open until 31 January 2027
-آخر ميعاد: 2027-01-31
-لينك التقديم: https://entrepreneurshiprally.com/apply-now/
-الموقع الرسمي: https://entrepreneurshiprally.com/
-الشروط: فرق من فرد لخمسة أفراد، السن من 18 لـ30 سنة، طلاب أو خريجين، و50% على الأقل من الفريق مسجلين في جامعة عربية بإثبات قيد. مطلوب خطة عمل.
-الشروط بالإنجليزي: Teams of one to five, ages 18 to 30, undergraduates or postgraduates, with at least 50% of the team enrolled at an Arab university and proof of enrolment. A business plan is required.
-ملاحظة: التقديم من صفحة Apply now على الموقع الرسمي.
-ملاحظة بالإنجليزي: Apply through the Apply now page on the official site.
+المكان: تصفيات ومقابلات مع الجامعات، ونهائيات في مصر
+المكان بالإنجليزي: University screening rounds, finals in Egypt
+الموعد: التقديم من 15 نوفمبر 2026 لحد 10 يناير 2027
+الموعد بالإنجليزي: Applications open 15 November 2026 until 10 January 2027
+آخر ميعاد: 2027-01-10
+لينك التقديم: https://www.pua.edu.eg/entrepreneurship/competitions/
+الموقع الرسمي: https://www.pua.edu.eg/entrepreneurship/competitions/
+الشروط: فريق من 2 لـ6 أفراد، ونص الفريق على الأقل طلاب جامعات وعضو واحد على الأقل لسه بيدرس، ونص الفريق على الأقل مصريين. فكرة واحدة لكل مشارك، وممنوع اللي وصلوا للنهائيات في النسخ السابقة. الفكرة لازم تكون نهائية وجاهزة للتنفيذ.
+الشروط بالإنجليزي: Teams of 2 to 6; at least 50% university students with at least one still studying; at least 50% Egyptian; one idea per participant; previous finalists are not eligible; the idea must be final and ready to execute.
+ملاحظة: الاستمارة الرسمية على Google Forms موجودة على صفحة مركز الابتكار بجامعة فاروس، بس بتطلب إذن وصول لحساب جامعي، فالأضمن التقديم من خلال نادي Rally في جامعتك أو التواصل مع مركز الابتكار. الموقع القديم entrepreneurshiprally.com بتاع نسخة 2021 ولسه بيعرض «النهائي في دبي إكسبو 2020»، ومفيهوش أي حاجة عن نسخة 2027، فمش بنعتمد عليه.
+ملاحظة بالإنجليزي: The official Google Form linked from Pharos University's page asks for a university account permission, so applying through your university's Rally society or the center is the safest route. The old site entrepreneurshiprally.com is a 2021 edition shell with no 2027 information.
 الرسوم: مش معلن من المنظم
 الكود: rally-egypt-2027
-
 
 ---
 العنوان: هاكاثون السياحة الذكية والتراث الثقافي 2027
