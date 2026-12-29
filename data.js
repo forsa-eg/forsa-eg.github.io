@@ -6142,6 +6142,25 @@ window.FORSA_DATA = [
 "gov"
 ],
 "session_date": "2026-12-28"
+},
+{
+"code": "succeed-american-way-acc-2027",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "ريادة أعمال",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "Succeed the American Way، برنامج مهارات الأعمال والقيادة وريادة الأعمال",
+"org": "Aspire Consulting International (Aspire Youth) مع المركز الأمريكي بالقاهرة (ACC) والسفارة الأمريكية",
+"place": "المركز الأمريكي بالقاهرة (ACC) والركن الأمريكي بالمعادي",
+"date_text": "3 شهور من يناير لمارس 2027: 8 أيام حضورية من 11 ص لـ4 م، أولها الخميس 14 يناير 2027",
+"deadline": null,
+"apply": "https://forms.gle/a5TsPPogz3e4ANsH9",
+"site": "https://www.linkedin.com/posts/aspireconsultinginternational_ready-to-lead-and-launch-something-of-your-activity-7538897436577185792-hi4I",
+"conditions": "طلاب جامعيين وخريجين حديثًا ومهنيين شباب. البرنامج كله بالإنجليزي. الدخول للمركز الأمريكي من سن 16 سنة ببطاقة رقم قومي أو جواز سفر أو رخصة. مفيش شرط تخصص معلن.",
+"note": "التقديم على فورم جوجل والقبول مستمر (rolling) من غير موعد نهائي معلن، والتأكيد بيوصل للمختارين قبل يوم التدريب بتلات أيام على الأقل. تقدر تحضر أيام منفردة. شهادة حضور لجلسات الشهر، وشهادة إتمام لو حضرت 6 أيام من 9 — والفورم نفسه بيقول 8 أيام في سطر و9 في سطر تاني.",
+"cost": "free",
+"cost_source": "https://www.linkedin.com/posts/aspireconsultinginternational_ready-to-lead-and-launch-something-of-your-activity-7538897436577185792-hi4I — بوست المنظم 16 ديسمبر 2026 بيقول free program؛ وصفحة المركز الأمريكي على موقع السفارة بتقول إن برامج المركز مجانية"
 }
 ];
 
