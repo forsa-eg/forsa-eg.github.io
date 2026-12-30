@@ -4002,9 +4002,10 @@ window.FORSA_DATA = [
 "deadline": "2027-01-02",
 "apply": "https://innovart2027.devpost.com/register?flow%5Bdata%5D%5Bchallenge_id%5D=31108&flow%5Bname%5D=register_for_challenge",
 "site": "https://innovart-hack.com/2027",
-"conditions": "مفتوح للطلاب من أي عمر ومن أي خلفية تقنية. فردي أو فريق. المشروع لازم يجمع الفن بالتقنية، زي لعبة أو تطبيق أو تجربة تفاعلية، وبيتعرض أونلاين في 3 يناير.",
+"conditions": "طلاب من سن 13 سنة أو أكبر (حسب صفحة Devpost)، من أي خلفية تقنية، فردي أو فريق. المشروع لازم يجمع الفن بالتقنية، زي لعبة أو تطبيق أو تجربة تفاعلية، وبيتعرض أونلاين في 3 يناير.",
 "note": "لازم تسجل المشروع على Devpost بحساب، وبعدها تسجل العرض عبر فورم منفصل المنظم بينشره في قناته على Discord، والاتنين قبل 12 ظهرًا بتوقيت شرق أمريكا يوم 2 يناير 2027، اللي هو 7 مساءً بتوقيت مصر. معاد العرض يوم 3 يناير مبدئي وممكن يتظبط على توقيت المشاركين. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "free",
+"cost_source": "https://innovart2027.devpost.com/ — «Event Overview: Format: Fully online · Entry fee: Free · Participation: Individuals and teams · Eligibility: Open to participants of all ages and technical backgrounds»"
 },
 {
 "code": "international-linguistics-challenge-2026-free-qualification",
