@@ -2124,7 +2124,7 @@ window.FORSA_DATA = [
 "apply": "https://cracklehacks.devpost.com/",
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب مدارس من سن 13 سنة، كل الدول، أونلاين.",
-"note": "التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم. الموعد اللي كان معلن قبل كده (30 ديسمبر) اتغيّر: صفحة Devpost بقت بتعرض آخر ميعاد لتسليم المشروعات 3 يناير 2027 الساعة 5 مساءً بتوقيت شرق أمريكا، بينما أيام الهاكاثون نفسها لسه مكتوبة 20–30 ديسمبر 2026.",
+"note": "التسجيل على Devpost. في تعارض في التواريخ: صفحة Devpost بتعرض آخر ميعاد لتسليم المشروعات 3 يناير 2027 الساعة 5 مساءً بتوقيت شرق أمريكا، بينما وصف الفعالية نفسه لسه بيقول إن أيام الهاكاثون 20–30 ديسمبر 2026. الرسوم مش واضحة ومش معلنة على صفحة المنظم.",
 "cost": "unknown",
 "cost_badge": "الرسوم مش معلنة"
 },
@@ -4097,9 +4097,10 @@ window.FORSA_DATA = [
 "apply": "https://innovart2027.devpost.com/register?flow%5Bdata%5D%5Bchallenge_id%5D=31108&flow%5Bname%5D=register_for_challenge",
 "site": "https://innovart-hack.com/2027",
 "conditions": "طلاب من سن 13 سنة أو أكبر (حسب صفحة Devpost)، من أي خلفية تقنية، فردي أو فريق. المشروع لازم يجمع الفن بالتقنية، زي لعبة أو تطبيق أو تجربة تفاعلية، وبيتعرض أونلاين في 3 يناير.",
-"note": "لازم تسجل المشروع على Devpost بحساب، وبعدها تسجل العرض عبر فورم منفصل المنظم بينشره في قناته على Discord، والاتنين قبل 12 ظهرًا بتوقيت شرق أمريكا يوم 2 يناير 2027، اللي هو 7 مساءً بتوقيت مصر. معاد العرض يوم 3 يناير مبدئي وممكن يتظبط على توقيت المشاركين. المنظم مش ناشر رسوم المشاركة.",
+"note": "لازم تسجل المشروع على Devpost بحساب، وبعدها تسجل العرض عبر فورم منفصل المنظم بينشره في قناته على Discord، والاتنين قبل 12 ظهرًا بتوقيت شرق أمريكا يوم 2 يناير 2027، اللي هو 7 مساءً بتوقيت مصر. معاد العرض يوم 3 يناير مبدئي وممكن يتظبط على توقيت المشاركين.",
 "cost": "free",
-"cost_source": "https://innovart2027.devpost.com/ — «Event Overview: Format: Fully online · Entry fee: Free · Participation: Individuals and teams · Eligibility: Open to participants of all ages and technical backgrounds»"
+"cost_source": "https://innovart2027.devpost.com/ — «Event Overview: Format: Fully online · Entry fee: Free · Participation: Individuals and teams · Eligibility: Open to participants of all ages and technical backgrounds»",
+"cost_badge": "مجاني"
 },
 {
 "code": "international-linguistics-challenge-2026-free-qualification",
