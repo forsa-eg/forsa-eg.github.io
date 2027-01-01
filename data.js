@@ -223,7 +223,7 @@ window.FORSA_DATA = [
 "apply": "https://www.hultprize.org/en/register",
 "site": "https://www.hultprize.org/",
 "conditions": "فرق من 2 إلى 4 أعضاء مسجلين في جامعة، وكل الأعضاء 18 سنة على الأقل بحلول 28 فبراير 2027.",
-"note": "أكبر مسابقة شركات ناشئة للطلاب في العالم. مفيش رسوم تقديم خالص، لكن شروط المسابقة بتنص إن كل تكاليف المشاركة، ومنها السفر والأكل والإقامة، على الطالب نفسه. يعني التسجيل مجاني، ومصاريف المشاركة مش مجانية.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "أكبر مسابقة شركات ناشئة للطلاب في العالم. مفيش رسوم تقديم خالص، لكن شروط المسابقة بتنص إن كل تكاليف المشاركة، ومنها السفر والأكل والإقامة، على الطالب نفسه. يعني التسجيل مجاني، ومصاريف المشاركة مش مجانية.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.hultprize.org/terms-and-conditions — \"There is no entry fee. All costs related to participating in the Hult Prize Competition or any other Hult Prize program, including but not limited to transportation, meals, and accommodation, are the responsibility of the Participant.\"",
 "cost_badge": "الدخول مجاني"
@@ -505,7 +505,7 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/x/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مفتوح للكل ومجاني بالكامل، والشهادة الرسمية من edX اختيارية ومدفوعة",
-"note": "أشهر كورس مقدمة لعلوم الحاسب في العالم، بمحاضرات وتمارين وتصحيح تلقائي، ومناسب لو مبتدئ تمامًا.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "أشهر كورس مقدمة لعلوم الحاسب في العالم، بمحاضرات وتمارين وتصحيح تلقائي، ومناسب لو مبتدئ تمامًا. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
 "cost_badge": "الدخول مجاني"
@@ -716,7 +716,7 @@ window.FORSA_DATA = [
 "apply": "https://www.futurelearn.com/subjects",
 "site": "https://www.futurelearn.com/",
 "conditions": "الوصول للكورس مجاني لمدة الكورس، والشهادة اختيارية ومدفوعة",
-"note": "كورسات قصيرة من جامعات ومؤسسات بريطانية في الصحة والبيزنس والتقنية والاستدامة.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورسات قصيرة من جامعات ومؤسسات بريطانية في الصحة والبيزنس والتقنية والاستدامة. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://futurelearn.zendesk.com/hc/en-us/articles/360013709099 — \"If you take a course with the (free) Limited Access option, you won't receive a certificate... you will need to pay to upgrade\".",
 "cost_badge": "الدخول مجاني"
@@ -793,7 +793,7 @@ window.FORSA_DATA = [
 "apply": "https://skillbuilder.aws/",
 "site": "https://aws.amazon.com/training/",
 "conditions": "فيه مسارات مجانية بالكامل، والاشتراك المدفوع اختياري للمعامل المتقدمة",
-"note": "أساسيات السحابة والأمن وقواعد البيانات والذكاء الاصطناعي على AWS، مناسبة لأول خطوة في مجال الكلاود.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "أساسيات السحابة والأمن وقواعد البيانات والذكاء الاصطناعي على AWS، مناسبة لأول خطوة في مجال الكلاود. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://skillbuilder.aws/subscriptions — \"Free account Sign up for free\"، والاشتراك المدفوع 29 دولار في الشهر أو 449 دولار في السنة.",
 "cost_badge": "الدخول مجاني"
@@ -813,7 +813,7 @@ window.FORSA_DATA = [
 "apply": "https://alison.com/courses",
 "site": "https://alison.com/",
 "conditions": "الكورسات مجانية، والشهادة المطبوعة اختيارية ومدفوعة",
-"note": "كورسات قصيرة في اللغة الإنجليزية والمحاسبة وإدارة المشاريع والتقنية، باختبار في آخر كل كورس.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورسات قصيرة في اللغة الإنجليزية والمحاسبة وإدارة المشاريع والتقنية، باختبار في آخر كل كورس. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://helpcenter.alison.com/en/articles/8206417 — \"Learning on Alison is completely free... Certificates and Diplomas are optional paid products.\"",
 "cost_badge": "الدخول مجاني"
@@ -833,7 +833,7 @@ window.FORSA_DATA = [
 "apply": "https://www.cloudskillsboost.google/",
 "site": "https://cloud.google.com/training",
 "conditions": "الكورسات متاحة من غير تكلفة، وبعض المعامل بتستهلك كريدت شهري",
-"note": "كورسات ومسارات في الذكاء الاصطناعي التوليدي وGemini وتحليل البيانات على جوجل كلاود.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورسات ومسارات في الذكاء الاصطناعي التوليدي وGemini وتحليل البيانات على جوجل كلاود. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://cloud.google.com/training — \"Experience the full learning catalog at no cost ... claim 35 monthly learning credits at no cost\"",
 "cost_badge": "الدخول مجاني"
@@ -929,7 +929,7 @@ window.FORSA_DATA = [
 "apply": "https://www.codecademy.com/catalog",
 "site": "https://www.codecademy.com/",
 "conditions": "فيه كورسات مجانية كاملة، والخطة المدفوعة اختيارية",
-"note": "كورسات تفاعلية في بايثون وجافاسكريبت وSQL، بتكتب كود في المتصفح على طول.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورسات تفاعلية في بايثون وجافاسكريبت وSQL، بتكتب كود في المتصفح على طول. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.codecademy.com/pricing — Basic \"$0 Always free\"؛ Plus 14.99 دولار شهريًا (سنوي)، Pro 19.99 دولار شهريًا (سنوي).",
 "cost_badge": "الدخول مجاني"
@@ -968,7 +968,7 @@ window.FORSA_DATA = [
 "apply": "https://www.coursera.org/courses",
 "site": "https://www.coursera.org/",
 "conditions": "الاستماع للمحاضرات مجاني، والشهادة أو التصحيح المدفوع اختياري",
-"note": "كورسات من جامعات وشركات زي جوجل وIBM وستانفورد، وتقدر تحضر أي كورس مجانًا بنظام الاستماع.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورسات من جامعات وشركات زي جوجل وIBM وستانفورد، وتقدر تحضر أي كورس مجانًا بنظام الاستماع. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.coursera.support/s/article/learner-000001306 — \"You will not be able to receive a certificate\" على وضع المعاينة المجاني، والشهادة بتتاخد بدفع لمرة واحدة.",
 "cost_badge": "الدخول مجاني"
@@ -1579,7 +1579,7 @@ window.FORSA_DATA = [
 "apply": "https://learn.mongodb.com/",
 "site": "https://www.mongodb.com/",
 "conditions": "مجاني بحساب مجاني، والشهادة المدفوعة اختيارية",
-"note": "مسارات في MongoDB وتصميم قواعد البيانات والتجميع والبحث، مناسبة لأي حد بيتعلم باك إند.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "مسارات في MongoDB وتصميم قواعد البيانات والتجميع والبحث، مناسبة لأي حد بيتعلم باك إند. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://10geneducation.zendesk.com/hc/en-us/articles/42060704641933 — \"MongoDB University certification exams typically cost $150 USD. However, completing a learning path can provide 50% off, and verified students or educators can get the exam for free through the GitHub Student Developer Pack.\"",
 "cost_badge": "الدخول مجاني"
@@ -1675,7 +1675,7 @@ window.FORSA_DATA = [
 "apply": "https://kodekloud.com/free-courses/",
 "site": "https://kodekloud.com/",
 "conditions": "فيه كورسات مجانية بحساب مجاني، والخطة المدفوعة اختيارية",
-"note": "كورسات في لينكس ودوكر وكوبرنيتس وTerraform بمعامل عملية، من أفضل اللي بيبدأ بيه في DevOps.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورسات في لينكس ودوكر وكوبرنيتس وTerraform بمعامل عملية، من أفضل اللي بيبدأ بيه في DevOps. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://support.kodekloud.com/what-does-free-plan-offers — \"You can get started with KodeKloud for free ... Free members can access all courses marked as Free\"",
 "cost_badge": "الدخول مجاني"
@@ -1790,7 +1790,7 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/ai/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة",
-"note": "كورس متقدم في خوارزميات البحث والتعلّم الآلي والشبكات العصبية ومعالجة اللغة، بمشاريع برمجية في كل وحدة.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورس متقدم في خوارزميات البحث والتعلّم الآلي والشبكات العصبية ومعالجة اللغة، بمشاريع برمجية في كل وحدة. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
 "cost_badge": "الدخول مجاني"
@@ -1810,7 +1810,7 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/python/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة",
-"note": "أفضل نقطة بداية لبايثون لو مبتدئ تمامًا: محاضرات قصيرة وتمارين بتتصحح تلقائيًا.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "أفضل نقطة بداية لبايثون لو مبتدئ تمامًا: محاضرات قصيرة وتمارين بتتصحح تلقائيًا. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
 "cost_badge": "الدخول مجاني"
@@ -1849,7 +1849,7 @@ window.FORSA_DATA = [
 "apply": "https://www.databricks.com/learn/training/home",
 "site": "https://www.databricks.com/",
 "conditions": "فيه كورسات مجانية بالكامل، والشهادات المدفوعة اختيارية",
-"note": "تدريب على Apache Spark وهندسة البيانات والذكاء الاصطناعي على منصة Databricks، ودي من أهم مهارات سوق البيانات حاليًا.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "تدريب على Apache Spark وهندسة البيانات والذكاء الاصطناعي على منصة Databricks، ودي من أهم مهارات سوق البيانات حاليًا. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.databricks.com/learn/training/certification — \"Get up to speed ... by taking this free on-demand training\" + الشهادات: \"Certifications are proctored exams that cost $200\"",
 "cost_badge": "الدخول مجاني"
@@ -1869,7 +1869,7 @@ window.FORSA_DATA = [
 "apply": "https://www.w3schools.com/",
 "site": "https://www.w3schools.com/",
 "conditions": "مجاني بالكامل، والشهادة المدفوعة اختيارية",
-"note": "مرجع ودروس في HTML وCSS وجافاسكريبت وSQL وبايثون، بمحرر تجرب فيه الكود في المتصفح على طول.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "مرجع ودروس في HTML وCSS وجافاسكريبت وSQL وبايثون، بمحرر تجرب فيه الكود في المتصفح على طول. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.w3schools.com/cert/ — \"Every course includes the exam and your certificate ... $95\" و\"W3Schools Full Access Every course and exam · $499 once\"",
 "cost_badge": "الدخول مجاني"
@@ -1889,7 +1889,7 @@ window.FORSA_DATA = [
 "apply": "https://scrimba.com/",
 "site": "https://scrimba.com/",
 "conditions": "فيه كورسات مجانية، والخطة المدفوعة اختيارية",
-"note": "طريقة مختلفة للتعلم: بتوقف الفيديو وتعدّل الكود بنفسك جواه، وده أسرع في التثبيت من المشاهدة العادية.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "طريقة مختلفة للتعلم: بتوقف الفيديو وتعدّل الكود بنفسك جواه، وده أسرع في التثبيت من المشاهدة العادية. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://scrimba.helpscoutdocs.com/article/73-whats-the-difference-between-pro-and-free — الخطة المجانية \"a limited selection of courses ... up to 3 interactive challenges\"، و\"Course certificates\" في خطة Pro المدفوعة (294 دولار في السنة).",
 "cost_badge": "الدخول مجاني"
@@ -1966,7 +1966,7 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/sql/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة",
-"note": "كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند. الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
 "cost_badge": "الدخول مجاني"
@@ -4794,7 +4794,7 @@ window.FORSA_DATA = [
 "apply": "https://careers.unesco.org/content/Internship-Programme/",
 "site": "https://careers.unesco.org/content/Internship-Programme/",
 "conditions": "سن 20 سنة على الأقل، وسنة تالتة أو أخيرة بكالوريوس أو ماجستير/دكتوراه أو خريج خلال 12 شهر، وإتقان إنجليزي أو فرنسي.",
-"note": "التدريب نفسه غير مدفوع: اليونسكو مش بتدفع أي مقابل مادي، والسفر والتأمين الصحي على المتدرب. التقديم أونلاين ومجاني. لينك البطاقة بيوصّل لصفحة البرنامج العامة (بورصة مرشحين بتفضل 6 شهور)، مش لإعلان تدريب محدد.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "التدريب نفسه غير مدفوع: اليونسكو مش بتدفع أي مقابل مادي، والسفر والتأمين الصحي على المتدرب. التقديم أونلاين ومجاني. لينك البطاقة بيوصّل لصفحة البرنامج العامة (بورصة مرشحين بتفضل 6 شهور)، مش لإعلان تدريب محدد.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://careers.unesco.org/job/Multiple-INTERNSHIP-All-SectorsBureaus/1331682557/ — \"UNESCO does not remunerate interns. There is no compensation, financial or otherwise\" و\"Travel: You must arrange and finance your travel\"",
 "cost_badge": "التقديم مجاني، والتدريب نفسه من غير راتب"
@@ -5165,7 +5165,7 @@ window.FORSA_DATA = [
 "apply": "https://www.unwomen.org/en/about-us/employment/internship-programme",
 "site": "https://www.unwomen.org/en/about-us/employment/internship-programme",
 "conditions": "طالبة أو طالب في آخر سنة أو خريج حديث في مجالات زي الاتصال والسياسات والبحث والبرامج والمالية وتكنولوجيا المعلومات.",
-"note": "UN Women مش بتدفع مقابل مادي للتدريب، بس ممكن تصرف بدل بسيط للمصاريف اليومية لو المتدرب مش مدعوم من جهة تانية. التقديم مجاني.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "UN Women مش بتدفع مقابل مادي للتدريب، بس ممكن تصرف بدل بسيط للمصاريف اليومية لو المتدرب مش مدعوم من جهة تانية. التقديم مجاني.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.unwomen.org/en/about-us/employment/internship-programme — \"Interns are not financially remunerated by UN Women for their work but may receive a stipend to help cover basic daily expenses related to the internship\"",
 "cost_badge": "التقديم مجاني، والتكاليف الإضافية على المتدرب"
@@ -5335,7 +5335,7 @@ window.FORSA_DATA = [
 "apply": "https://jobs.ilo.org/content/Internships/",
 "site": "https://jobs.ilo.org/content/Internships/",
 "conditions": "طلبة دراسات عليا أو خريجين في مجالات العمل والسياسات والاقتصاد والقانون.",
-"note": "التقديم لسه مفتوحش — يفتح في أبريل 2027. لو المتدرب مش مدعوم من جامعة أو جهة، ILO بتدفع بدل بسيط لمصاريف المعيشة، وتكاليف السفر والتأشيرة على المتدرب.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "التقديم لسه مفتوحش — يفتح في أبريل 2027. لو المتدرب مش مدعوم من جامعة أو جهة، ILO بتدفع بدل بسيط لمصاريف المعيشة، وتكاليف السفر والتأشيرة على المتدرب.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://jobs.ilo.org/content/Internships/ — \"The ILO opens the Internship Roster, which is a call for applications, twice a year, normally in April and October\" و\"In case an intern is not supported by an institution..., a stipend to cover basic subsistence costs is paid by the ILO\"",
 "annual": true,
@@ -5879,12 +5879,12 @@ window.FORSA_DATA = [
 "title": "منحة Stipendium Hungaricum 2027/2028، دراسة كاملة في المجر",
 "org": "حكومة المجر — Tempus Public Foundation، عن طريق الإدارة المركزية للبعثات بوزارة التعليم العالي",
 "place": "جامعات المجر",
-"date_text": "التقديم لحد 15 يناير 2027، 14:00 بتوقيت وسط أوروبا (15:00 بتوقيت القاهرة)، والدراسة تبدأ سبتمبر 2027",
-"deadline": "2027-01-15",
-"apply": "https://stipendiumhungaricum.hu/apply/",
+"date_text": "التقديم لحد 1 فبراير 2027، 14:00 بتوقيت وسط أوروبا (15:00 بتوقيت القاهرة)، والدراسة تبدأ سبتمبر 2027",
+"deadline": "2027-02-01",
+"apply": "https://apply.stipendiumhungaricum.hu/",
 "site": "https://stipendiumhungaricum.hu/",
 "conditions": "مصر مدرجة كدولة مرسلة في دليل 2027/2028؛ التقديم على البكالوريوس والماجستير والدكتوراه حسب قائمة البرامج المتاحة لشريك الإرسال.",
-"note": "المنحة بتغطي الرسوم الدراسية بالكامل، مع مخصص شهري ومساهمة في الإقامة وتأمين طبي. نداء التقديم نفسه بينص إن الدعم مش بيغطي كل تكاليف المعيشة، فالمعيشة مدعومة جزئيًا. التقديم على دفعة 2027/2028 فتح 14 ديسمبر 2026، والطلب بيتبعت لـTempus Public Foundation ولشريك الإرسال المصري.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "المنحة بتغطي الرسوم الدراسية بالكامل، مع مخصص شهري ومساهمة في الإقامة وتأمين طبي. نداء التقديم نفسه بينص إن الدعم مش بيغطي كل تكاليف المعيشة، فالمعيشة مدعومة جزئيًا. التقديم على دفعة 2027/2028 فتح 14 ديسمبر 2026، والطلب بيتبعت لـTempus Public Foundation ولشريك الإرسال المصري. الموعد الرسمي اتقدّم من 15 يناير لـ1 فبراير 2027 (إعلان Tempus Public Foundation في 22 ديسمبر 2026)، ومنصة التقديم شغالة.",
 "cost": "free_entry_costs_extra",
 "cost_badge": "الدراسة بلا رسوم، وتكاليف المعيشة مدعومة جزئيًا",
 "cost_source": "https://stipendiumhungaricum.hu/apply/ — نداء 2027/2028: إعفاء من الرسوم الدراسية، مخصص شهري، مساهمة في الإقامة، تأمين طبي، مع نص صريح إن الدعم لا يغطي كامل تكاليف المعيشة",
@@ -5968,7 +5968,7 @@ window.FORSA_DATA = [
 "apply": "https://www.rctws-eg.com/student-registration-page-2/?redirect_to=https://www.rctws-eg.com/courses/wastewater-treatment-reuse/&enrol_course_id=415",
 "site": "https://www.rctws-eg.com/courses/wastewater-treatment-reuse/",
 "conditions": "كل المستويات؛ الجمهور المذكور مهندسون ومسؤولون في المجال. المحتوى بالإنجليزية، وشهادة إكمال.",
-"note": "الصف ده بيغطي المحتوى الذاتي المجاني بس: 5 ساعات، متاح من غير موعد، وشهادة إكمال. الجلسات الحية بتتسجل بشكل منفصل عن الكورس وليها رسومها المعلنة على صفحة الكورس، ومش جزء من الصف ده.الشهادة أو التكلفة الإضافية مش داخلة.",
+"note": "الصف ده بيغطي المحتوى الذاتي المجاني بس: 5 ساعات، متاح من غير موعد، وشهادة إكمال. الجلسات الحية بتتسجل بشكل منفصل عن الكورس وليها رسومها المعلنة على صفحة الكورس، ومش جزء من الصف ده.",
 "cost": "free_entry_costs_extra",
 "cost_badge": "المحتوى الذاتي مجاني",
 "cost_source": "https://www.rctws-eg.com/courses/wastewater-treatment-reuse/ — «Free access this course» و«Free - All Levels - 5 hours Duration - Certificate of completion»",
