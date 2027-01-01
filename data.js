@@ -18,7 +18,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "mof-ai-hack",
@@ -30,16 +31,18 @@ window.FORSA_DATA = [
 "title": "هاكاثون الذكاء الاصطناعي في المالية العامة",
 "org": "وزارة المالية مع وزارة الاتصالات وإيتيدا",
 "place": "مصر، التفاصيل على موقع المسابقة",
-"date_text": "المواعيد التفصيلية على موقع المسابقة",
+"date_text": "التقديم قفل 17 ديسمبر 2026",
 "apply": "https://impacthackathon.itida.gov.eg/",
 "site": "https://impacthackathon.itida.gov.eg/",
 "conditions": "شركات ناشئة مسجلة قانونيًا في مصر تأسست بعد 2019، أو فرق محترفين من 3 إلى 5 أفراد.",
-"note": "لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة المسابقة الرسمية. لا أضع تاريخًا غير منشور.",
-"note_en": "The official page does not state an application deadline. No date has been inferred.",
+"note": "الموعد النهائي مش معلن على صفحة المسابقة الرسمية؛ التقديم قفل 17 ديسمبر 2026 حسب إعلان وزارة المالية.",
+"note_en": "The official page does not state a deadline; applications closed on 17 December 2026 according to the Ministry of Finance announcement.",
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"deadline": "2026-12-17",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "claude-cairo",
@@ -101,7 +104,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "itida-gigs",
@@ -122,7 +126,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "fao-elearning",
@@ -218,9 +223,10 @@ window.FORSA_DATA = [
 "apply": "https://www.hultprize.org/en/register",
 "site": "https://www.hultprize.org/",
 "conditions": "فرق من 2 إلى 4 أعضاء مسجلين في جامعة، وكل الأعضاء 18 سنة على الأقل بحلول 28 فبراير 2027.",
-"note": "أكبر مسابقة شركات ناشئة للطلاب في العالم. مفيش رسوم تقديم خالص، لكن شروط المسابقة بتنص إن كل تكاليف المشاركة، ومنها السفر والأكل والإقامة، على الطالب نفسه. يعني التسجيل مجاني، ومصاريف المشاركة مش مجانية.",
+"note": "أكبر مسابقة شركات ناشئة للطلاب في العالم. مفيش رسوم تقديم خالص، لكن شروط المسابقة بتنص إن كل تكاليف المشاركة، ومنها السفر والأكل والإقامة، على الطالب نفسه. يعني التسجيل مجاني، ومصاريف المشاركة مش مجانية.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://www.hultprize.org/terms-and-conditions — \"There is no entry fee. All costs related to participating in the Hult Prize Competition or any other Hult Prize program, including but not limited to transportation, meals, and accommodation, are the responsibility of the Participant.\""
+"cost_source": "https://www.hultprize.org/terms-and-conditions — \"There is no entry fee. All costs related to participating in the Hult Prize Competition or any other Hult Prize program, including but not limited to transportation, meals, and accommodation, are the responsibility of the Participant.\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "pgday-egypt-2027",
@@ -263,7 +269,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "red-crescent",
@@ -281,7 +288,8 @@ window.FORSA_DATA = [
 "site": "https://egyptianrc.org/ar/volunteer",
 "conditions": "16 سنة أو أكثر. مفيش شرط تخصص دراسي.",
 "note": "شهادة تطوع معترف بها في معظم الدول، ومنصة تدريب للمتطوعين. التسجيل من النظام الإلكتروني للتطوع.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "inspire-2027",
@@ -356,7 +364,8 @@ window.FORSA_DATA = [
 "site": "https://shababmostadam.org/",
 "conditions": "تختار القسم: موارد بشرية، علاقات عامة وشراكات، وغيره.",
 "note": "الفورم بيطلب صورة شخصية، والسيرة الذاتية اختيارية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "unv-online",
@@ -374,7 +383,8 @@ window.FORSA_DATA = [
 "site": "https://www.unv.org/become-online-volunteer",
 "conditions": "",
 "note": "تسجل بروفايل على منصة UVP، وبعدها تقدم على المهام المتاحة. مفتوح لأي حد في أي دولة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "teachingenglish-2027",
@@ -411,7 +421,8 @@ window.FORSA_DATA = [
 "site": "https://www.aucegypt.edu/research/convention/science-slam",
 "conditions": "طلاب بكالوريوس ودراسات عليا من أي تخصص، فردي أو فريق.",
 "note": "جوائز 15 و13 و10 آلاف جنيه. 12 ديسمبر 2026 ده آخر ميعاد للتقديم المبكر على المقترحات، مش آخر ميعاد للفعالية؛ صفحة الجامعة مش بتذكر أي رسوم للتقديم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "isf-graduation-projects",
@@ -432,7 +443,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "rally-egypt-2027",
@@ -441,19 +453,20 @@ window.FORSA_DATA = [
 "field": "ريادة أعمال",
 "modeKey": "hybrid",
 "mode": "أونلاين وأوفلاين",
-"title": "Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب العرب",
-"org": "الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري (AAST)، مركز ريادة الأعمال",
-"place": "تصفيات أونلاين ونهائيات في مصر",
-"date_text": "التقديم مفتوح لآخر يناير 2027",
-"deadline": "2027-01-31",
-"apply": "https://entrepreneurshiprally.com/apply-now/",
-"site": "https://entrepreneurshiprally.com/",
-"conditions": "فرق من فرد لخمسة أفراد، السن من 18 لـ30 سنة، طلاب أو خريجين، و50% على الأقل من الفريق مسجلين في جامعة عربية بإثبات قيد. مطلوب خطة عمل.",
-"note": "التقديم من صفحة Apply now على الموقع الرسمي.",
+"title": "Rally Egypt 2027، مسابقة ريادة الأعمال للطلاب، نسخة 2027",
+"org": "Rally Egypt، مسابقة ريادة أعمال للطلاب — التقديم في نسخة 2027 عن طريق مركز الابتكار وريادة الأعمال بجامعة فاروس (PUA) ونوادي Rally بالجامعات",
+"place": "تصفيات ومقابلات مع الجامعات، ونهائيات في مصر",
+"date_text": "التقديم من 15 نوفمبر 2026 لحد 10 يناير 2027",
+"deadline": "2027-01-10",
+"apply": "https://www.pua.edu.eg/entrepreneurship/competitions/",
+"site": "https://www.pua.edu.eg/entrepreneurship/competitions/",
+"conditions": "فريق من 2 لـ6 أفراد، ونص الفريق على الأقل طلاب جامعات وعضو واحد على الأقل لسه بيدرس، ونص الفريق على الأقل مصريين. فكرة واحدة لكل مشارك، وممنوع اللي وصلوا للنهائيات في النسخ السابقة. الفكرة لازم تكون نهائية وجاهزة للتنفيذ.",
+"note": "الاستمارة الرسمية على Google Forms موجودة على صفحة مركز الابتكار بجامعة فاروس، بس بتطلب إذن وصول لحساب جامعي، فالأضمن التقديم من خلال نادي Rally في جامعتك أو التواصل مع مركز الابتكار. الموقع القديم entrepreneurshiprally.com بتاع نسخة 2021 ولسه بيعرض «النهائي في دبي إكسبو 2020»، ومفيهوش أي حاجة عن نسخة 2027، فمش بنعتمد عليه.",
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "bu-smart-tourism-2027",
@@ -474,7 +487,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cs50x-2026",
@@ -491,9 +505,10 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/x/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مفتوح للكل ومجاني بالكامل، والشهادة الرسمية من edX اختيارية ومدفوعة",
-"note": "أشهر كورس مقدمة لعلوم الحاسب في العالم، بمحاضرات وتمارين وتصحيح تلقائي، ومناسب لو مبتدئ تمامًا.",
+"note": "أشهر كورس مقدمة لعلوم الحاسب في العالم، بمحاضرات وتمارين وتصحيح تلقائي، ومناسب لو مبتدئ تمامًا.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573"
+"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "mit-ocw",
@@ -559,7 +574,7 @@ window.FORSA_DATA = [
 "field": "ريادة أعمال",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "Grow with Google: كورسات مجانية في المهارات الرقمية والتسويق",
+"title": "Grow with Google: كورسات في المهارات الرقمية والتسويق",
 "org": "جوجل (Google)",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح، بتتعلم بالسرعة اللي تناسبك",
@@ -568,7 +583,8 @@ window.FORSA_DATA = [
 "site": "https://grow.google/",
 "conditions": "رسوم المشاركة مش معلنة على صفحة المنظم، وبعض المسارات ليها شهادة معتمدة من جوجل",
 "note": "كورسات في التسويق الرقمي وإدارة المشاريع والذكاء الاصطناعي في العمل، مع اختبارات نهائية وشهادات.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "kaggle-learn",
@@ -682,7 +698,8 @@ window.FORSA_DATA = [
 "conditions": "الاستماع مجاني، والشهادة المدفوعة اختيارية",
 "note": "أكثر من 4700 كورس من جامعات زي هارفارد وMIT وبيركلي، وتقدر تحضر أي كورس مجانًا وتدفع بس لو عايز الشهادة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://support.edx.org/hc/en-us/articles/360013426573 — جدول المقارنة: المسار المجاني (Audit) من غير شهادة ومن غير امتحانات، والشهادة في المسار المدفوع (Verified)."
+"cost_source": "https://support.edx.org/hc/en-us/articles/360013426573 — جدول المقارنة: المسار المجاني (Audit) من غير شهادة ومن غير امتحانات، والشهادة في المسار المدفوع (Verified).",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "futurelearn",
@@ -699,9 +716,10 @@ window.FORSA_DATA = [
 "apply": "https://www.futurelearn.com/subjects",
 "site": "https://www.futurelearn.com/",
 "conditions": "الوصول للكورس مجاني لمدة الكورس، والشهادة اختيارية ومدفوعة",
-"note": "كورسات قصيرة من جامعات ومؤسسات بريطانية في الصحة والبيزنس والتقنية والاستدامة.",
+"note": "كورسات قصيرة من جامعات ومؤسسات بريطانية في الصحة والبيزنس والتقنية والاستدامة.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://futurelearn.zendesk.com/hc/en-us/articles/360013709099 — \"If you take a course with the (free) Limited Access option, you won't receive a certificate... you will need to pay to upgrade\"."
+"cost_source": "https://futurelearn.zendesk.com/hc/en-us/articles/360013709099 — \"If you take a course with the (free) Limited Access option, you won't receive a certificate... you will need to pay to upgrade\".",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "khan-academy",
@@ -775,9 +793,10 @@ window.FORSA_DATA = [
 "apply": "https://skillbuilder.aws/",
 "site": "https://aws.amazon.com/training/",
 "conditions": "فيه مسارات مجانية بالكامل، والاشتراك المدفوع اختياري للمعامل المتقدمة",
-"note": "أساسيات السحابة والأمن وقواعد البيانات والذكاء الاصطناعي على AWS، مناسبة لأول خطوة في مجال الكلاود.",
+"note": "أساسيات السحابة والأمن وقواعد البيانات والذكاء الاصطناعي على AWS، مناسبة لأول خطوة في مجال الكلاود.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://skillbuilder.aws/subscriptions — \"Free account Sign up for free\"، والاشتراك المدفوع 29 دولار في الشهر أو 449 دولار في السنة."
+"cost_source": "https://skillbuilder.aws/subscriptions — \"Free account Sign up for free\"، والاشتراك المدفوع 29 دولار في الشهر أو 449 دولار في السنة.",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "alison",
@@ -794,9 +813,10 @@ window.FORSA_DATA = [
 "apply": "https://alison.com/courses",
 "site": "https://alison.com/",
 "conditions": "الكورسات مجانية، والشهادة المطبوعة اختيارية ومدفوعة",
-"note": "كورسات قصيرة في اللغة الإنجليزية والمحاسبة وإدارة المشاريع والتقنية، باختبار في آخر كل كورس.",
+"note": "كورسات قصيرة في اللغة الإنجليزية والمحاسبة وإدارة المشاريع والتقنية، باختبار في آخر كل كورس.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://helpcenter.alison.com/en/articles/8206417 — \"Learning on Alison is completely free... Certificates and Diplomas are optional paid products.\""
+"cost_source": "https://helpcenter.alison.com/en/articles/8206417 — \"Learning on Alison is completely free... Certificates and Diplomas are optional paid products.\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "google-skills",
@@ -813,9 +833,10 @@ window.FORSA_DATA = [
 "apply": "https://www.cloudskillsboost.google/",
 "site": "https://cloud.google.com/training",
 "conditions": "الكورسات متاحة من غير تكلفة، وبعض المعامل بتستهلك كريدت شهري",
-"note": "كورسات ومسارات في الذكاء الاصطناعي التوليدي وGemini وتحليل البيانات على جوجل كلاود.",
+"note": "كورسات ومسارات في الذكاء الاصطناعي التوليدي وGemini وتحليل البيانات على جوجل كلاود.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://cloud.google.com/training — \"Experience the full learning catalog at no cost ... claim 35 monthly learning credits at no cost\""
+"cost_source": "https://cloud.google.com/training — \"Experience the full learning catalog at no cost ... claim 35 monthly learning credits at no cost\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "edraak",
@@ -908,9 +929,10 @@ window.FORSA_DATA = [
 "apply": "https://www.codecademy.com/catalog",
 "site": "https://www.codecademy.com/",
 "conditions": "فيه كورسات مجانية كاملة، والخطة المدفوعة اختيارية",
-"note": "كورسات تفاعلية في بايثون وجافاسكريبت وSQL، بتكتب كود في المتصفح على طول.",
+"note": "كورسات تفاعلية في بايثون وجافاسكريبت وSQL، بتكتب كود في المتصفح على طول.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://www.codecademy.com/pricing — Basic \"$0 Always free\"؛ Plus 14.99 دولار شهريًا (سنوي)، Pro 19.99 دولار شهريًا (سنوي)."
+"cost_source": "https://www.codecademy.com/pricing — Basic \"$0 Always free\"؛ Plus 14.99 دولار شهريًا (سنوي)، Pro 19.99 دولار شهريًا (سنوي).",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "matlab-onramp",
@@ -919,7 +941,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "MATLAB Onramp: كورس مجاني في MATLAB وSimulink",
+"title": "MATLAB Onramp: كورس في MATLAB وSimulink",
 "org": "MathWorks",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح، حوالي ساعتين لكل كورس",
@@ -928,7 +950,8 @@ window.FORSA_DATA = [
 "site": "https://www.mathworks.com/",
 "conditions": "بيحتاج حساب MathWorks مجاني، ورسوم الكورس مش معلنة على صفحة المنظم",
 "note": "كورسات قصيرة في MATLAB للهندسة والتحليل العددي، مفيدة لطلاب الهندسة والعلوم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "coursera-audit",
@@ -945,9 +968,10 @@ window.FORSA_DATA = [
 "apply": "https://www.coursera.org/courses",
 "site": "https://www.coursera.org/",
 "conditions": "الاستماع للمحاضرات مجاني، والشهادة أو التصحيح المدفوع اختياري",
-"note": "كورسات من جامعات وشركات زي جوجل وIBM وستانفورد، وتقدر تحضر أي كورس مجانًا بنظام الاستماع.",
+"note": "كورسات من جامعات وشركات زي جوجل وIBM وستانفورد، وتقدر تحضر أي كورس مجانًا بنظام الاستماع.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://www.coursera.support/s/article/learner-000001306 — \"You will not be able to receive a certificate\" على وضع المعاينة المجاني، والشهادة بتتاخد بدفع لمرة واحدة."
+"cost_source": "https://www.coursera.support/s/article/learner-000001306 — \"You will not be able to receive a certificate\" على وضع المعاينة المجاني، والشهادة بتتاخد بدفع لمرة واحدة.",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "un-cc-learn",
@@ -1006,7 +1030,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "devfest-cairo-2026",
@@ -1069,7 +1094,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "sdg-academy",
@@ -1163,7 +1189,8 @@ window.FORSA_DATA = [
 "site": "https://developers.google.com/machine-learning",
 "conditions": "بدون تسجيل، ورسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "فيديوهات وتمارين تفاعلية في أساسيات تعلّم الآلة والشبكات العصبية، من أفضل نقط البداية لو عايز تدخل المجال بسرعة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "bibalex-volunteering-2026",
@@ -1180,7 +1207,8 @@ window.FORSA_DATA = [
 "site": "https://www.bibalex.org/",
 "conditions": "لحديثي التخرج، والتفرغ خلال فترة البرنامج",
 "note": "تدريب وتطوع في مكاتب الخدمات المرجعية، بتركز على مهارات السوق: التواصل والقيادة وإدارة الوقت والعمل الجماعي وحل المشكلات، مع شهادة مشاركة. لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة الجهة؛ لم أضع تاريخًا من عندي.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "isf-internship-2026",
@@ -1201,7 +1229,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "creativa-qena-innovation-lab-2026",
@@ -1221,7 +1250,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "creativa-sohag-future-founders-2026",
@@ -1242,7 +1272,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "creativa-menoufia-freelance-2026",
@@ -1251,7 +1282,7 @@ window.FORSA_DATA = [
 "field": "ريادة أعمال",
 "modeKey": "offline",
 "mode": "أوفلاين",
-"title": "«من المهارة للشغل»، تدريب مجاني للمستقلين من كريتيفا المنوفية",
+"title": "«من المهارة للشغل»، تدريب للمستقلين من كريتيفا المنوفية",
 "org": "كريتيفا المنوفية (مراكز الإبداع التكنولوجي، هيئة تنمية صناعة تكنولوجيا المعلومات)",
 "place": "كريتيفا المنوفية، المنوفية",
 "date_text": "من 26 لـ29 ديسمبر 2026",
@@ -1262,7 +1293,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "creativa-benisuef-tech-launch-pad-2026",
@@ -1282,7 +1314,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "salesforce-trailhead",
@@ -1405,7 +1438,7 @@ window.FORSA_DATA = [
 "field": "ذكاء اصطناعي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "DeepLearning.AI Short Courses، كورسات ذكاء اصطناعي قصيرة مجانية",
+"title": "DeepLearning.AI Short Courses، كورسات ذكاء اصطناعي قصيرة",
 "org": "DeepLearning.AI (أندرو إنج)",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح، كل كورس من ساعة لساعتين",
@@ -1414,7 +1447,8 @@ window.FORSA_DATA = [
 "site": "https://www.deeplearning.ai/",
 "conditions": "بيحتاج حساب مجاني، ورسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "كورسات قصيرة في الذكاء الاصطناعي التوليدي والوكلاء وRAG، بمحتوى من فرق جوجل وأوبن إيه آي وميتا.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "fortinet-free-training",
@@ -1499,7 +1533,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "Pega Academy، كورسات مجانية في أتمتة العمليات",
+"title": "Pega Academy، كورسات في أتمتة العمليات",
 "org": "Pega",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح، بتتعلم بالسرعة اللي تناسبك",
@@ -1508,7 +1542,8 @@ window.FORSA_DATA = [
 "site": "https://www.pega.com/",
 "conditions": "بيحتاج حساب مجاني، ورسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "مسارات في أتمتة العمليات وإدارة البيانات وتجربة المستخدم، مع مشاريع تطبيقية على منصة Pega.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "uipath-academy",
@@ -1544,9 +1579,10 @@ window.FORSA_DATA = [
 "apply": "https://learn.mongodb.com/",
 "site": "https://www.mongodb.com/",
 "conditions": "مجاني بحساب مجاني، والشهادة المدفوعة اختيارية",
-"note": "مسارات في MongoDB وتصميم قواعد البيانات والتجميع والبحث، مناسبة لأي حد بيتعلم باك إند.",
+"note": "مسارات في MongoDB وتصميم قواعد البيانات والتجميع والبحث، مناسبة لأي حد بيتعلم باك إند.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://10geneducation.zendesk.com/hc/en-us/articles/42060704641933 — \"MongoDB University certification exams typically cost $150 USD. However, completing a learning path can provide 50% off, and verified students or educators can get the exam for free through the GitHub Student Developer Pack.\""
+"cost_source": "https://10geneducation.zendesk.com/hc/en-us/articles/42060704641933 — \"MongoDB University certification exams typically cost $150 USD. However, completing a learning path can provide 50% off, and verified students or educators can get the exam for free through the GitHub Student Developer Pack.\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "neo4j-graphacademy",
@@ -1612,7 +1648,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "Postman Academy، كورسات مجانية في واجهات البرمجة (APIs)",
+"title": "Postman Academy، كورسات في واجهات البرمجة (APIs)",
 "org": "Postman",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح، بتتعلم بالسرعة اللي تناسبك",
@@ -1621,7 +1657,8 @@ window.FORSA_DATA = [
 "site": "https://www.postman.com/",
 "conditions": "بيحتاج حساب مجاني، ورسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "كورسات في أساسيات الـ API والاختبار والأتمتة، ومهارة مطلوبة في أي فريق باك إند.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "kodekloud-free",
@@ -1638,9 +1675,10 @@ window.FORSA_DATA = [
 "apply": "https://kodekloud.com/free-courses/",
 "site": "https://kodekloud.com/",
 "conditions": "فيه كورسات مجانية بحساب مجاني، والخطة المدفوعة اختيارية",
-"note": "كورسات في لينكس ودوكر وكوبرنيتس وTerraform بمعامل عملية، من أفضل اللي بيبدأ بيه في DevOps.",
+"note": "كورسات في لينكس ودوكر وكوبرنيتس وTerraform بمعامل عملية، من أفضل اللي بيبدأ بيه في DevOps.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://support.kodekloud.com/what-does-free-plan-offers — \"You can get started with KodeKloud for free ... Free members can access all courses marked as Free\""
+"cost_source": "https://support.kodekloud.com/what-does-free-plan-offers — \"You can get started with KodeKloud for free ... Free members can access all courses marked as Free\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "injaz-egypt-programs",
@@ -1658,7 +1696,8 @@ window.FORSA_DATA = [
 "site": "https://injazegypt.org/",
 "conditions": "لطلاب المدارس والجامعات، والتقديم من خلال إنجاز مصر",
 "note": "برامج تدريبية في ريادة الأعمال والمهارات المالية والجاهزية للعمل، بمدربين متطوعين من شركات، وبتنتهي بمسابقات مشروعات.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "openai-academy",
@@ -1676,7 +1715,8 @@ window.FORSA_DATA = [
 "site": "https://openai.com/",
 "conditions": "رسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "محتوى تعليمي من OpenAI نفسه في استخدام الذكاء الاصطناعي في الدراسة والشغل، بفيديوهات وأمثلة عملية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "elastic-free-training",
@@ -1732,7 +1772,8 @@ window.FORSA_DATA = [
 "site": "https://www.mit.edu/",
 "conditions": "بدون تسجيل، ورسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "محاضرات عن سطر الأوامر وGit وتصحيح الأخطاء والأدوات اللي بتفرق فعليًا في الشغل، ومش موجودة في المناهج.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cs50-ai",
@@ -1749,9 +1790,10 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/ai/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة",
-"note": "كورس متقدم في خوارزميات البحث والتعلّم الآلي والشبكات العصبية ومعالجة اللغة، بمشاريع برمجية في كل وحدة.",
+"note": "كورس متقدم في خوارزميات البحث والتعلّم الآلي والشبكات العصبية ومعالجة اللغة، بمشاريع برمجية في كل وحدة.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573"
+"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "cs50-python",
@@ -1768,9 +1810,10 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/python/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة",
-"note": "أفضل نقطة بداية لبايثون لو مبتدئ تمامًا: محاضرات قصيرة وتمارين بتتصحح تلقائيًا.",
+"note": "أفضل نقطة بداية لبايثون لو مبتدئ تمامًا: محاضرات قصيرة وتمارين بتتصحح تلقائيًا.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573"
+"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "mit-6s191",
@@ -1806,9 +1849,10 @@ window.FORSA_DATA = [
 "apply": "https://www.databricks.com/learn/training/home",
 "site": "https://www.databricks.com/",
 "conditions": "فيه كورسات مجانية بالكامل، والشهادات المدفوعة اختيارية",
-"note": "تدريب على Apache Spark وهندسة البيانات والذكاء الاصطناعي على منصة Databricks، ودي من أهم مهارات سوق البيانات حاليًا.",
+"note": "تدريب على Apache Spark وهندسة البيانات والذكاء الاصطناعي على منصة Databricks، ودي من أهم مهارات سوق البيانات حاليًا.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://www.databricks.com/learn/training/certification — \"Get up to speed ... by taking this free on-demand training\" + الشهادات: \"Certifications are proctored exams that cost $200\""
+"cost_source": "https://www.databricks.com/learn/training/certification — \"Get up to speed ... by taking this free on-demand training\" + الشهادات: \"Certifications are proctored exams that cost $200\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "w3schools",
@@ -1825,9 +1869,10 @@ window.FORSA_DATA = [
 "apply": "https://www.w3schools.com/",
 "site": "https://www.w3schools.com/",
 "conditions": "مجاني بالكامل، والشهادة المدفوعة اختيارية",
-"note": "مرجع ودروس في HTML وCSS وجافاسكريبت وSQL وبايثون، بمحرر تجرب فيه الكود في المتصفح على طول.",
+"note": "مرجع ودروس في HTML وCSS وجافاسكريبت وSQL وبايثون، بمحرر تجرب فيه الكود في المتصفح على طول.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://www.w3schools.com/cert/ — \"Every course includes the exam and your certificate ... $95\" و\"W3Schools Full Access Every course and exam · $499 once\""
+"cost_source": "https://www.w3schools.com/cert/ — \"Every course includes the exam and your certificate ... $95\" و\"W3Schools Full Access Every course and exam · $499 once\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "scrimba",
@@ -1844,9 +1889,10 @@ window.FORSA_DATA = [
 "apply": "https://scrimba.com/",
 "site": "https://scrimba.com/",
 "conditions": "فيه كورسات مجانية، والخطة المدفوعة اختيارية",
-"note": "طريقة مختلفة للتعلم: بتوقف الفيديو وتعدّل الكود بنفسك جواه، وده أسرع في التثبيت من المشاهدة العادية.",
+"note": "طريقة مختلفة للتعلم: بتوقف الفيديو وتعدّل الكود بنفسك جواه، وده أسرع في التثبيت من المشاهدة العادية.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://scrimba.helpscoutdocs.com/article/73-whats-the-difference-between-pro-and-free — الخطة المجانية \"a limited selection of courses ... up to 3 interactive challenges\"، و\"Course certificates\" في خطة Pro المدفوعة (294 دولار في السنة)."
+"cost_source": "https://scrimba.helpscoutdocs.com/article/73-whats-the-difference-between-pro-and-free — الخطة المجانية \"a limited selection of courses ... up to 3 interactive challenges\"، و\"Course certificates\" في خطة Pro المدفوعة (294 دولار في السنة).",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "cses-problem-set",
@@ -1855,7 +1901,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "CSES Problem Set، تدريب مجاني على الخوارزميات",
+"title": "CSES Problem Set، تدريب على الخوارزميات",
 "org": "CSES (جامعة هلسنكي)",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح طول السنة",
@@ -1864,7 +1910,8 @@ window.FORSA_DATA = [
 "site": "https://cses.fi/",
 "conditions": "بيحتاج حساب مجاني، ورسوم المشاركة مش معلنة على صفحة المنظم",
 "note": "300 مسألة مرتبة من السهل للصعب في الخوارزميات وهياكل البيانات، وهي أفضل تحضير للمسابقات والانترفيوهات التقنية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "project-euler",
@@ -1892,7 +1939,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "GeeksforGeeks، مرجع ودروس برمجة مجانية",
+"title": "GeeksforGeeks، مرجع ودروس برمجة",
 "org": "GeeksforGeeks",
 "place": "أونلاين من أي مكان",
 "date_text": "مفتوح طول السنة",
@@ -1901,7 +1948,8 @@ window.FORSA_DATA = [
 "site": "https://www.geeksforgeeks.org/",
 "conditions": "فيه محتوى تعليمي متاح، والكورسات المدفوعة اختيارية، ورسوم المحتوى مش معلنة على صفحة المنظم",
 "note": "شرح لهياكل البيانات والخوارزميات وأسئلة الانترفيو بالكود، وبيستخدموه كتير في التحضير لمقابلات الشركات.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cs50-sql",
@@ -1918,9 +1966,10 @@ window.FORSA_DATA = [
 "apply": "https://cs50.harvard.edu/sql/",
 "site": "https://cs50.harvard.edu/",
 "conditions": "مجاني بالكامل، والشهادة من edX اختيارية ومدفوعة",
-"note": "كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند.",
+"note": "كورس كامل في SQL وتصميم قواعد البيانات والاستعلامات المعقدة، ومهارة مطلوبة في أي شغل بيانات أو باك إند.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573"
+"cost_source": "https://cs50.harvard.edu/x/ — \"you are welcome to take this course for free via this OpenCourseWare\" + شهادة edX في المسار المدفوع: https://support.edx.org/hc/en-us/articles/360013426573",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "devfest-luxor-2026",
@@ -2010,7 +2059,7 @@ window.FORSA_DATA = [
 "field": "ريادة أعمال",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "International Case Development Competition (ICDC) 2027، مسابقة كتابة دراسات حالة للأعمال",
+"title": "International Case Development Competition (ICDC) 2026، مسابقة كتابة دراسات حالة للأعمال",
 "org": "مركز الخازندار للأبحاث ودراسات الحالة (KCC)، جامعة الأمريكية بالقاهرة مع Ivey Publishing",
 "place": "أونلاين بالكامل",
 "date_text": "التسجيل لحد 20 ديسمبر 2026، وتسليم الحالة لحد 15 يناير 2027",
@@ -2018,8 +2067,9 @@ window.FORSA_DATA = [
 "apply": "https://business.aucegypt.edu/research/centers/kcc/international-competition",
 "site": "https://business.aucegypt.edu/research/centers/kcc/",
 "conditions": "طلاب بكالوريوس ودراسات عليا من جامعات أي دولة، وفريق لكل مشاركة لازم يكون معاه مشرف من الكلية.",
-"note": "جوائز 2000 دولار، والحالات الفائزة ممكن تتنشر في مجموعة Ivey/KCC. التسجيل مفتوح، ورسوم المشاركة مش معلنة على صفحة المنظم. فيه تسليم مبكر اختياري يوم 8 ديسمبر لاستلام ملاحظات.",
-"cost": "unknown"
+"note": "جوائز 2000 دولار، والحالات الفائزة ممكن تتنشر في مجموعة Ivey/KCC. النسخة الحالية باسم ICDC 2026 على صفحة المركز، والتسجيل قافل 20 ديسمبر 2026، وتسليم الحالة لحد 15 يناير 2027. فيه تسليم مبكر اختياري كان يوم 8 ديسمبر لاستلام ملاحظات. رسوم المشاركة مش معلنة على صفحة المنظم.",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "ovo-hack-48",
@@ -2037,7 +2087,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب في سن الرشد القانوني، كل الدول، فريق مطلوب.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. أفضل 10 مشاركين بيدخلوا مقابلة في OVO Talent. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "global-fintech-2026",
@@ -2049,12 +2100,12 @@ window.FORSA_DATA = [
 "title": "Global FinTech Innovation Challenge 2026، تحدي تكنولوجيا مالية عالمي للطلاب",
 "org": "منظمون مستقلون على منصة Devpost",
 "place": "أونلاين بالكامل",
-"date_text": "التقديم من 20 لـ 26 ديسمبر 2026 بتوقيت المحيط الهادي، وآخر ميعاد 9:45 صباح 27 ديسمبر بتوقيت القاهرة",
+"date_text": "التقديم كان من 20 لـ 26 ديسمبر 2026 بتوقيت المحيط الهادي (آخر ميعاد 9:45 صباح 27 ديسمبر بتوقيت القاهرة)، والهاكاثون خلص",
 "deadline": "2026-12-27",
 "apply": "https://global-fintech-2026.devpost.com/",
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب من سن 13 سنة، كل الدول، أونلاين.",
-"note": "مجاني. حلول تكنولوجيا مالية بالبيانات والبرمجة. التسجيل مجاني على Devpost ومفيش رسوم اشتراك. آخر ميعاد للتقديم 11:45 مساءً يوم 26 ديسمبر بتوقيت المحيط الهادي (PST)، يعني 9:45 صباح يوم 27 ديسمبر بتوقيت القاهرة.",
+"note": "مجاني. حلول تكنولوجيا مالية بالبيانات والبرمجة. التسجيل على Devpost مجاني ومفيش رسوم اشتراك. صفحة المنظم على Devpost بقت بتقول «This hackathon has ended»، وإعلان الفائزين متوقع 30 ديسمبر 2026.",
 "cost": "free",
 "cost_source": "https://global-fintech-2026.devpost.com/ — \"Register for free, explore a problem that interests you\""
 },
@@ -2065,16 +2116,17 @@ window.FORSA_DATA = [
 "field": "ذكاء اصطناعي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "CrackleHacks، هاكاثون أونلاين مجاني لطلاب المدارس",
+"title": "CrackleHacks، هاكاثون أونلاين لطلاب المدارس",
 "org": "منظمون مستقلون على منصة Devpost",
 "place": "أونلاين بالكامل",
-"date_text": "20 – 30 ديسمبر 2026",
-"deadline": "2026-12-30",
+"date_text": "الهاكاثون من 20 لـ30 ديسمبر 2026، وآخر ميعاد لتسليم المشروعات اتأجل لـ3 يناير 2027، 5 مساءً بتوقيت شرق أمريكا",
+"deadline": "2027-01-03",
 "apply": "https://cracklehacks.devpost.com/",
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب مدارس من سن 13 سنة، كل الدول، أونلاين.",
-"note": "التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم. مساحة لتجربة أفكار ومشروعات تجريبية.",
-"cost": "unknown"
+"note": "التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم. الموعد اللي كان معلن قبل كده (30 ديسمبر) اتغيّر: صفحة Devpost بقت بتعرض آخر ميعاد لتسليم المشروعات 3 يناير 2027 الساعة 5 مساءً بتوقيت شرق أمريكا، بينما أيام الهاكاثون نفسها لسه مكتوبة 20–30 ديسمبر 2026.",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "damietta-future-scientists-7",
@@ -2095,7 +2147,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "farouk-hosny-architecture-2027",
@@ -2113,7 +2166,8 @@ window.FORSA_DATA = [
 "conditions": "أي شخص طبيعي عمره ما يزيدش عن 40 سنة في 1 يناير 2027، والتصميم لازم يكون جديد وما ربحش جوايز قبل كده.",
 "note": "قواعد المسابقة مش ناشرة رسوم مشاركة. التصميمات اللي توصل للنهائيات بتتنشر في كتالوج معرض جماعي، والجوائز المالية بيلتزم الفائز بضرائبها. لم أجد موعدًا نهائيًا للتقديم معلنًا على صفحة الجهة؛ لم أضع تاريخًا من عندي.",
 "note_en": "No application deadline was found on the organizer page; no date was inferred.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "codethecure-winter-2027",
@@ -2131,7 +2185,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب من سن 13 سنة، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. الجوائز كلها أرصدة ومنح وموارد مش كاش، والموضوع: تحسين حياة مرضى الأورام. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "checkpoint-1-games-for-good",
@@ -2168,7 +2223,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "من 13 لـ 18 سنة، طلاب مدارس، كل الدول.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. حلول AI/ML في المجتمع والتعليم والبيئة. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "steel-city-healthcare-2027",
@@ -2186,7 +2242,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "من 13 لـ 18 سنة، طلاب، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. الموضوع: تكنولوجيا تحسّن الرعاية الصحية وتكسر الحواجز. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "frostbyte-2027",
@@ -2298,7 +2355,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "من سن 13 سنة، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. 6 جوائز غير نقدية، والشرط إن الأداة حد يستخدمها فعلاً. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "women-in-data-2027",
@@ -2316,7 +2374,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طالبات جامعات، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. 500 يورو كاش، والتركيز على بناء أنظمة بيانات حقيقية مش موديلات بس. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "students-in-ai-build-challenge",
@@ -2390,7 +2449,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "لازم تكون في سن الرشد القانوني في بلدك، وكل الدول مسموحة.",
 "note": "جوائز 11 ألف دولار. المشاركة أونلاين متاحة، وحضور مؤتمر DeveloperWeek نفسه في سانتا كلارا برسوم منفصلة ومش مطلوب للمشاركة في الهاكاثون. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "burhacks-2027",
@@ -2408,7 +2468,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب من سن 13 سنة، كل الدول، أونلاين، والفرق أو الفردي مسموح.",
 "note": "جوائز 2090 دولار كاش. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم. مناسب للمبتدئين.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "ai-for-human-impact-2027",
@@ -2426,7 +2487,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "من 13 لـ 19 سنة، طلاب مدارس، فرق من 2 لـ 4 أفراد، كل الدول.",
 "note": "10,200 دولار كاش. مجالات: الصحة والتعليم وإمكانية الوصول والاستدامة. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "conf42-ml-2027",
@@ -2480,7 +2542,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب من سن 13 سنة، كل الدول.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. المشروعات لازم تخدم التنمية البشرية، ومجالاته بتشمل STEM والاقتصاد والبنية التحتية. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "launchly-project-sprint",
@@ -2498,7 +2561,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب من سن 13 سنة، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. 1500 دولار كاش، ومناسب للمبتدئين. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "egypt-ai-iot-challenge-2027",
@@ -2515,8 +2579,9 @@ window.FORSA_DATA = [
 "apply": "https://egypt.arabiotai.org/show-your-interest/",
 "site": "https://egypt.arabiotai.org/",
 "conditions": "طلاب مدارس STEM في المرحلة الثانوية، وطلاب السنة النهائية في الجامعة، والشركات الناشئة.",
-"note": "برنامج بناء قدرات واحتضان مسبق بيبدأ من الفكرة لحد الحل العملي. رسوم المشاركة مش معلنة على صفحة التسجيل.",
-"cost": "unknown"
+"note": "برنامج بناء قدرات واحتضان مسبق بيبدأ من الفكرة لحد الحل العملي. الفورم اللي شغال دلوقتي هو «سجّل اهتمامك»: بتسيب بياناتك والمنظم يبعتلك تفاصيل التقديم للمسابقة، مش فورم تقديم للمسابقة نفسها. رسوم المشاركة مش معلنة.",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "imagine-cup-2027",
@@ -2534,7 +2599,8 @@ window.FORSA_DATA = [
 "site": "https://imaginecup.microsoft.com/",
 "conditions": "شركة ناشئة في مرحلة مبكرة (من pre-seed لحد Series B)، وفيه فئة خاصة للشركات الناشئة الطلابية لازم كل المؤسسين فيها يكونوا طلاب مقيدين في جامعة.",
 "note": "الموعد النهائي 28 فبراير 2027 حسب جدول المراحل في ملف القواعد الرسمي (آخر تحديث 4 نوفمبر 2026). مفيش رسوم مشاركة مذكورة. مطلوب حساب Microsoft for Startups وAzure subscription وقت التقديم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "janhacks-2027",
@@ -2552,7 +2618,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "من 13 لـ 18 سنة، طلاب فقط، كل الدول.",
 "note": "أكتر من 5000 دولار جوائز، والموضوع مفتوح لأي مشروع. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "suez-science-research-conference-2027",
@@ -2573,7 +2640,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "wics-hackathon-2027",
@@ -2591,7 +2659,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب في سن الرشد القانوني، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. جائزة واحدة غير نقدية، والحدث ضمن سلسلة MLH.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "conf42-sre-2027",
@@ -2627,7 +2696,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب فقط في سن الرشد القانوني، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. 5000 دولار كاش، ومفتوح لأفكار الذكاء الاصطناعي والمصادر المفتوحة والويب والموبايل. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "conf42-devsecops-2027",
@@ -2663,7 +2733,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب من سن 13 سنة، كل الدول، والفرق مسموحة.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. بتنظمه لجنة المنظمات غير الحكومية العالمية (GNEC) التابعة للأمم المتحدة، والجوائز فيها تدريب في منظمات غير حكومية مرتبطة بالأمم المتحدة و700 دولار كاش. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "machine-age-2027",
@@ -2681,7 +2752,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب فقط، كل الدول، وفردي أو فريق.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. 10 آلاف دولار للفائزين الثلاثة، والمسابقة 90 يوم لبناء مشروع ذكاء اصطناعي. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "conf42-cloud-native-2027",
@@ -2717,7 +2789,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "طلاب جامعات في سن الرشد القانوني، كل الدول، أونلاين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. جائزة 100 دولار، والتركيز على مشروعات بيانات وذكاء اصطناعي.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "conf42-tokenomics-2027",
@@ -2789,7 +2862,8 @@ window.FORSA_DATA = [
 "site": "https://devpost.com/hackathons",
 "conditions": "في سن الرشد القانوني، كل الدول، والمشاركة أونلاين متاحة.",
 "note": "جوائز 12,500 دولار كاش. التسجيل على Devpost، ورسوم المشاركة مش معلنة على صفحة المنظم، وحضور مؤتمر API World برسوم منفصلة ومش مطلوب للمشاركة أونلاين.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "british-council-free-online-courses",
@@ -2808,7 +2882,8 @@ window.FORSA_DATA = [
 "conditions": "مفتوح لأي حد، ومستويات من المبتدئ للمتقدم.",
 "note": "صفحة المجلس بتقول إن كل الكورسات مجانية، والشهادة اختيارية برسوم. مفيد لطلاب الإنجليزي والتحضير لامتحانات زي IELTS.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://www.britishcouncil.org/english/learn-online/courses — \"All the courses are free, with an optional paid-for certificate\""
+"cost_source": "https://www.britishcouncil.org/english/learn-online/courses — \"All the courses are free, with an optional paid-for certificate\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "ceoss-volunteering",
@@ -2826,7 +2901,8 @@ window.FORSA_DATA = [
 "site": "https://ceoss-eg.org/",
 "conditions": "مفتوح للشباب من مختلف التخصصات، والتطوع مش عقد عمل ومش مدفوع، وبيلتزم المتطوع بأنظمة الهيئة بعد التوقيع على بروتوكول الاتفاق.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم، ومفيش أي رسوم اشتراك. الاستمارة بتتجمع وبعدها بيتم التواصل مع المقبولين. مجالات: خدمات اجتماعية وصحية وتنمية مجتمعية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cylabs-security-academy",
@@ -2866,7 +2942,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "digilians-3rd-cohort",
@@ -2878,14 +2955,14 @@ window.FORSA_DATA = [
 "title": "مبادرة الرواد الرقميون (Digilians)، الدفعة الثالثة",
 "org": "وزارة الاتصالات وتكنولوجيا المعلومات مع الأكاديمية العسكرية المصرية",
 "place": "الأكاديمية العسكرية المصرية (إقامة كاملة)",
-"date_text": "3 برامج: دبلوم مكثف 4 شهور، دبلوم متخصص 9 شهور، وماجستير مهني 12 شهر",
-"deadline": null,
-"apply": "https://mcit.gov.eg/ar/Human_Capacity/MCIT/Digilians_Initiative",
+"date_text": "3 برامج: دبلوم مكثف 4 شهور، دبلوم متخصص 9 شهور، وماجستير مهني 12 شهر؛ آخر موعد للتسجيل 31 ديسمبر 2026",
+"deadline": "2026-12-31",
+"apply": "https://digilians.gov.eg/auth/register",
 "site": "https://mcit.gov.eg/ar/Human_Capacity/MCIT/Digilians_Initiative",
-"conditions": "شباب من 18 لـ 32 سنة، من مختلف الخلفيات الأكاديمية، من كل المحافظات.",
-"note": "منحة تدريبية مجانية بالتفرغ والإقامة الكاملة حسب إعلان الوزارة. التدريب بالتعاون مع جوجل وسيسكو وهواوي وAWS وفورتينت وأوراكل ومايكروسوفت وIBM، وفيه تدريب على المهارات الشخصية والإنجليزي.",
+"conditions": "شباب من 18 لـ 32 سنة، من مختلف الخلفيات الأكاديمية، من كل المحافظات؛ والجامعات بترشّح طلاب السنة النهائية والخريجين.",
+"note": "منحة تدريبية مجانية بالتفرغ والإقامة الكاملة حسب إعلان الجامعة والبوابة. التسجيل من بوابة digilians.gov.eg، وأول خطوة صفحة تسجيل دخول/إنشاء حساب — بحساب Google أو Microsoft — وبعدها استمارة التسجيل. التدريب بالتعاون مع جوجل وسيسكو وهواوي وAWS وفورتينت وأوراكل ومايكروسوفت وIBM، وفيه تدريب على المهارات الشخصية والإنجليزي.",
 "cost": "free",
-"cost_source": "https://mcit.gov.eg/ar/Human_Capacity/MCIT/Digilians_Initiative — \"مبادرة الرواد الرقميون هي منحة تدريبية مجانية أطلقتها وزارة الاتصالات وتكنولوجيا المعلومات\"",
+"cost_source": "https://suez.edu.eg/ar/2026/12/22/ (إعلان جامعة قناة السويس، 22 ديسمبر 2026) — «برامج تدريبية مجانية» و«حددت الوزارة يوم الخميس الموافق 31 ديسمبر 2026 موعدًا نهائيًا لغلق باب التسجيل بالدفعة الثالثة»؛ وبوابة https://digilians.gov.eg بتقول «تم فتح باب التسجيل فى الدورة الثالثة للرواد الرقميون»",
 "sections": [
 "gov"
 ]
@@ -2916,7 +2993,7 @@ window.FORSA_DATA = [
 "field": "ذكاء اصطناعي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "DrivenData، مسابقات بيانات وذكاء اصطناعي مجانية بأثر اجتماعي",
+"title": "DrivenData، مسابقات بيانات وذكاء اصطناعي بأثر اجتماعي",
 "org": "DrivenData مع شركاء زي NASA ومايكروسوفت وميتا والبنك الدولي",
 "place": "أونلاين بالكامل",
 "date_text": "مسابقات مفتوحة طول السنة، كل مسابقة ليها مواعيدها",
@@ -2925,7 +3002,8 @@ window.FORSA_DATA = [
 "site": "https://www.drivendata.org/",
 "conditions": "مفتوح لأي حد، والتسجيل بيحتاج حساب على المنصة، ورسوم المشاركة مش معلنة على صفحة المنظم.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. مسابقات في الصحة والتعليم والمناخ، وجوائز إجمالية أكتر من 5.9 مليون دولار على مدار السنوات. مناسب لطلاب الحاسب والبيانات.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "eeic-building-digital-product",
@@ -3152,7 +3230,8 @@ window.FORSA_DATA = [
 "site": "https://enactusegypt.org/",
 "conditions": "طلاب جامعات، وتكوين فريق جديد أو الانضمام لفريق موجود في جامعتك.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. إنكتس بتربط فرق الجامعات بمشروعات ريادة اجتماعية، والفريق الوطني بيكمل لمسابقة Enactus World Cup.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "goethe-kreativraum",
@@ -3170,7 +3249,8 @@ window.FORSA_DATA = [
 "site": "https://www.goethe.de/ins/eg/ar/",
 "conditions": "مفتوح للشباب والنشء، وبعض الورش بتبدأ من 13 سنة. التسجيل من صفحة الفعالية.",
 "note": "رسوم الأنشطة والفعاليات الثقافية في معهد جوته مش معلنة على صفحة الفعاليات. الورشة بتقدم تصنيع ذاتي وبرمجة وذكاء اصطناعي وإعلام رقمي وتصميم كوميكس.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "google-news-initiative-courses",
@@ -3179,7 +3259,7 @@ window.FORSA_DATA = [
 "field": "فنون",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "كورسات Google News Initiative المجانية في الصحافة الرقمية والتحقق من الأخبار",
+"title": "كورسات Google News Initiative في الصحافة الرقمية والتحقق من الأخبار",
 "org": "جوجل (Google News Initiative)",
 "place": "أونلاين بالكامل",
 "date_text": "كورسات قصيرة تتعلمها في وقتك، وبعضها بشهادات",
@@ -3188,7 +3268,8 @@ window.FORSA_DATA = [
 "site": "https://newsinitiative.withgoogle.com/",
 "conditions": "مفتوح لأي حد، ومفيد لطلاب الإعلام والصحافة وأي حد بيعمل محتوى.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. كورسات في البحث المتقدم والتحقق من الصور والبيانات والخرائط وصحافة البيانات، وكلها أدوات جوجل الرسمية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "haya-karima-volunteer",
@@ -3206,7 +3287,8 @@ window.FORSA_DATA = [
 "site": "https://www.hayakarima.com/",
 "conditions": "مفتوح للشباب من كل المحافظات، ومفيش تخصص مطلوب. التسجيل باستمارة على موقع المؤسسة.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. المؤسسة استوعبت 45 ألف متطوع، والمجالات: قوافل طبية، تعليم، تمكين اقتصادي، وتنمية قرى.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "hospital-57357-volunteer",
@@ -3224,7 +3306,8 @@ window.FORSA_DATA = [
 "site": "https://www.57357.org/",
 "conditions": "مفتوح للشباب والطلاب اللي عايزين يدعموا الأطفال المرضى وأسرهم، والتقديم من صفحة قسم المتطوعين.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. أكبر مستشفى مجاني لسرطان الأطفال في العالم، والتطوع فيه دعم نفسي وترفيهي وتنظيم أنشطة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "icrc-ihl-course",
@@ -3261,7 +3344,8 @@ window.FORSA_DATA = [
 "site": "https://injazegypt.org/",
 "conditions": "طلاب مدارس (16–18 سنة) ومسار للجامعات، والفرق بتتنافس في مسابقة وطنية وإقليمية (YEC).",
 "note": "برنامج بيقدم من إنجاز مصر لأكتر من 12 سنة. الطلاب بيبنوا شركة من الرؤية والرسالة للتسويق والبيع مع مدربين، وآخر السنة بيعرضوا في احتفالية ريادة الأعمال الإقليمية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "institut-francais-events",
@@ -3279,7 +3363,8 @@ window.FORSA_DATA = [
 "site": "https://www.ifegypte.com/",
 "conditions": "مفتوح للجمهور، ومعظم الفعاليات بالعربي أو الفرنسي. بعض الورش والنداءات بتحتاج تقديم ملف.",
 "note": "رسوم فعاليات المعهد الثقافية مش معلنة على موقعه، والفعاليات مفتوحة للجميع. فيه ورش تصوير وسينما وموسيقى ونداءات مشاركة للمخرجين والفنانين.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "kaggle-competitions",
@@ -3297,7 +3382,8 @@ window.FORSA_DATA = [
 "site": "https://www.kaggle.com/",
 "conditions": "مفتوح لأي حد، والتسجيل بيحتاج حساب Kaggle، ورسوم المشاركة مش معلنة على صفحة المنظم.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. مسابقات بجوائز مالية ومسابقات مجتمعية، وفيها Kernels وداتاسِت مفتوحة للتدريب. مناسب لطلاب الحاسب والبيانات.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "life-makers-volunteer",
@@ -3315,7 +3401,8 @@ window.FORSA_DATA = [
 "site": "https://lifemakers.org/",
 "conditions": "طلاب وخريجين من كل المحافظات، والتسجيل باستمارة بيانات أساسية على الموقع.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. من أكبر مؤسسات العمل الأهلي في مصر، وفيه فرق في المحافظات لمشروعات التمكين والتنمية.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "maharatech-platform",
@@ -3353,7 +3440,8 @@ window.FORSA_DATA = [
 "conditions": "مفتوح لأي حد في أي دولة، مفيش شروط قبول، والتسجيل بسيط بالاسم والإيميل.",
 "note": "التعلم مجاني بالكامل وفيه امتحان اختياري برسوم لو عايز شهادة معتمدة من IIT. 2027 كورس تقريبًا في الهندسة وعلوم الحاسب والإدارة، بفيديوهات ومحاضرات مكتوبة.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://nptel.ac.in/faq — \"One has to join the course, submit weekly Assignments, register+pay for exams & finally write the in-person-at-centre proctored exams.\""
+"cost_source": "https://nptel.ac.in/faq — \"One has to join the course, submit weekly Assignments, register+pay for exams & finally write the in-person-at-centre proctored exams.\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "nti-huawei-eta",
@@ -3362,7 +3450,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "hybrid",
 "mode": "أونلاين وأوفلاين",
-"title": "أكاديمية المواهب المصرية NTI-Huawei (ETA)، تدريب مجاني في تخصصات هواوي التقنية",
+"title": "أكاديمية المواهب المصرية NTI-Huawei (ETA)، تدريب في تخصصات هواوي التقنية",
 "org": "المعهد القومي للاتصالات (NTI) مع هواوي مصر",
 "place": "أونلاين وفروع NTI",
 "date_text": "برامج على دفعات، والإعلان عن كل دفعة على موقع NTI",
@@ -3374,26 +3462,27 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "nti-train-to-hire",
 "kind": "course",
 "kindLabel": "كورس",
-"field": "هندسي",
+"field": "هندسي وتقني",
 "modeKey": "offline",
-"mode": "أوفلاين",
-"title": "NTI Train To Hire، منحة تدريب كاملة 4 شهور من المعهد القومي للاتصالات",
-"org": "المعهد القومي للاتصالات (NTI)، وزارة الاتصالات وتكنولوجيا المعلومات",
-"place": "مقر NTI بالقاهرة وأفرع المحافظات",
-"date_text": "4 شهور: 288 ساعة تقنية و132 ساعة مهارات شخصية و120 ساعة تدريب على رأس العمل",
-"deadline": null,
-"apply": "https://nti.sci.eg/",
-"site": "https://nti.sci.eg/",
-"conditions": "شباب مصريين، والتقديم بيتفتح على دفعات من موقع المعهد. الشروط بتتغير كل دفعة.",
-"note": "منحة كاملة حسب موقع المعهد، والمعهد بيعلن عن مواعيد كل دفعة على موقعه. التدريب بيشمل مهارات تقنية ومهارات شخصية وتدريب عملي.",
+"mode": "حضوري",
+"title": "Digital Egypt Youth – HireReady (الجاهز للتوظيف)، دفعة 2026/2027 من NTI",
+"org": "المعهد القومي للاتصالات (NTI) — مبادرة شباب مصر الرقمية (DEY)، وزارة الاتصالات وتكنولوجيا المعلومات",
+"place": "مقر NTI بالقاهرة، مع مواصلات مجانية من عدة نقاط رئيسية",
+"date_text": "منحة 4 شهور تبدأ 9 يناير 2027؛ 6 مسارات: الذكاء الاصطناعي، البنية التحتية للشبكات، الأمن السيبراني، هندسة الاتصالات، هندسة البرمجيات وDevOps، الإلكترونيات والأنظمة المدمجة",
+"deadline": "2026-12-25",
+"apply": "https://www.nti.sci.eg/dey/regGradMenu.php",
+"site": "https://www.nti.sci.eg/dey/HireReady.html",
+"conditions": "خريجو الجامعات المصرية بحد أقصى خمس سنوات من التخرج، ولازم تتأكد من التخصصات المطلوبة جوه استمارة NTI.",
+"note": "التدريب بالتعاون مع أكتر من 100 شركة، ويشمل تدريب تقني ومهارات شخصية ولغوية وتدريب عملي جوه الشركات الشريكة. التقديم من صفحة تسجيل الخريجين الرسمية على موقع NTI، وللاستفسار: d4m@nti.sci.eg. الصف ده هو نفسه برنامج Train To Hire اللي كان على الموقع بشكل عام، واتحدّث لدفعة HireReady الحالية بدل ما يبقى فيه كارتين لنفس المنحة.",
 "cost": "free",
-"cost_source": "https://nti.sci.eg/ — \"Train To Hire (4 Month) … Full scholarship. 288 technical hours, 132 soft skills hours, and 120 on job training hours.\"",
+"cost_source": "https://mcit.gov.eg/ar/Media_Center/Latest_News/Announcement/121721 — إعلان وزارة الاتصالات 15 ديسمبر 2026: \"يُعلن المعهد القومي للاتصالات عن فتح باب التقديم في دورة جديدة من مبادرة شباب مصر الرقمية – برنامج الجاهز للتوظيف، وهي منحة مجانية مدتها أربعة أشهر، تستهدف خريجي الجامعات بحد أقصى خمس سنوات من التخرج.\"",
 "sections": [
 "gov"
 ]
@@ -3417,7 +3506,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "yc-startup-school",
@@ -3454,7 +3544,8 @@ window.FORSA_DATA = [
 "site": "https://yle-foundation.com/",
 "conditions": "مفتوح للشباب من مصر وخارجها، والتخصصات المطلوبة: سوشيال ميديا ومحتوى، جرافيك، تصوير، علاقات عامة، بحث وتقارير.",
 "note": "رسوم المشاركة مش معلنة على صفحة المنظم. المؤسسة معتمدة لدى UNCCD وUNEP وعندها صفة استشارية في ECOSOC، والتطوع فيه تدريب عملي وشهادة مشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "creativa-hubs",
@@ -3463,7 +3554,7 @@ window.FORSA_DATA = [
 "field": "ريادة أعمال",
 "modeKey": "hybrid",
 "mode": "أونلاين وأوفلاين",
-"title": "مراكز إبداع مصر الرقمية (Creativa)، ورش وبوتكامبات مجانية في المحافظات",
+"title": "مراكز إبداع مصر الرقمية (Creativa)، ورش وبوتكامبات في المحافظات",
 "org": "وزارة الاتصالات وتكنولوجيا المعلومات ومعهد تكنولوجيا المعلومات (ITI)",
 "place": "فروع كريتيفا في القاهرة والمنوفية وقنا وسوهاج وبني سويف والمنصورة وبورسعيد وغيرها",
 "date_text": "ورش وبوتكامبات على مدار السنة، والإعلان عن كل دفعة على صفحة الفعاليات",
@@ -3475,7 +3566,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "eeic-companies-arabic",
@@ -3655,7 +3747,7 @@ window.FORSA_DATA = [
 "field": "ريادة أعمال",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "البلوك تشين والأصول الرقمية، مساق مجاني من جامعة نيقوسيا",
+"title": "البلوك تشين والأصول الرقمية، مساق من جامعة نيقوسيا",
 "org": "جامعة نيقوسيا (University of Nicosia)، معهد المستقبل",
 "place": "أونلاين بالكامل",
 "date_text": "المسار التمهيدي يبدأ 8 فبراير 2027 ومدته 12 أسبوع",
@@ -3664,7 +3756,8 @@ window.FORSA_DATA = [
 "site": "https://www.unic.ac.cy/iff/education-and-training/free-courses-moocs/blockchain-and-digital-assets/",
 "conditions": "مفتوح للمهنيين والطلاب وأي حد بيحب التعلم المستمر. استمارة التسجيل بتسأل عن بلد الإقامة والحالة الدراسية، والصفحة الرسمية مش بتذكر أي قيد على الجنسية.",
 "note": "مساق أونلاين بمحاضرات مسجلة وجلسات أسئلة أسبوعية مباشرة، عن البلوك تشين والعملات الرقمية والأصول الرقمية والتمويل اللامركزي، وشهادة إتمام بعد الاختبار النهائي. الصفحة الرسمية مش بتحدد لغة تدريس منفصلة، ومحتواها بالإنجليزي. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "tue-vip-ten-february-2027",
@@ -3758,7 +3851,8 @@ window.FORSA_DATA = [
 "site": "https://www.aigcasia.org/events/world-university-aigc-2027",
 "conditions": "لطلاب البكالوريوس والدراسات العليا والدبلوم في أي دولة، وللخريجين خلال آخر 3 سنين. فردي أو فريق من 2 لـ 5 أفراد من جامعات ودول مختلفة، وحالة الطالب بتتأكد قبل المشاركة الرسمية.",
 "note": "التسجيل المبكر لحد 31 ديسمبر 2026، والعمل بيتعمل وبيتسلم من 1 يناير لحد 31 مارس 2027 الساعة 23:59 بتوقيت شنغهاي. التسجيل بيتم بحساب على بوابة AIGC ASIA قبل تسليم العمل. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "hack-nation-global-ai-hackathon-8-2027",
@@ -3767,7 +3861,7 @@ window.FORSA_DATA = [
 "field": "ذكاء اصطناعي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "Hack-Nation 8، هاكاثون عالمي مجاني للذكاء الاصطناعي",
+"title": "Hack-Nation 8، هاكاثون عالمي للذكاء الاصطناعي",
 "org": "Hack-Nation",
 "place": "أونلاين بالكامل",
 "date_text": "الهاكاثون 24 ساعة يومي 27 و28 فبراير 2027، والتقديم مفتوح لحد ما الأماكن تتملي",
@@ -3776,7 +3870,8 @@ window.FORSA_DATA = [
 "site": "https://hack-nation.ai/",
 "conditions": "مفتوح للمطورين من أي مكان، والتقديم بيتراجع على دفعات والقبول مطلوب للمشاركة. تقدر تشارك أونلاين من أي مكان أو تختار مركز حضوري عند التقديم، والفريق اختياري وبحد أقصى 4 أفراد.",
 "note": "هاكاثون ذكاء اصطناعي عالمي لمدة 24 ساعة يومي 27 و28 فبراير 2027، وعرض النهائيات أونلاين يوم 6 مارس 2027. المواعيد كلها بتوقيت الساحل الشرقي الأمريكي. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "ai-vibecoding-hackathon-2027",
@@ -3826,12 +3921,12 @@ window.FORSA_DATA = [
 "title": "تحدي YouthX العالمي لابتكار الحرم الجامعي 2027",
 "org": "Unicorn Next Advisory",
 "place": "أونلاين بالكامل",
-"date_text": "مسابقة أونلاين، وملف التحدي آخره 31 ديسمبر 2026 الساعة 11:59 مساءً بتوقيت الهند، والتعبير عن الاهتمام مطلوب قبلها بحلول 17 ديسمبر 2026",
-"deadline": "2026-12-31",
-"apply": "https://unicornnext.com/youthx/#youthx-apply",
+"date_text": "آخر ميعاد لملف التحدي 7 يناير 2027، 11:59 مساءً بتوقيت الهند",
+"deadline": "2027-01-07",
+"apply": "https://unicornnext.com/youthx/challenge-entry/",
 "site": "https://unicornnext.com/youthx/",
-"conditions": "لطلاب الجامعات من 18 لـ 25 سنة، والخريجين خلال آخر سنتين لحد 28 سنة لو في برنامج ريادة أعمال أو مسرعة جامعية. الفريق من 1 لـ 5 أفراد من نفس الجامعة. ملف التحدي محتاج مشكلة وحل وخطة دخول للسوق، وعرض لحد 10 شرائح، ولينك تجربة لحد 3 دقايق، وفيديو للفريق لحد دقيقتين.",
-"note": "المشاركة مجانية للطلاب والجامعات. آخر ميعاد لملف التحدي 31 ديسمبر 2026 الساعة 11:59 مساءً بتوقيت الهند. وقبل كده لازم تسجّل اهتمامك بحلول 17 ديسمبر 2026، والمنظم محدّدش وقت ولا توقيت للتعبير عن الاهتمام. بعد التقديم فيه ورش إرشاد من 5 يناير لـ 12 فبراير 2027، وعرض أونلاين يومي 16 و17 فبراير، والنهائي 9 أبريل 2027 في لندن أو أونلاين. استمارة التحدي بتسأل عن صلاحية جواز السفر لمن بيفكر في نهائي لندن.",
+"conditions": "فرق من 1 لـ5 طلاب من نفس الجامعة، أعمارهم من 18 لـ25 سنة، أو خريجين خلال آخر سنتين (لحد 28 سنة) لو في برنامج ريادة أعمال أو مسرعة جامعية. ملف التحدي لازم يشمل المشكلة والحل وخطة الدخول للسوق، وعرض PDF لحد 10 شرائح على Drive أو Dropbox، وديمو لحد 3 دقايق، وفيديو للفريق لحد دقيقتين.",
+"note": "المشاركة مجانية للطلاب والجامعات. مفيش تسجيل مسبق: الاستمارة نفسها هي ملف التحدي، ومفتوحة لحد 7 يناير 2027 الساعة 11:59 مساءً بتوقيت الهند. بعد كده: إعلان أفضل 100 في 9 يناير 2027، ورش إرشاد أونلاين من 12 يناير لـ19 فبراير، والنهائي 9 أبريل 2027 في لندن أو أونلاين. الأهلية الجغرافية غير معلنة: المنظم بيقول إن المسابقة بتشمل «أكتر من 25 دولة» من غير ما ينشر ليستة الدول، فمصر مش متأكد إنها ضمنها — يستحسن تسأل المنظم قبل ما تجهّز الملف.",
 "cost": "free",
 "cost_source": "https://unicornnext.com/youthx/ — \"Does it cost anything? No. The challenge is free for students and universities.\""
 },
@@ -3845,12 +3940,12 @@ window.FORSA_DATA = [
 "title": "زمالة Millennium للقيادة الطلابية، دفعة 2027",
 "org": "Millennium Campus Network مع مبادرة الأمم المتحدة الأكاديمية (UNAI)",
 "place": "على حرم جامعتك",
-"date_text": "البرنامج من أغسطس لـ نوفمبر 2027، والتقديم مفتوح ويُراجع على أساس مستمر، والموعد ذو الأولوية 30 ديسمبر 2026 الساعة 11:59 مساءً بتوقيت شرق أمريكا",
-"deadline": "2026-12-30",
+"date_text": "البرنامج من أغسطس لـ نوفمبر 2027، والتقديم مفتوح ويتراجع على أساس مستمر؛ موعد الأولوية اللي كان 30 ديسمبر 2026 عدّى والمنظم بيذكر «موعد الأولوية القادم»، ومفيش آخر موعد نهائي معلن",
+"deadline": null,
 "apply": "https://www.millenniumfellows.org/apply",
 "site": "https://www.millenniumfellows.org/fellowship",
 "conditions": "لازم تكون 18 سنة أو أكثر، وطالب بكالوريوس مسجل خلال الفترة من أغسطس لـ نوفمبر 2027. الاختيار بيتم للحرم الجامعي نفسه: كل فوج محتاج 8 زملاء مختارين على الأقل في نفس الجامعة، والحرم بيتنافس عليه. البرنامج مش أونلاين: الجلسات بتتم على حرم جامعتك مع الفوج. التقديم الفردي مش معناه قبول، وممكن متلاقيش فوج في جامعتك.",
-"note": "الزمالة مجانية للمقبولين، والموقع الرسمي بيقول مفيش أي رسوم على الطلاب ولا على الجامعات. التقديم في الدور الأول فردي وبيتراجع على أساس مستمر، والموعد ذو الأولوية الأربعاء 30 ديسمبر 2026 الساعة 11:59 مساءً بتوقيت شرق أمريكا. البرنامج على الحرم الجامعي، ومحتاج 8 زملاء مختارين على الأقل في نفس الحرم، فالانضمام لوحدك مش مضمون.",
+"note": "الزمالة مجانية للمقبولين، والموقع الرسمي بيقول مفيش أي رسوم على الطلاب ولا على الجامعات. التقديم في الدور الأول فردي وبيتراجع على أساس مستمر، و30 ديسمبر 2026 كان موعد أولوية مش آخر موعد — الصفحة بتقول «Applications to the Class of 2027 are now open» وبتشير لـ«الموعد ذو الأولوية القادم»، فالصف بيفضل مفتوح. البرنامج على الحرم الجامعي، ومحتاج 8 زملاء مختارين على الأقل في نفس الحرم، فالانضمام لوحدك مش مضمون.",
 "cost": "free",
 "cost_source": "https://www.millenniumfellows.org/apply — \"Millennium Fellowship is a free of cost program. There is no fee or charge for the students and universities.\""
 },
@@ -4001,9 +4096,10 @@ window.FORSA_DATA = [
 "deadline": "2027-01-02",
 "apply": "https://innovart2027.devpost.com/register?flow%5Bdata%5D%5Bchallenge_id%5D=31108&flow%5Bname%5D=register_for_challenge",
 "site": "https://innovart-hack.com/2027",
-"conditions": "مفتوح للطلاب من أي عمر ومن أي خلفية تقنية. فردي أو فريق. المشروع لازم يجمع الفن بالتقنية، زي لعبة أو تطبيق أو تجربة تفاعلية، وبيتعرض أونلاين في 3 يناير.",
+"conditions": "طلاب من سن 13 سنة أو أكبر (حسب صفحة Devpost)، من أي خلفية تقنية، فردي أو فريق. المشروع لازم يجمع الفن بالتقنية، زي لعبة أو تطبيق أو تجربة تفاعلية، وبيتعرض أونلاين في 3 يناير.",
 "note": "لازم تسجل المشروع على Devpost بحساب، وبعدها تسجل العرض عبر فورم منفصل المنظم بينشره في قناته على Discord، والاتنين قبل 12 ظهرًا بتوقيت شرق أمريكا يوم 2 يناير 2027، اللي هو 7 مساءً بتوقيت مصر. معاد العرض يوم 3 يناير مبدئي وممكن يتظبط على توقيت المشاركين. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "free",
+"cost_source": "https://innovart2027.devpost.com/ — «Event Overview: Format: Fully online · Entry fee: Free · Participation: Individuals and teams · Eligibility: Open to participants of all ages and technical backgrounds»"
 },
 {
 "code": "international-linguistics-challenge-2026-free-qualification",
@@ -4022,7 +4118,8 @@ window.FORSA_DATA = [
 "conditions": "مفتوح لطلاب من كل الدول، وفئة Senior للطلاب في أول سنة جامعة أو أعلى أو من سن 19 سنة فأكثر. الجولة دي مجانية حسب صفحة المنظم، وتقدر تكتفي بيها وتاخد شهادة من غير ما تكمل للجولات اللي بعدها.",
 "note": "اللي بعد جولة التأهل مدفوع: الجولة التمهيدية Pre-Final اختيارية وبفلوس، وصفحات المنظم مختلفة في قيمة الرسم (27 يورو في صفحة الجولات و15 يورو في صفحة الدعم)، فالإعلان ده عن الجولة المجانية بس. الحلول خمسة أسئلة عن أنماط اللغة وبنيتها، والتسليم عبر حساب على منصة المنظم.",
 "cost": "free_entry_costs_extra",
-"cost_source": "https://lingchallenge.org/en/submission — \"Participation in the Qualification Round is free for all students.\""
+"cost_source": "https://lingchallenge.org/en/submission — \"Participation in the Qualification Round is free for all students.\"",
+"cost_badge": "الدخول مجاني"
 },
 {
 "code": "nasa-data-to-discovery-challenge-phase-1-2027",
@@ -4031,7 +4128,7 @@ window.FORSA_DATA = [
 "field": "أخرى",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "NASA Data to Discovery 2027، تحدٍّ بحثي مجاني في صحة رواد الفضاء والمحاصيل الفضائية",
+"title": "NASA Data to Discovery 2027، تحدٍّ بحثي في صحة رواد الفضاء والمحاصيل الفضائية",
 "org": "NASA Open Science Data Repository مع DrivenData",
 "place": "أونلاين بالكامل",
 "date_text": "المرحلة الأولى أونلاين، ومقترح البحث آخره 23 فبراير 2027 الساعة 11:59 مساءً بتوقيت UTC",
@@ -4040,7 +4137,8 @@ window.FORSA_DATA = [
 "site": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
 "conditions": "المرحلة الأولى مفتوحة للباحثين في أي مرحلة مهنية وللطلاب وللباحثين المستقلين، بشرط إنك مقيم بشكل قانوني في مكان بيسمح بالمشاركة ومش مستهدف بعقوبات.",
 "note": "التحدي بيستخدم بيانات NASA المفتوحة لاقتراح أبحاث عن صحة رواد الفضاء أو موثوقية المحاصيل في الرحلات الطويلة. المشاركة عبر حساب على DrivenData، وفيه مراجعة اختيارية في منتصف الطريق آخرها 11 يناير 2027 الساعة 11:59 مساءً بتوقيت UTC. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "hacksaigon-innovation-sprint-2027",
@@ -4125,7 +4223,7 @@ window.FORSA_DATA = [
 "field": "أخرى",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "كأس KCF الجامعي للشطرنج 2027، بطولة مجانية أونلاين لفرق الجامعات",
+"title": "كأس KCF الجامعي للشطرنج 2027، بطولة أونلاين لفرق الجامعات",
 "org": "Kasparov Chess Foundation",
 "place": "أونلاين بالكامل",
 "date_text": "التسجيل بيقفل 5 فبراير 2027 الساعة 10 صباحًا بتوقيت شرق أمريكا، والبطولة 6 و7 فبراير 2027",
@@ -4134,7 +4232,8 @@ window.FORSA_DATA = [
 "site": "https://kcfuniversitycup.org/",
 "conditions": "لطلاب أي مؤسسة تعليم عالي في العالم، بشرط إنهم مسجلين في مادة واحدة على الأقل في ترم يناير 2027. الفريق لازم يكون 4 لاعبين + بديل اختياري، ومفيش فريق بأقل من 4. فرق روسيا وبيلاروسيا مستبعدة. الحد 5 فرق لكل جامعة.",
 "note": "التسجيل محتاج إيميل جامعي رسمي وقائد فريق وخطاب موقع أو مختوم من الجامعة يثبت إن كل لاعب طالب حالي، ولازم يتسلم مع التسجيل. اللاعبين لازم يكونوا حاضرين على Zoom بالكاميرا شغالة أثناء اللعب. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "synapse-youth-facilitators-2027",
@@ -4162,7 +4261,7 @@ window.FORSA_DATA = [
 "field": "هندسي",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "Global Appathon 2027، هاكاثون مجاني أونلاين لتطبيقات تخدم أهداف التنمية المستدامة",
+"title": "Global Appathon 2027، هاكاثون أونلاين لتطبيقات تخدم أهداف التنمية المستدامة",
 "org": "App Inventor Foundation وMIT App Inventor",
 "place": "أونلاين بالكامل",
 "date_text": "التسليم مفتوح لحد 2 أبريل 2027 الساعة 23:59 بتوقيت Anywhere on Earth",
@@ -4171,7 +4270,8 @@ window.FORSA_DATA = [
 "site": "https://globalappathon.org/",
 "conditions": "مفتوح لأي حد في العالم ما عدا الدول اللي عليها حظر أمريكي (إيران وكوبا وسوريا وكوريا الشمالية والقرم ودونيتسك ولوهانسك). فئة Adult من 19 سنة أو أكبر، فردي أو فريق لحد 5 أفراد، وممكن الفريق يكون من بلاد مختلفة. لازم كل عضو في الفريق يعمل حساب على بوابة Appathon.",
 "note": "المشروع تطبيق موبايل بـ MIT App Inventor حول هدف أو أكتر من أهداف التنمية المستدامة، مع فيديو من دقيقتين لتلاتة وعرض تقديمي بالإنجليزي (الفيديو ممكن بلغة تانية لو فيه ترجمة إنجليزية). الفائزين ممكن ياخدوا دعوة للعرض في MIT، والمنظم بيقول إن اللي مش قادر يدخل أمريكا يقدر يعرض عن بُعد أو يأجل الدعوة لـ 2028، ومش معلن تمويل سفر أو إقامة لـ 2027. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "lu-memorial-scholarship-2027",
@@ -4189,7 +4289,8 @@ window.FORSA_DATA = [
 "site": "https://lu-memorial.org/lu-memorial-scholarship/",
 "conditions": "للطلاب الجامعيين، بكالوريوس أو دراسات عليا، في أي دولة بما فيهم مصر. الاختيار على أساس الحاجة المالية، والجنسية ووضع الإقامة مش من ضمن المعايير.",
 "note": "المنحة 5,000 دولار تُصرف مرة واحدة. التقديم أونلاين وبيطلب بيان الحاجة المالية وتفاصيل دخل الأسرة، وتقدير تكاليف ومصادر سنة دراسية كاملة، وأربع إجابات قصيرة، وتوصية واحدة من شخص بالغ خارج الأسرة يعرف ظروفك، وسجل دراسي غير رسمي والنسخة العادية مقبولة. المرشحين النهائيين بيعملوا مقابلة أونلاين من 30 لـ 45 دقيقة. المنحة تنافسية ومش مضمونة، واللي بيفوز من خارج أمريكا ممكن يحتاج أوراق ضريبية قبل الصرف. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "era-global-game-design-challenge-2027",
@@ -4274,7 +4375,7 @@ window.FORSA_DATA = [
 "field": "أخرى",
 "modeKey": "online",
 "mode": "أونلاين",
-"title": "جوائز Global Undergraduate Awards 2027، تقديم مجاني لأعمالك الدراسية المتميزة",
+"title": "جوائز Global Undergraduate Awards 2027، تقديم لأعمالك الدراسية المتميزة",
 "org": "Global Undergraduate Awards CLG",
 "place": "أونلاين بالكامل",
 "date_text": "التقديم مفتوح دلوقتي، والمنظم بيقول إن التسليم بيقفل في أوائل يونيو 2027، من غير تاريخ محدد معلن",
@@ -4283,7 +4384,8 @@ window.FORSA_DATA = [
 "site": "https://undergraduateawards.com/how-to-submit/",
 "conditions": "مش مفتوح لأي حد: لازم تكون في آخر سنة أو قبلها في البكالوريوس، أو اتخرّجت في السنة الدراسية اللي فاتت، والعمل اللي بتقدمه لازم يكون خد تقدير A أو ما يعادله. أي جامعة أو كلية في العالم مقبولة، بما فيهم مصر، وأغلب التخصصات داخلة. زوّد على كده إن السن مش مذكور كشرط، والمعيار هو سنة الدراسة والتقدير.",
 "note": "بتعمل حساب على البوابة الرسمية، وتختار فئة، وتشيل اسمك من العمل عشان التحكيم مجهول، وترفع PDF. المنظم مش معلن تاريخ ولا ساعة محددة لآخر موعد، بس البوابة شغالة والتقديم مفتوح دلوقتي، فتابع صفحتهم قبل ما تفترض إن لسه في وقت. الفائزين العالميين ممكن يتدعوا لقمّة دبلن، والدعوة والسفر شروطهم منفصلة ومش معلنة بالكامل، فمتعتمدش عليها من غير ما تسأل المنظم. المنظم مش ناشر رسوم المشاركة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "gogec-global-open-genetic-engineering-competition-2027",
@@ -4399,7 +4501,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "riseup-summit",
@@ -4421,7 +4524,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cairo-ict-2027",
@@ -4466,7 +4570,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cairo-book-fair-2027",
@@ -4488,7 +4593,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "ciff-2027",
@@ -4510,7 +4616,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "cairo-jazz-2027",
@@ -4556,7 +4663,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "elgouna-ff-2027",
@@ -4578,7 +4686,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "techne-summit-2027",
@@ -4624,7 +4733,8 @@ window.FORSA_DATA = [
 "annual": true,
 "sections": [
 "event-eg"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "tedxcairouniversity-2027",
@@ -4666,7 +4776,8 @@ window.FORSA_DATA = [
 "site": "https://ese-eg.com/",
 "conditions": "الشروط معلنة على صفحة البرنامج بس مش موثقة هنا.",
 "note": "زرار «Click Here to Register» على صفحة البرنامج بيوّدي على فورم placeholder بيرجع not-found، فمفيش مسار تقديم شغال دلوقتي. الرسوم مش معلنة.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "unesco-internship-2027",
@@ -4683,7 +4794,7 @@ window.FORSA_DATA = [
 "apply": "https://careers.unesco.org/content/Internship-Programme/",
 "site": "https://careers.unesco.org/content/Internship-Programme/",
 "conditions": "سن 20 سنة على الأقل، وسنة تالتة أو أخيرة بكالوريوس أو ماجستير/دكتوراه أو خريج خلال 12 شهر، وإتقان إنجليزي أو فرنسي.",
-"note": "التدريب نفسه غير مدفوع: اليونسكو مش بتدفع أي مقابل مادي، والسفر والتأمين الصحي على المتدرب. التقديم أونلاين ومجاني.",
+"note": "التدريب نفسه غير مدفوع: اليونسكو مش بتدفع أي مقابل مادي، والسفر والتأمين الصحي على المتدرب. التقديم أونلاين ومجاني. لينك البطاقة بيوصّل لصفحة البرنامج العامة (بورصة مرشحين بتفضل 6 شهور)، مش لإعلان تدريب محدد.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://careers.unesco.org/job/Multiple-INTERNSHIP-All-SectorsBureaus/1331682557/ — \"UNESCO does not remunerate interns. There is no compensation, financial or otherwise\" و\"Travel: You must arrange and finance your travel\"",
 "cost_badge": "التقديم مجاني، والتدريب نفسه من غير راتب"
@@ -4741,8 +4852,9 @@ window.FORSA_DATA = [
 "apply": "https://gust.com/accelerators/auc-venture-lab",
 "site": "https://business.aucegypt.edu/centers/vlab",
 "conditions": "شركات ناشئة تكنولوجية في مرحلة مبكرة من قطاعات كتير (ذكاء اصطناعي، صحة رقمية، زراعة، تكنولوجيا مالية، وغيرها). التقديم أونلاين على Gust.",
-"note": "أول حاضنة جامعية في مصر (من 2013). البرنامج بيقول إنه بيقدم خدمات التسريع بـ0% equity، ومفيش رسوم مذكورة على صفحة التقديم.",
-"cost": "unknown"
+"note": "أول حاضنة جامعية في مصر (من 2013). البرنامج بيقول إنه بيقدم خدمات التسريع بـ0% equity، ومفيش رسوم مذكورة على صفحة التقديم. آخر ميعاد معلن كان 29 ديسمبر 2026 وعدّى، فالصف اتقفل بالتاريخ.",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "np-accelerate-2027",
@@ -4836,7 +4948,8 @@ window.FORSA_DATA = [
 "site": "https://www.giz.de/en/career/jobs/internships",
 "conditions": "طالب مقيد في جامعة أو خريج خلال 6 شهور من بداية التدريب، وتخصصات زي إدارة الأعمال والقانون والعلوم البيئية والزراعة.",
 "note": "التقديم أونلاين بس على التدريبات المعلنة، ومفيش قبول لطلبات من غير إعلان. GIZ مش منزّلة مكافأة التدريب على صفحة التدريب.",
-"cost": "unknown"
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "emys-code-camp-2026",
@@ -4857,7 +4970,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "nigsd-100-million-learners",
@@ -4878,7 +4992,8 @@ window.FORSA_DATA = [
 "cost": "unknown",
 "sections": [
 "gov"
-]
+],
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "egtap-ecommerce-live-2026-12-19",
@@ -4894,13 +5009,13 @@ window.FORSA_DATA = [
 "apply": "https://egtap.com/dashboard/courses/details/609",
 "site": "https://egtap.com/dashboard/courses/unlogged",
 "conditions": "المنصة موجهة للعاملين والمهتمين والدارسين في قطاعي السياحة والآثار؛ مستوى الدورة متوسط. يلزم إنشاء حساب على EGTAP للتسجيل.",
-"note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. تشرح أساسيات التجارة الإلكترونية وإدارة المتاجر الرقمية. صفحة EGTAP بتعرض الدورة مجانًا، ومفيش موعد نهائي للتسجيل منشور. الكلاس معاده ثابت: 19 ديسمبر 2026 من 8 لـ10 بالليل. صفحة الدورة على EGTAP بقت بتقول «لا توجد دورات متاحة لك حاليا» (18 ديسمبر 2026)، فالتسجيل مقفول.",
+"note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. تشرح أساسيات التجارة الإلكترونية وإدارة المتاجر الرقمية. صفحة EGTAP بتعرض الدورة مجانًا، ومفيش موعد نهائي للتسجيل منشور. الكلاس معاده ثابت: 19 ديسمبر 2026 من 8 لـ10 بالليل. الدورة لسه مدرجة في كتالوج EGTAP المجاني باسم «التجارة الالكترونية» (19 ديسمبر 2026).",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة الدورة تعرض كلمة مجاناً.",
 "sections": [
 "gov"
 ],
-"deadline": "2026-12-17"
+"deadline": "2026-12-19"
 },
 {
 "code": "egtap-guest-service-quality-2026-12-24",
@@ -4919,10 +5034,11 @@ window.FORSA_DATA = [
 "note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تركز على جودة الخدمة والضيافة. زر التسجيل يطلب حساب EGTAP؛ لا موعد نهائي منشور.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged، بطاقة الدورة تعرض كلمة مجاناً.",
-"deadline": "2026-12-24",
+"deadline": null,
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-24"
 },
 {
 "code": "egtap-hotel-training-management-2026-12-22",
@@ -4934,17 +5050,18 @@ window.FORSA_DATA = [
 "title": "إدارة التدريب الفندقي، دورة مجانية مباشرة من EGTAP",
 "org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
 "place": "بث مباشر عبر منصة EGTAP",
-"date_text": "22 ديسمبر 2026، 7:00–8:30 مساءً؛ المستوى الأول. بطاقة الكتالوج تعرض ساعتين تدريبيتين.",
+"date_text": "22 ديسمبر 2026، 7:00–8:30 مساءً؛ المستوى الأول. الجلسة خلصت، ومفيش جلسة تانية معلنة لنفس الدورة على الكتالوج.",
 "apply": "https://egtap.com/dashboard/courses/details/592",
 "site": "https://egtap.com/dashboard/courses/unlogged",
 "conditions": "المنصة موجهة للعاملين والمهتمين والدارسين في قطاعي السياحة والآثار؛ صفحة الدورة تصف تخطيط وتنفيذ التدريب في القطاع الفندقي.",
-"note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تركز على تحديد الاحتياجات التدريبية وتصميم حقائب التدريب الفندقي وتقييمه. زر التسجيل يطلب حساب EGTAP؛ لا موعد نهائي منشور.",
+"note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تركز على تحديد الاحتياجات التدريبية وتصميم حقائب التدريب الفندقي وتقييمه. الكتالوج بيعرض بداية الجلسة ونهايتها في 22 ديسمبر 2026، ومفيش جلسة قادمة معلنة لنفس الدورة، فالصف بيتقفل بعد الجلسة.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged، بطاقة الدورة تعرض كلمة مجاناً.",
-"deadline": "2026-12-22",
+"deadline": null,
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-22"
 },
 {
 "code": "egtap-marketing-promotion-2026-12-26",
@@ -4963,10 +5080,11 @@ window.FORSA_DATA = [
 "note": "محتاج تعمل حساب مجاني على منصة EGTAP الأول، وبعدين تدخل على صفحة الدورة وتسجل. صفحة التفاصيل تتناول التسويق التقليدي والرقمي، تحليل السوق، والجمهور المستهدف. زر التسجيل يطلب حساب EGTAP؛ لا موعد نهائي منشور.",
 "cost": "free",
 "cost_source": "https://egtap.com/dashboard/courses/unlogged، بطاقة الدورة تعرض كلمة مجاناً.",
-"deadline": "2026-12-26",
+"deadline": null,
 "sections": [
 "gov"
-]
+],
+"session_date": "2026-12-26"
 },
 {
 "code": "egtap-leadership-2027-01",
@@ -5029,7 +5147,8 @@ window.FORSA_DATA = [
 "conditions": "سن 20 سنة على الأقل، وخلصت 3 سنين دراسة جامعية على الأقل، أو خلصت مؤهل خلال 18 شهر.",
 "note": "WHO بتوفر تأمين طبي وتأمين ضد الحوادث لكل المتدربين. الصفحة مش منزّلة مكافأة، فحالة الرسوم مش معلنة.",
 "cost": "unknown",
-"cost_source": null
+"cost_source": null,
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "code": "unwomen-internship-2027",
@@ -5046,7 +5165,7 @@ window.FORSA_DATA = [
 "apply": "https://www.unwomen.org/en/about-us/employment/internship-programme",
 "site": "https://www.unwomen.org/en/about-us/employment/internship-programme",
 "conditions": "طالبة أو طالب في آخر سنة أو خريج حديث في مجالات زي الاتصال والسياسات والبحث والبرامج والمالية وتكنولوجيا المعلومات.",
-"note": "UN Women مش بتدفع مقابل مادي للتدريب، بس ممكن تصرف بدل بسيط للمصاريف اليومية لو المتدرب مش مدعوم من جهة تانية. التقديم مجاني.",
+"note": "UN Women مش بتدفع مقابل مادي للتدريب، بس ممكن تصرف بدل بسيط للمصاريف اليومية لو المتدرب مش مدعوم من جهة تانية. التقديم مجاني.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://www.unwomen.org/en/about-us/employment/internship-programme — \"Interns are not financially remunerated by UN Women for their work but may receive a stipend to help cover basic daily expenses related to the internship\"",
 "cost_badge": "التقديم مجاني، والتكاليف الإضافية على المتدرب"
@@ -5197,7 +5316,8 @@ window.FORSA_DATA = [
 "note": "التقديم لسه مفتوحش — يفتح في يناير 2027 حسب جدول الدورات الرسمي. التدريب مدفوع بأجر بالساعة، والتقديم مجاني.",
 "cost": "unknown",
 "cost_source": null,
-"annual": true
+"annual": true,
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "section": "upcoming",
@@ -5215,7 +5335,7 @@ window.FORSA_DATA = [
 "apply": "https://jobs.ilo.org/content/Internships/",
 "site": "https://jobs.ilo.org/content/Internships/",
 "conditions": "طلبة دراسات عليا أو خريجين في مجالات العمل والسياسات والاقتصاد والقانون.",
-"note": "التقديم لسه مفتوحش — يفتح في أبريل 2027. لو المتدرب مش مدعوم من جامعة أو جهة، ILO بتدفع بدل بسيط لمصاريف المعيشة، وتكاليف السفر والتأشيرة على المتدرب.",
+"note": "التقديم لسه مفتوحش — يفتح في أبريل 2027. لو المتدرب مش مدعوم من جامعة أو جهة، ILO بتدفع بدل بسيط لمصاريف المعيشة، وتكاليف السفر والتأشيرة على المتدرب.الشهادة أو التكلفة الإضافية مش داخلة.",
 "cost": "free_entry_costs_extra",
 "cost_source": "https://jobs.ilo.org/content/Internships/ — \"The ILO opens the Internship Roster, which is a call for applications, twice a year, normally in April and October\" و\"In case an intern is not supported by an institution..., a stipend to cover basic subsistence costs is paid by the ILO\"",
 "annual": true,
@@ -5347,7 +5467,8 @@ window.FORSA_DATA = [
 "note": "بموجب اتفاقية الشراكة، الطالب بيدخل كورسيرا من منصة الجامعة، وعند إكمال الكورس بياخد شهادة إلكترونية من الجامعة الدولية المانحة للكورس. صفحة الجامعة مش بتذكر أي رسوم على الطالب.",
 "cost": "unknown",
 "cost_source": null,
-"annual": false
+"annual": false,
+"cost_badge": "الرسوم مش معلنة"
 },
 {
 "section": "courses",
@@ -5591,6 +5712,593 @@ window.FORSA_DATA = [
 "gov"
 ],
 "cost_badge": "منحة مجانية بشرط التزام"
+},
+{
+"code": "imc-academy-free-courses",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "ريادة أعمال",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "أكاديمية مركز تحديث الصناعة (IMC Academy)، كورسات أونلاين مجانية في الأعمال والتصنيع",
+"org": "مركز تحديث الصناعة (IMC)",
+"place": "أونلاين بالكامل",
+"date_text": "منصة مفتوحة على مدار السنة، بتذاكر في وقتك من غير موعد تقديم",
+"deadline": null,
+"apply": "https://academy.imc-egypt.org/",
+"site": "https://www.imc-egypt.org/",
+"conditions": "مفتوح لأي حد، والتسجيل بحساب على المنصة",
+"note": "منصة تعلم إلكتروني تابعة لمركز تحديث الصناعة. الكورسات المعروضة موسومة FREE على المنصة، ومنها نموذج العمل، تطوير الأعمال والابتكار، TQM والمبيعات، SEO، Google Ads، إعلانات فيسبوك وإنستجرام، صناعة المحتوى، ISO 9001 وISO 20000.",
+"cost": "free",
+"cost_source": "https://academy.imc-egypt.org/ — كل كورسات المنصة معروضة بعلامة \"FREE\" على صفحة الكورسات.",
+"sections": [
+"gov"
+]
+},
+{
+"code": "goethe-deutsch-fuer-dich",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "تعليم",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "Deutsch für dich من معهد جوته، تمارين ألماني مجانية من A1 لـ C2",
+"org": "معهد جوته (Goethe-Institut)",
+"place": "أونلاين بالكامل",
+"date_text": "مفتوح على مدار السنة، تمارين ذاتية من غير مواعيد",
+"deadline": null,
+"apply": "https://www.goethe.de/prj/dfd/en/home.cfm",
+"site": "https://www.goethe.de/",
+"conditions": "مفتوح لأي حد، وكل المستويات من A1 لـ C2",
+"note": "منصة تمارين تفاعلية مجانية في القواعد والمفردات والقراءة والاستماع، وبتفيد في التحضير لامتحانات جوته وTestDaF. خاصية المجتمع والتسجيل اتوقفت، والتمارين شغالة من غير حساب.",
+"cost": "free",
+"cost_source": "https://www.goethe.de/prj/dfd/en/home.cfm — \"You can still practice German for free using our exercises\" و\"Start learning German now – for free with Deutsch für dich!\""
+},
+{
+"code": "yee-learn-turkish-free",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "تعليم",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "تعلّم التركي مجانًا من معهد يونس إمره (Learn Turkish For Free)",
+"org": "معهد يونس إمره (Yunus Emre Enstitüsü)",
+"place": "أونلاين بالكامل",
+"date_text": "المنصة مفتوحة على مدار السنة، بتتعلم في وقتك",
+"deadline": null,
+"apply": "https://turkce.yee.org.tr/en/",
+"site": "https://turkce.yee.org.tr/",
+"conditions": "مفتوح لأي حد من أي مكان",
+"note": "منصة التعلم عن بعد التابعة للمعهد: وحدات ومفردات على مستويات مختلفة، ودورات أونلاين مجانية بيتم الإعلان عنها على نفس الصفحة. دورات فرع المعهد بالقاهرة الحضورية بفلوس، والصف ده للدورات الأونلاين المجانية.",
+"cost": "free",
+"cost_source": "https://turkce.yee.org.tr/en/ — الموقع عنوانه \"Learn Turkish For Free\" والمنصة بتقدم المحتوى مجانًا على مستويات CEFR."
+},
+{
+"code": "msmeda-training-programs",
+"kind": "course",
+"kindLabel": "تدريب",
+"field": "ريادة أعمال",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "برامج جهاز تنمية المشروعات التدريبية في ريادة الأعمال",
+"org": "جهاز تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر (MSMEDA)",
+"place": "فروع ومكاتب الجهاز في المحافظات، وندوات بالجامعات ومراكز الشباب",
+"date_text": "برامج مستمرة طول السنة، والتقديم إلكتروني على منصة الجهاز أو من أقرب فرع",
+"deadline": null,
+"apply": "https://www.msmeda.org.eg/pages/2004",
+"site": "https://www.msmeda.org.eg/",
+"conditions": "مفتوح للشباب وطلاب الجامعات؛ بعض البرامج بتطلب مؤهل متوسط على الأقل والتفرغ أثناء التدريب",
+"note": "برامج زي «اكتشف قدراتك» (يوم) و«المهارات الريادية» (٢-٣ أيام) و«ولد فكرة مشروعك» (يومين) و«ابدأ مشروعك» (٥ أيام) ودورات متخصصة في الإدارة والتسويق. صفحة الجهاز الرسمية بتوصف البرامج والإجراءات ومش بتذكر رسوم؛ الرسوم مش معلنة على صفحة الجهاز.",
+"cost": "unknown",
+"cost_source": "https://www.msmeda.org.eg/ — \"يقوم جهاز تنمية المشروعات بتقديم عدد من التدريبات والخدمات الفنية المتخصصة بتكلفة مخفضة\" (يعني مش مجانية بالكامل، ونصيب المتدرب مش منشور).",
+"cost_badge": "الرسوم مش معلنة"
+},
+{
+"code": "france-postdoc-stdf-2027",
+"kind": "event",
+"kindLabel": "منحة",
+"field": "بحث علمي",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "منحة السفارة الفرنسية للباحثين بعد الدكتوراه 2027، بالشراكة مع STDF",
+"org": "السفارة الفرنسية في مصر مع هيئة تمويل العلوم والتكنولوجيا والابتكار (STDF)",
+"place": "معمل فرنسي في فرنسا، لمدة 6 شهور",
+"date_text": "التقديم لحد 14 يناير 2027",
+"deadline": "2027-01-14",
+"apply": "https://stdf.eg/web/grants/open",
+"site": "https://www.ifegypte.com/etudes-et-formations/bourses-et-appels-a-projets/",
+"conditions": "مصري الجنسية، دكتوراه من أقل من 10 سنين، السن أقل من 45 سنة.",
+"note": "المنحة بتغطي منحة شهرية 1850 يورو على الأقل، وتذاكر الطيران، والتأمين ومصاريف الإقامة، لستة شهور بحث في معمل فرنسي. التقديم من صفحة المنح المفتوحة على موقع STDF، وهي اللي المعهد الفرنسي بيوجّه إليها.",
+"cost": "free",
+"cost_source": "https://www.ifegypte.com/etudes-et-formations/bourses-et-appels-a-projets/ — «La bourse prend en charge : une allocation d'un minimum de 1850 € par mois, les billets d'avion, l'assurance et les frais de séjour»"
+},
+{
+"code": "feds-doctoral-2027",
+"kind": "event",
+"kindLabel": "منحة",
+"field": "بحث علمي",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "منحة FEDS 2027 لطلاب الدكتوراه، السفارة الفرنسية ووزارة التعليم العالي",
+"org": "السفارة الفرنسية في مصر مع وزارة التعليم العالي والبحث العلمي",
+"place": "مركز بحث فرنسي، لمدة 6 أو 12 أو 18 شهر",
+"date_text": "التقديم لحد 15 مارس 2027، والسفر بيبدأ 1 أكتوبر 2027",
+"deadline": "2027-03-15",
+"apply": "https://eservices.cdm.edu.eg/",
+"site": "https://www.ifegypte.com/etudes-et-formations/bourses-et-appels-a-projets/",
+"conditions": "مصري الجنسية، مقيد في الدكتوراه في جامعة حكومية أو وطنية مصرية، ومعيد أو مساعد باحث بالجامعة، والسن 35 سنة كحد أقصى.",
+"note": "ثلاث صيغ: 18 شهر (3 زيارات لطلاب الكوتوتيل)، 12 شهر (زيارتين لطلاب الإشراف المشترك)، أو 6 شهور. المنحة بتغطي 1850 يورو شهريًا على الأقل وتذاكر الطيران والتأمين ومصاريف الإقامة. التقديم إلكتروني على منصة خدمات الإدارة المركزية للبعثات.",
+"cost": "free",
+"cost_source": "https://www.ifegypte.com/etudes-et-formations/bourses-et-appels-a-projets/ — «La bourse prend en charge : une allocation d'un minimum de 1850 € par mois, les billets d'avion, l'assurance et les frais de séjour»"
+},
+{
+"code": "helm-seed-scholarship",
+"kind": "course",
+"kindLabel": "تدريب",
+"field": "مهارات",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "منحة SEED من Helm Academy، تدريب أونلاين مجاني للأشخاص ذوي الإعاقة",
+"org": "مؤسسة Helm (Helm Academy) بالشراكة مع مؤسسة دروسوس",
+"place": "أونلاين بالكامل",
+"date_text": "دفعات متتالية، والتقديم من صفحة البرنامج",
+"deadline": null,
+"apply": "https://www.helmacademy.com/en/seed-program/",
+"site": "https://www.helmegypt.org/training",
+"conditions": "للأشخاص ذوي الإعاقة، والقبول بيتقيّم على جودة استمارة التقديم واستيفاء الشروط.",
+"note": "برنامج 3 شهور، 8 كورسات أساسية وساعتين دراسة في الأسبوع، بأسلوب متاح بالكامل وبالعربي والإنجليزي، وشهادة إتمام في الآخر. المنحة بتشمل كمان 10 كورسات مجانية من أكاديمية Helm.",
+"cost": "free",
+"cost_source": "https://www.helmacademy.com/en/seed-program/ — «Fees Free» و«provides this program as a free scholarship for distinguished applicants»"
+},
+{
+"code": "minato-japanese-free",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "لغات",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "JF Japanese e-Learning Minato، كورسات ياباني مجانية من مؤسسة اليابان",
+"org": "مؤسسة اليابان (Japan Foundation)",
+"place": "أونلاين بالكامل",
+"date_text": "كورسات A1 وA2 مفتوحة للتقديم طول السنة",
+"deadline": null,
+"apply": "https://minato-jf.jp/",
+"site": "https://minato-jf.jp/",
+"conditions": "مفتوح لأي حد، والتسجيل بحساب مجاني على المنصة.",
+"note": "منصة التعلم الإلكتروني الرسمية لمؤسسة اليابان. كورسات مستوى A1 وA2 بالإنجليزي مجانية والتقديم مفتوح، وفيها اختبارات وشهادة إتمام. منصة مفتوحة على مدار السنة، مفيش دفعة بموعد نهائي.",
+"cost": "free",
+"cost_source": "https://minato-jf.jp/ — بطاقات الكورسات معلّمة «A1 English Free Applications Open» و«A2 English Free Applications Open»"
+},
+{
+"code": "stipendium-hungaricum-2027-28",
+"kind": "event",
+"kindLabel": "منحة",
+"field": "دراسة جامعية متعددة التخصصات",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "منحة Stipendium Hungaricum 2027/2028، دراسة كاملة في المجر",
+"org": "حكومة المجر — Tempus Public Foundation، عن طريق الإدارة المركزية للبعثات بوزارة التعليم العالي",
+"place": "جامعات المجر",
+"date_text": "التقديم لحد 15 يناير 2027، 14:00 بتوقيت وسط أوروبا (15:00 بتوقيت القاهرة)، والدراسة تبدأ سبتمبر 2027",
+"deadline": "2027-01-15",
+"apply": "https://stipendiumhungaricum.hu/apply/",
+"site": "https://stipendiumhungaricum.hu/",
+"conditions": "مصر مدرجة كدولة مرسلة في دليل 2027/2028؛ التقديم على البكالوريوس والماجستير والدكتوراه حسب قائمة البرامج المتاحة لشريك الإرسال.",
+"note": "المنحة بتغطي الرسوم الدراسية بالكامل، مع مخصص شهري ومساهمة في الإقامة وتأمين طبي. نداء التقديم نفسه بينص إن الدعم مش بيغطي كل تكاليف المعيشة، فالمعيشة مدعومة جزئيًا. التقديم على دفعة 2027/2028 فتح 14 ديسمبر 2026، والطلب بيتبعت لـTempus Public Foundation ولشريك الإرسال المصري.الشهادة أو التكلفة الإضافية مش داخلة.",
+"cost": "free_entry_costs_extra",
+"cost_badge": "الدراسة بلا رسوم، وتكاليف المعيشة مدعومة جزئيًا",
+"cost_source": "https://stipendiumhungaricum.hu/apply/ — نداء 2027/2028: إعفاء من الرسوم الدراسية، مخصص شهري، مساهمة في الإقامة، تأمين طبي، مع نص صريح إن الدعم لا يغطي كامل تكاليف المعيشة",
+"sections": [
+"gov"
+]
+},
+{
+"code": "hayakarima-tech-ambassadors-meta",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "مهارات رقمية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "سفراء التكنولوجيا: تدريب التسويق الإلكتروني وشهادة Meta من مؤسسة حياة كريمة",
+"org": "مؤسسة حياة كريمة",
+"place": "أونلاين، والامتحان في القاهرة",
+"date_text": "التسجيل مفتوح على استمارة المؤسسة، ومفيش موعد نهائي معلن",
+"deadline": null,
+"apply": "https://www.hayakarima.com/form/training-program",
+"site": "https://www.hayakarima.com/",
+"conditions": "للمهتمين بالتسويق الإلكتروني، والالتزام بحضور الامتحان في القاهرة.",
+"note": "30 ساعة تدريب أونلاين على أسبوعين (3 أيام في الأسبوع، 4 ساعات يوميًا)، والتأهيل لامتحان شهادة Meta لمساعد التسويق الإلكتروني. الاستمارة بتطلب بيانات شخصية وموافقة على تعليمات البرنامج، ومفيش فيها خطوة دفع. الصفحة مش بتذكر رسوم.",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
+},
+{
+"code": "hayakarima-secret-of-craft-jewelry",
+"kind": "course",
+"kindLabel": "تدريب",
+"field": "فنون",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "سر الصنعة: تدريب صناعة الحلي مع مؤسسة حياة كريمة ومؤسسة عزة فهمي",
+"org": "مؤسسة حياة كريمة مع مؤسسة عزة فهمي للصناعات الحرفية، ومكتبة الإسكندرية، بدعم أمازون مصر",
+"place": "القاهرة",
+"date_text": "التسجيل مفتوح على استمارة المؤسسة، ومفيش موعد نهائي معلن",
+"deadline": null,
+"apply": "https://www.hayakarima.com/form/training-form",
+"site": "https://www.hayakarima.com/",
+"conditions": "للسيدات الطموحات، والتدريب عملي مكثف على أيدي مدربين مؤسسة عزة فهمي.",
+"note": "برنامج تدريبي في أساسيات صناعة الحلي اليدوية، بيدّي مهارات فنية وتقنية للتأهل لسوق العمل أو تأسيس مشروع. الاستمارة بتجمع بيانات شخصية وتأهيلية، ومفيش فيها خطوة دفع، والصفحة مش بتذكر رسوم.",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
+},
+{
+"code": "cdf-khodeir-calligraphy-sixth-cohort-2026",
+"kind": "event",
+"kindLabel": "منحة",
+"field": "فنون",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "منحة مدرسة خضير البورسعيدي للخط العربي والزخرفة، الدفعة السادسة",
+"org": "صندوق التنمية الثقافية، وزارة الثقافة، بالتعاون مع مكتبات مصر العامة وجمعية خير بلدنا للتنمية المستدامة",
+"place": "20 فرعًا لمكتبات مصر العامة ومراكز صندوق التنمية الثقافية وجمعية خير بلدنا",
+"date_text": "الدراسة عامان، ثلاثة أيام أسبوعيًا؛ التقديم لحد 31 ديسمبر 2026",
+"deadline": "2026-12-31",
+"apply": "https://www.cdf.gov.eg/?q=node%2F26712%2F",
+"site": "https://www.cdf.gov.eg/?q=node%2F26712%2F",
+"conditions": "مصريون أو غير مصريين مقيمين داخل مصر؛ إجادة القراءة والكتابة واجتياز اختبار فني ومقابلة شخصية. إتمام الدراسة بيمنح شهادة حضور.",
+"note": "استمارة التقديم الرسمية على موقع صندوق التنمية الثقافية، وبتحدد الشروط والموعد النهائي 31 ديسمبر 2026. استمارة الصندوق نفسها مش بتذكر رسوم، والمجانية جاية من إعلان مكتبات مصر العامة الشريكة.",
+"cost": "free",
+"cost_badge": "مجاني — بحسب إعلان الجهة الشريكة",
+"cost_source": "https://mpl.org.eg/en/applications-are-now-open-for-the-sixth-cohort-at-the-khodeir-el-borsaidi-school-of-arabic-calligraphy-classes-will-be-held-at-20-branches-across-the-country/ — إعلان الشريك بيقول إن المنحة مجانية؛ استمارة cdf.gov.eg نفسها مش بتذكر رسوم",
+"sections": [
+"gov"
+]
+},
+{
+"code": "rctws-wastewater-reuse-free-self-study",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "موارد مائية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "Wastewater Treatment and Reuse، المحتوى الذاتي المجاني من RCTWS",
+"org": "المركز الإقليمي للتدريب على الموارد المائية والري (RCTWS)، وزارة الموارد المائية والري",
+"place": "أونلاين",
+"date_text": "محتوى ذاتي مدته 5 ساعات، متاح للتسجيل من غير موعد نهائي",
+"deadline": null,
+"apply": "https://www.rctws-eg.com/student-registration-page-2/?redirect_to=https://www.rctws-eg.com/courses/wastewater-treatment-reuse/&enrol_course_id=415",
+"site": "https://www.rctws-eg.com/courses/wastewater-treatment-reuse/",
+"conditions": "كل المستويات؛ الجمهور المذكور مهندسون ومسؤولون في المجال. المحتوى بالإنجليزية، وشهادة إكمال.",
+"note": "الصف ده بيغطي المحتوى الذاتي المجاني بس: 5 ساعات، متاح من غير موعد، وشهادة إكمال. الجلسات الحية بتتسجل بشكل منفصل عن الكورس وليها رسومها المعلنة على صفحة الكورس، ومش جزء من الصف ده.الشهادة أو التكلفة الإضافية مش داخلة.",
+"cost": "free_entry_costs_extra",
+"cost_badge": "المحتوى الذاتي مجاني",
+"cost_source": "https://www.rctws-eg.com/courses/wastewater-treatment-reuse/ — «Free access this course» و«Free - All Levels - 5 hours Duration - Certificate of completion»",
+"sections": [
+"gov"
+]
+},
+{
+"code": "china-gov-scholarship-2027-28",
+"kind": "event",
+"kindLabel": "منحة",
+"field": "دراسة جامعية متعددة التخصصات",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "منح الحكومة الصينية 2027/2028 للماجستير والدكتوراه عن طريق الإدارة المركزية للبعثات",
+"org": "الإدارة المركزية للبعثات، وزارة التعليم العالي، مع السفارة الصينية بالقاهرة",
+"place": "جامعات الصين",
+"date_text": "آخر ميعاد لتسليم الملفات للإدارة المركزية للبعثات الأحد 10 يناير 2027",
+"deadline": "2027-01-10",
+"apply": "https://cdm.mohesr.gov.eg/%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D8%B9%D8%AB%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D9%85%D8%AB%D9%8A%D9%84-%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D9%8A/%D8%A7%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%AD/%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%AD-%D8%A7%D9%84%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%85%D9%86-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%A7%D8%AC%D8%B3%D8%AA%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A7%D9%87-%D8%B7%D8%A8%D9%82%D9%8B%D8%A7-%D9%84%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A-%D9%84%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-2027-2028%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D9%87-%D9%84%D9%84%D8%A8%D8%B9%D8%AB%D8%A7%D8%AA-%D8%B9%D9%86-%D9%85%D9%86%D8%AD-%D9%84%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%AF%D8%B1%D8%AC%D8%AA%D9%89-%D8%A7%D9%84%D9%85%D8%A7%D8%AC%D8%B3%D8%AA%D9%8A%D8%B1-%D9%88-%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%D8%A7%D9%87-%D9%85%D9%82%D8%AF%D9%85%D8%A9-%D9%85%D9%86-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84",
+"site": "https://www.campuschina.org/scholarships/index.html",
+"conditions": "شرط أساسي: المتقدم مصري الجنسية وبيعمل بإحدى الجهات المدرجة بخطة البعثات، وخدمة سنة على الأقل في جهة العمل. السن لحد 30 سنة للماجستير و33 للدكتوراه، وIELTS أكاديمي 6 أو TOEFL دولي 78.",
+"note": "التخصصات: علوم الحاسب والذكاء الاصطناعي والشبكات والأمن السيبراني والهندسة البحرية والميكانيكية والكهربية والصناعية والعلاج الطبيعي واللغة الصينية. المنحة الشهرية 3000 يوان للماجستير و3500 للدكتوراه، مع إعفاء من رسوم التسجيل والقيد والدراسة والإقامة. التقديم على استمارة Type A على campuschina.org بكود 8181، والملفات بتتسلّم ورق في مقر الإدارة المركزية للبعثات، ومش بيتقبل التقديم بالبريد الإلكتروني. المنحة مش بتشمل تذاكر السفر، والبعثات بتتحملها طبقًا للائحة المالية.",
+"cost": "free",
+"cost_source": "https://cdm.mohesr.gov.eg/ (إعلان 14 ديسمبر 2026) — «اعفاء من رسوم التسجيل… اعفاء من رسوم القيد السنوي… قيمة المنحة الشهرية 3000 يوان لطلاب مرحلة الماجستير، 3500 لطلاب مرحلة الدكتوراه»",
+"sections": [
+"gov"
+]
+},
+{
+"code": "depi-self-study-platform",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "مهارات رقمية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "منصة التعلم الذاتي من وزارة الاتصالات (DEPI)، مسارات تدريب مجانية أونلاين",
+"org": "وزارة الاتصالات وتكنولوجيا المعلومات — منصة DEPI للتعلم الذاتي",
+"place": "أونلاين بالكامل",
+"date_text": "منصة مفتوحة على مدار السنة، مفيش دفعة بموعد نهائي",
+"deadline": null,
+"apply": "https://depi.gov.eg/StaticContent/SelfStudy",
+"site": "https://depi.gov.eg/StaticContent/SelfStudy",
+"conditions": "مفتوح لأي حد، والتسجيل بحساب على المنصة. التعلم ذاتي وبوتيرة المتدرب، من غير مواعيد دفعات.",
+"note": "منصة مستقلة للتعلم الذاتي فيها أكتر من 50 برنامج تدريبي و7 شركاء عالميين وأكتر من 10 مسارات تعليمية مجانية: مسارات Oracle السحابي، الذكاء الاصطناعي والذكاء التوليدي، علوم البيانات والتحليلات، الأمن السيبراني وأمن السحابة، تطوير البرمجيات وDevOps، قواعد البيانات، تطبيقات الأعمال والتحول الرقمي، والفنون والتسويق الرقمي. الشهادات من الشركاء التقنيين العالميين، والمنصة بتقول إنها مجاناً وبوتيرتك الخاصة وفي أي وقت.",
+"cost": "free",
+"cost_source": "https://depi.gov.eg/StaticContent/SelfStudy — «مجاناً، بوتيرتك الخاصة، وفي أي وقت» و«+10 مسار تعليمي مجاني»",
+"sections": [
+"gov"
+]
+},
+{
+"code": "sprints-sprintup-free",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "مهارات رقمية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "SprintUp من Sprints، 9 مسارات تأسيسية مجانية بشهادة في التقنية والأعمال",
+"org": "Sprints (منصة تدريب تقنية مصرية)",
+"place": "أونلاين بالكامل",
+"date_text": "المسارات مفتوحة على مدار السنة، والتسجيل من المنصة",
+"deadline": null,
+"apply": "https://sprints.ai/en-us/categories-journeys/all-programs/SprintUp",
+"site": "https://sprints.ai/en-us",
+"conditions": "مفتوح لأي حد، والمستوى مبتدئ. الدراسة أونلاين، والمنصة بتقدّر الالتزام بحوالي 10 ساعات في الأسبوع.",
+"note": "تسعة مسارات تأسيسية، كل واحد بشهادة، وكل مسار حوالي 40 ساعة على 3-4 أسابيع: DevOps Foundations، Mobile Development بـFlutter، Cybersecurity Fundamentals، Product Management، Digital Marketing، UI/UX Design، AI and Machine Learning Foundations، Web Development Fundamentals، Introduction to Software Testing. خد بالك: Sprints منصة تجارية وفيها برامج متقدمة برسوم، والمسارات التسعة دي بس هي اللي معلّمة Free على صفحة الكتالوج.",
+"cost": "free_entry_costs_extra",
+"cost_badge": "9 مسارات مجانية؛ باقي برامج المنصة برسوم",
+"cost_source": "https://sprints.ai/en-us/categories-journeys/all-programs/SprintUp — التسعة مسارات كل واحد مكتوب جنبه «Certificate» و«Free» على صفحة الكتالوج؛ الصفحة نفسها بتعرض برامج تانية بأسعار"
+},
+{
+"code": "egtap-intel-ai-for-citizens",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "ذكاء اصطناعي",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "Intel AI for Citizens، كورس مجاني من EGTAP بالتعاون مع وزارة الاتصالات",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار، والمدرب في الكتالوج MCIT Courses",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "3 ساعات تدريبية، 3 محاضرات، مستوى عام؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "المستوى عام، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP (إيميل وكلمة مرور) وبعدها زر «سجل الآن» على الدورة. الكتالوج العام هو المرجع: صفحة تفاصيل الدورة مش بتفتح لغير المسجل، وبطاقة الكتالوج نفسها بتعرضها مجاناً.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «Intel AI for Citizens» معلّمة «مجاناً»، 3 ساعات، 3 محاضرات، مستوى عام",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-german-language-communication",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "لغات",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "اللغة الألمانية ومهارات التواصل، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "28 ساعة تدريبية، 3 محاضرات و53 فيديو، مستوى مبتدئ؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى مبتدئ، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «اللغة الألمانية ومهارات التواصل» معلّمة «مجاناً»، 28 ساعة، 3 محاضرات، 53 فيديو، مستوى مبتدئ",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-mobile-photography-content-creation",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "مهارات رقمية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "التصوير وصناعة المحتوى بالموبايل: من الهواية إلى الاحتراف، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "10 ساعات تدريبية، محاضرة واحدة و10 فيديوهات، مستوى مبتدئ؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى مبتدئ، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «التصوير وصناعة المحتوى بالموبايل» معلّمة «مجاناً»، 10 ساعات، محاضرة واحدة، 10 فيديوهات، مستوى مبتدئ",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-mobile-video-editing",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "مهارات رقمية",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "فن المونتاج باستخدام الموبايل، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "10 ساعات تدريبية، محاضرة واحدة و10 فيديوهات، مستوى مبتدئ؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى مبتدئ، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «فن المونتاج باستخدام الموبايل» معلّمة «مجاناً»، 10 ساعات، محاضرة واحدة، 10 فيديوهات، مستوى مبتدئ",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-english-basics",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "لغات",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "أساسيات اللغة الإنجليزية، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "18 ساعة تدريبية، 10 محاضرات و72 فيديو، مستوى مبتدئ؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى مبتدئ، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «أساسيات اللغة الإنجليزية» معلّمة «مجاناً»، 18 ساعة، 10 محاضرات، 72 فيديو، مستوى مبتدئ",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-strategic-management-future",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "إدارة",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "الإدارة الاستراتيجية وصناعة المستقبل، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "15 ساعة تدريبية، 3 محاضرات و7 فيديوهات، مستوى متقدم؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى متقدم، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل. (الكتالوج نفسه بيكتب الاسم «الأدارة الاستراتيجية» بهمزة قطع، والصواب «الإدارة».)",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «الأدارة الاستراتيجية وصناعة المستقبل» معلّمة «مجاناً»، 15 ساعة، 3 محاضرات، 7 فيديوهات، مستوى متقدم",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-food-safety-menu-planning",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "سياحة وفندقة",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "سلامة الغذاء والتخطيط للقوائم الغذائية، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "8 ساعات تدريبية، 7 محاضرات و55 فيديو، مستوى متقدم؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى متقدم، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «سلامة الغذاء والتخطيط للقوائم الغذائية» معلّمة «مجاناً»، 8 ساعات، 7 محاضرات، 55 فيديو، مستوى متقدم",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-ideal-service",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "سياحة وفندقة",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "سر الخدمة المثالية (من البداية للاحتراف)، كورس مجاني من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "أونلاين على منصة EGTAP",
+"date_text": "15 ساعة تدريبية، 19 محاضرة و40 فيديو، مستوى متقدم؛ مفتوح، من غير موعد نهائي",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى متقدم، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الدورة. الكتالوج العام هو المرجع، وصفحة التفاصيل مش بتفتح لغير المسجل.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «سر الخدمة المثالية» معلّمة «مجاناً»، 15 ساعة، 19 محاضرة، 40 فيديو، مستوى متقدم",
+"sections": [
+"gov"
+]
+},
+{
+"code": "egtap-egyptian-civilization-live-2026-12-27",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "سياحة وتراث",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "الحضارة المصرية: رؤية تحليلية لمستقبل التراث والتنمية، جلسة مباشرة مجانية من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "بث مباشر عبر منصة EGTAP",
+"date_text": "جلسة مباشرة يوم 27 ديسمبر 2026، مدتها ساعتان ومحاضرة واحدة، المستوى عام",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "المستوى عام، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "27 ديسمبر هو يوم الجلسة نفسها مش آخر موعد للتسجيل؛ الكتالوج بيعرض بداية الجلسة ونهايتها في نفس اليوم. التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الجلسة.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «الحضارة المصرية» معلّمة «مجاناً»، ساعتان، محاضرة واحدة، تبدأ وتنتهي 2026-12-27",
+"sections": [
+"gov"
+],
+"session_date": "2026-12-27"
+},
+{
+"code": "egtap-preparation-department-basics-2026-12-28",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "سياحة وفندقة",
+"modeKey": "online",
+"mode": "أونلاين",
+"title": "مبادئ قسم التجهيز والتحضير، جلسة مباشرة مجانية من EGTAP",
+"org": "منصة EGTAP للتدريب الإلكتروني التابعة لوزارة السياحة والآثار",
+"place": "بث مباشر عبر منصة EGTAP",
+"date_text": "جلسة مباشرة يوم 28 ديسمبر 2026، مدتها ساعتان ومحاضرة واحدة، المستوى مبتدئ",
+"deadline": null,
+"apply": "https://egtap.com/signup",
+"site": "https://egtap.com/dashboard/courses/unlogged",
+"conditions": "مستوى مبتدئ، ومفيش شرط جنسية أو بلد معلن في الكتالوج.",
+"note": "28 ديسمبر هو يوم الجلسة نفسها مش آخر موعد للتسجيل؛ الكتالوج بيعرض بداية الجلسة ونهايتها في نفس اليوم. التسجيل بإنشاء حساب مجاني على EGTAP وبعدها «سجل الآن» على الجلسة.",
+"cost": "free",
+"cost_source": "https://egtap.com/dashboard/courses/unlogged — بطاقة «مبادئ قسم التجهيز والتحضير» معلّمة «مجاناً»، ساعتان، محاضرة واحدة، تبدأ وتنتهي 2026-12-28",
+"sections": [
+"gov"
+],
+"session_date": "2026-12-28"
+},
+{
+"code": "succeed-american-way-acc-2027",
+"kind": "course",
+"kindLabel": "كورس",
+"field": "ريادة أعمال",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "Succeed the American Way، برنامج مهارات الأعمال والقيادة وريادة الأعمال",
+"org": "Aspire Consulting International (Aspire Youth) مع المركز الأمريكي بالقاهرة (ACC) والسفارة الأمريكية",
+"place": "المركز الأمريكي بالقاهرة (ACC) والركن الأمريكي بالمعادي",
+"date_text": "3 شهور من يناير لمارس 2027: 8 أيام حضورية من 11 ص لـ4 م، أولها الخميس 14 يناير 2027",
+"deadline": null,
+"apply": "https://forms.gle/a5TsPPogz3e4ANsH9",
+"site": "https://www.linkedin.com/posts/aspireconsultinginternational_ready-to-lead-and-launch-something-of-your-activity-7538897436577185792-hi4I",
+"conditions": "طلاب جامعيين وخريجين حديثًا ومهنيين شباب. البرنامج كله بالإنجليزي. الدخول للمركز الأمريكي من سن 16 سنة ببطاقة رقم قومي أو جواز سفر أو رخصة. مفيش شرط تخصص معلن.",
+"note": "التقديم على فورم جوجل والقبول مستمر (rolling) من غير موعد نهائي معلن، والتأكيد بيوصل للمختارين قبل يوم التدريب بتلات أيام على الأقل. تقدر تحضر أيام منفردة. شهادة حضور لجلسات الشهر، وشهادة إتمام لو حضرت 6 أيام من 9 — والفورم نفسه بيقول 8 أيام في سطر و9 في سطر تاني.",
+"cost": "free",
+"cost_source": "https://www.linkedin.com/posts/aspireconsultinginternational_ready-to-lead-and-launch-something-of-your-activity-7538897436577185792-hi4I — بوست المنظم 16 ديسمبر 2026 بيقول free program؛ وصفحة المركز الأمريكي على موقع السفارة بتقول إن برامج المركز مجانية"
+},
+{
+"code": "global-ugrad-2027-28",
+"kind": "event",
+"kindLabel": "منحة",
+"field": "دراسة جامعية متعددة التخصصات",
+"modeKey": "offline",
+"mode": "أوفلاين",
+"title": "Global UGRAD 2027–28، منحة تبادل أمريكية ممولة بالكامل لطلاب البكالوريوس",
+"org": "وزارة الخارجية الأمريكية (Global UGRAD) بتنفيذ World Learning، والسفارة الأمريكية بالقاهرة",
+"place": "جامعة أمريكية، فصل دراسي واحد",
+"date_text": "التقديم لحد 11 يناير 2027، 11:59 مساءً بتوقيت EST (يعني 12 يناير 6:59 صباحًا بتوقيت القاهرة)",
+"deadline": "2027-01-11",
+"apply": "https://globalugrad.smapply.us/prog/student_application/",
+"site": "https://eg.usembassy.gov/education/exchange-opportunities/",
+"conditions": "مصري الجنسية، 18 سنة على الأقل بحلول 1 أغسطس 2027، وطالب بكالوريوس دوام كامل خلّص فصل دراسي كامل على الأقل بحلول يناير 2027 وفاضل له فصل واحد على الأقل بعد مايو 2028، وإنجليزي كافي للدراسة الأمريكية. التقديم مفتوح لتخصصات محددة: هندسة الطيران، الزراعة، الذكاء الاصطناعي، إدارة الأعمال وريادة الأعمال، علوم الحاسب، الأمن السيبراني، علوم البيانات والإحصاء، الاقتصاد، الجيولوجيا وعلوم الأرض، علوم المعلومات، التصنيع، الصناعات البحرية، علوم المواد، الروبوتات والأتمتة، أشباه الموصلات، STEM، وسلاسل الإمداد.",
+"note": "المنحة بتغطي تذاكر السفر ذهاب وعودة، والدراسة، والسكن، والوجبات، ومخصص شهري، والتأمين، وبدل انتقالات. التقديم أونلاين على منصة smapply، ومفيش رسوم تقديم معلنة على الصفحتين الرسميتين (السفارة وموقع البرنامج).",
+"cost": "unknown",
+"cost_badge": "الرسوم مش معلنة"
 }
 ];
 
